@@ -1,0 +1,1741 @@
+bank,quarter,metric,value,direction,amber,red,status,year_ago,change_1y
+American Express,20190930,cet1,12.46,min,9.0,6.5,Green,,
+American Express,20191231,cet1,13.36,min,9.0,6.5,Green,,
+American Express,20200331,cet1,14.72,min,9.0,6.5,Green,,
+American Express,20200630,cet1,17.99,min,9.0,6.5,Green,,
+American Express,20200930,cet1,16.08,min,9.0,6.5,Green,12.46,3.62
+American Express,20201231,cet1,16.15,min,9.0,6.5,Green,13.36,2.79
+American Express,20210331,cet1,15.59,min,9.0,6.5,Green,14.72,0.87
+American Express,20210630,cet1,14.07,min,9.0,6.5,Green,17.99,-3.92
+American Express,20210930,cet1,13.52,min,9.0,6.5,Green,16.08,-2.56
+American Express,20211231,cet1,11.77,min,9.0,6.5,Green,16.15,-4.38
+American Express,20220331,cet1,12.63,min,9.0,6.5,Green,15.59,-2.96
+American Express,20220630,cet1,11.65,min,9.0,6.5,Green,14.07,-2.42
+American Express,20220930,cet1,11.21,min,9.0,6.5,Green,13.52,-2.31
+American Express,20221231,cet1,11.3,min,9.0,6.5,Green,11.77,-0.47
+American Express,20230331,cet1,11.34,min,9.0,6.5,Green,12.63,-1.29
+American Express,20230630,cet1,11.44,min,9.0,6.5,Green,11.65,-0.21
+American Express,20230930,cet1,11.44,min,9.0,6.5,Green,11.21,0.23
+American Express,20231231,cet1,11.59,min,9.0,6.5,Green,11.3,0.29
+American Express,20240331,cet1,11.23,min,9.0,6.5,Green,11.34,-0.11
+American Express,20240630,cet1,11.39,min,9.0,6.5,Green,11.44,-0.05
+American Express,20240930,cet1,11.59,min,9.0,6.5,Green,11.44,0.15
+American Express,20241231,cet1,11.6,min,9.0,6.5,Green,11.59,0.01
+American Express,20250331,cet1,11.85,min,9.0,6.5,Green,11.23,0.62
+American Express,20250630,cet1,11.08,min,9.0,6.5,Green,11.39,-0.31
+American Express,20250930,cet1,10.96,min,9.0,6.5,Green,11.59,-0.63
+American Express,20251231,cet1,10.94,min,9.0,6.5,Green,11.6,-0.66
+American Express,20260331,cet1,10.96,min,9.0,6.5,Green,11.85,-0.89
+American Express,20260630,cet1,10.86,min,9.0,6.5,Green,11.08,-0.22
+American Express,20260930,cet1,10.89,min,9.0,6.5,Green,10.96,-0.07
+American Express,20190930,early_delinquency,0.692,max,1.37,2.08,Green,,
+American Express,20191231,early_delinquency,0.6723,max,1.37,2.08,Green,,
+American Express,20200331,early_delinquency,0.6971,max,1.37,2.08,Green,,
+American Express,20200630,early_delinquency,0.6038,max,1.37,2.08,Green,,
+American Express,20200930,early_delinquency,0.3947,max,1.37,2.08,Green,0.692,-0.2973
+American Express,20201231,early_delinquency,0.3694,max,1.37,2.08,Green,0.6723,-0.3029
+American Express,20210331,early_delinquency,0.3128,max,1.37,2.08,Green,0.6971,-0.3843
+American Express,20210630,early_delinquency,0.249,max,1.37,2.08,Green,0.6038,-0.3548
+American Express,20210930,early_delinquency,0.3155,max,1.37,2.08,Green,0.3947,-0.0792
+American Express,20211231,early_delinquency,0.3096,max,1.37,2.08,Green,0.3694,-0.0598
+American Express,20220331,early_delinquency,0.3513,max,1.37,2.08,Green,0.3128,0.0385
+American Express,20220630,early_delinquency,0.3442,max,1.37,2.08,Green,0.249,0.0952
+American Express,20220930,early_delinquency,0.449,max,1.37,2.08,Green,0.3155,0.1335
+American Express,20221231,early_delinquency,0.4722,max,1.37,2.08,Green,0.3096,0.1626
+American Express,20230331,early_delinquency,0.4955,max,1.37,2.08,Green,0.3513,0.1442
+American Express,20230630,early_delinquency,0.4736,max,1.37,2.08,Green,0.3442,0.1294
+American Express,20230930,early_delinquency,0.5625,max,1.37,2.08,Green,0.449,0.1135
+American Express,20231231,early_delinquency,0.6019,max,1.37,2.08,Green,0.4722,0.1297
+American Express,20240331,early_delinquency,0.5721,max,1.37,2.08,Green,0.4955,0.0766
+American Express,20240630,early_delinquency,0.5296,max,1.37,2.08,Green,0.4736,0.056
+American Express,20240930,early_delinquency,0.6151,max,1.37,2.08,Green,0.5625,0.0526
+American Express,20241231,early_delinquency,0.5461,max,1.37,2.08,Green,0.6019,-0.0558
+American Express,20250331,early_delinquency,0.5741,max,1.37,2.08,Green,0.5721,0.002
+American Express,20250630,early_delinquency,0.5494,max,1.37,2.08,Green,0.5296,0.0198
+American Express,20250930,early_delinquency,0.5856,max,1.37,2.08,Green,0.6151,-0.0295
+American Express,20251231,early_delinquency,0.5519,max,1.37,2.08,Green,0.5461,0.0058
+American Express,20260331,early_delinquency,0.5442,max,1.37,2.08,Green,0.5741,-0.0299
+American Express,20260630,early_delinquency,0.5014,max,1.37,2.08,Green,0.5494,-0.048
+American Express,20260930,early_delinquency,0.5818,max,1.37,2.08,Green,0.5856,-0.0038
+American Express,20190930,leverage,10.1267,min,6.0,5.0,Green,,
+American Express,20191231,leverage,11.141,min,6.0,5.0,Green,,
+American Express,20200331,leverage,11.513,min,6.0,5.0,Green,,
+American Express,20200630,leverage,11.2947,min,6.0,5.0,Green,,
+American Express,20200930,leverage,10.0911,min,6.0,5.0,Green,10.1267,-0.0356
+American Express,20201231,leverage,10.9186,min,6.0,5.0,Green,11.141,-0.2224
+American Express,20210331,leverage,9.9855,min,6.0,5.0,Green,11.513,-1.5275
+American Express,20210630,leverage,10.2435,min,6.0,5.0,Green,11.2947,-1.0512
+American Express,20210930,leverage,10.4388,min,6.0,5.0,Green,10.0911,0.3477
+American Express,20211231,leverage,10.5243,min,6.0,5.0,Green,10.9186,-0.3943
+American Express,20220331,leverage,10.8861,min,6.0,5.0,Green,9.9855,0.9006
+American Express,20220630,leverage,10.2893,min,6.0,5.0,Green,10.2435,0.0458
+American Express,20220930,leverage,9.5058,min,6.0,5.0,Green,10.4388,-0.933
+American Express,20221231,leverage,9.6931,min,6.0,5.0,Green,10.5243,-0.8312
+American Express,20230331,leverage,9.2796,min,6.0,5.0,Green,10.8861,-1.6065
+American Express,20230630,leverage,9.261,min,6.0,5.0,Green,10.2893,-1.0283
+American Express,20230930,leverage,9.2687,min,6.0,5.0,Green,9.5058,-0.2371
+American Express,20231231,leverage,9.5483,min,6.0,5.0,Green,9.6931,-0.1448
+American Express,20240331,leverage,8.9953,min,6.0,5.0,Green,9.2796,-0.2843
+American Express,20240630,leverage,9.1414,min,6.0,5.0,Green,9.261,-0.1196
+American Express,20240930,leverage,9.0994,min,6.0,5.0,Green,9.2687,-0.1693
+American Express,20241231,leverage,9.5811,min,6.0,5.0,Green,9.5483,0.0328
+American Express,20250331,leverage,9.488,min,6.0,5.0,Green,8.9953,0.4927
+American Express,20250630,leverage,8.7347,min,6.0,5.0,Green,9.1414,-0.4067
+American Express,20250930,leverage,8.49,min,6.0,5.0,Green,9.0994,-0.6094
+American Express,20251231,leverage,8.9604,min,6.0,5.0,Green,9.5811,-0.6207
+American Express,20260331,leverage,8.7071,min,6.0,5.0,Green,9.488,-0.7809
+American Express,20260630,leverage,8.8406,min,6.0,5.0,Green,8.7347,0.1059
+American Express,20260930,leverage,8.9466,min,6.0,5.0,Green,8.49,0.4566
+American Express,20190930,nco_rate,2.5954,max,4.01,5.17,Green,,
+American Express,20191231,nco_rate,2.8133,max,4.01,5.17,Green,,
+American Express,20200331,nco_rate,2.9777,max,4.01,5.17,Green,,
+American Express,20200630,nco_rate,2.9948,max,4.01,5.17,Green,,
+American Express,20200930,nco_rate,2.6057,max,4.01,5.17,Green,2.5954,0.0103
+American Express,20201231,nco_rate,1.9426,max,4.01,5.17,Green,2.8133,-0.8707
+American Express,20210331,nco_rate,1.2972,max,4.01,5.17,Green,2.9777,-1.6805
+American Express,20210630,nco_rate,1.0082,max,4.01,5.17,Green,2.9948,-1.9866
+American Express,20210930,nco_rate,0.6387,max,4.01,5.17,Green,2.6057,-1.967
+American Express,20211231,nco_rate,0.7053,max,4.01,5.17,Green,1.9426,-1.2373
+American Express,20220331,nco_rate,0.8687,max,4.01,5.17,Green,1.2972,-0.4285
+American Express,20220630,nco_rate,1.0164,max,4.01,5.17,Green,1.0082,0.0082
+American Express,20220930,nco_rate,1.0021,max,4.01,5.17,Green,0.6387,0.3634
+American Express,20221231,nco_rate,1.2893,max,4.01,5.17,Green,0.7053,0.584
+American Express,20230331,nco_rate,1.7528,max,4.01,5.17,Green,0.8687,0.8841
+American Express,20230630,nco_rate,1.9629,max,4.01,5.17,Green,1.0164,0.9465
+American Express,20230930,nco_rate,2.0463,max,4.01,5.17,Green,1.0021,1.0442
+American Express,20231231,nco_rate,2.3584,max,4.01,5.17,Green,1.2893,1.0691
+American Express,20240331,nco_rate,2.581,max,4.01,5.17,Green,1.7528,0.8282
+American Express,20240630,nco_rate,2.7044,max,4.01,5.17,Green,1.9629,0.7415
+American Express,20240930,nco_rate,2.4036,max,4.01,5.17,Green,2.0463,0.3573
+American Express,20241231,nco_rate,2.416,max,4.01,5.17,Green,2.3584,0.0576
+American Express,20250331,nco_rate,2.6377,max,4.01,5.17,Green,2.581,0.0567
+American Express,20250630,nco_rate,2.3694,max,4.01,5.17,Green,2.7044,-0.335
+American Express,20250930,nco_rate,2.2595,max,4.01,5.17,Green,2.4036,-0.1441
+American Express,20251231,nco_rate,2.6115,max,4.01,5.17,Green,2.416,0.1955
+American Express,20260331,nco_rate,2.3357,max,4.01,5.17,Green,2.6377,-0.302
+American Express,20260630,nco_rate,2.3001,max,4.01,5.17,Green,2.3694,-0.0693
+American Express,20260930,nco_rate,2.0347,max,4.01,5.17,Green,2.2595,-0.2248
+American Express,20190930,serious_delinquency,0.9204,max,1.46,2.01,Green,,
+American Express,20191231,serious_delinquency,0.9431,max,1.46,2.01,Green,,
+American Express,20200331,serious_delinquency,0.9544,max,1.46,2.01,Green,,
+American Express,20200630,serious_delinquency,0.9094,max,1.46,2.01,Green,,
+American Express,20200930,serious_delinquency,0.6905,max,1.46,2.01,Green,0.9204,-0.2299
+American Express,20201231,serious_delinquency,0.514,max,1.46,2.01,Green,0.9431,-0.4291
+American Express,20210331,serious_delinquency,0.4861,max,1.46,2.01,Green,0.9544,-0.4683
+American Express,20210630,serious_delinquency,0.3347,max,1.46,2.01,Green,0.9094,-0.5747
+American Express,20210930,serious_delinquency,0.3387,max,1.46,2.01,Green,0.6905,-0.3518
+American Express,20211231,serious_delinquency,0.3402,max,1.46,2.01,Green,0.514,-0.1738
+American Express,20220331,serious_delinquency,0.3856,max,1.46,2.01,Green,0.4861,-0.1005
+American Express,20220630,serious_delinquency,0.362,max,1.46,2.01,Green,0.3347,0.0273
+American Express,20220930,serious_delinquency,0.4203,max,1.46,2.01,Green,0.3387,0.0816
+American Express,20221231,serious_delinquency,0.4993,max,1.46,2.01,Green,0.3402,0.1591
+American Express,20230331,serious_delinquency,0.5801,max,1.46,2.01,Green,0.3856,0.1945
+American Express,20230630,serious_delinquency,0.5773,max,1.46,2.01,Green,0.362,0.2153
+American Express,20230930,serious_delinquency,0.6507,max,1.46,2.01,Green,0.4203,0.2304
+American Express,20231231,serious_delinquency,0.6948,max,1.46,2.01,Green,0.4993,0.1955
+American Express,20240331,serious_delinquency,0.7706,max,1.46,2.01,Green,0.5801,0.1905
+American Express,20240630,serious_delinquency,0.705,max,1.46,2.01,Green,0.5773,0.1277
+American Express,20240930,serious_delinquency,0.7401,max,1.46,2.01,Green,0.6507,0.0894
+American Express,20241231,serious_delinquency,0.7838,max,1.46,2.01,Green,0.6948,0.089
+American Express,20250331,serious_delinquency,0.7451,max,1.46,2.01,Green,0.7706,-0.0255
+American Express,20250630,serious_delinquency,0.7237,max,1.46,2.01,Green,0.705,0.0187
+American Express,20250930,serious_delinquency,0.8062,max,1.46,2.01,Green,0.7401,0.0661
+American Express,20251231,serious_delinquency,0.7346,max,1.46,2.01,Green,0.7838,-0.0492
+American Express,20260331,serious_delinquency,0.7563,max,1.46,2.01,Green,0.7451,0.0112
+American Express,20260630,serious_delinquency,0.6361,max,1.46,2.01,Green,0.7237,-0.0876
+American Express,20260930,serious_delinquency,0.6236,max,1.46,2.01,Green,0.8062,-0.1826
+American Express,20190930,total_capital,14.5307,min,12.5,10.0,Green,,
+American Express,20191231,total_capital,15.4075,min,12.5,10.0,Green,,
+American Express,20200331,total_capital,16.8069,min,12.5,10.0,Green,,
+American Express,20200630,total_capital,20.2026,min,12.5,10.0,Green,,
+American Express,20200930,total_capital,18.2849,min,12.5,10.0,Green,14.5307,3.7542
+American Express,20201231,total_capital,18.3202,min,12.5,10.0,Green,15.4075,2.9127
+American Express,20210331,total_capital,17.7709,min,12.5,10.0,Green,16.8069,0.964
+American Express,20210630,total_capital,16.1662,min,12.5,10.0,Green,20.2026,-4.0364
+American Express,20210930,total_capital,15.5998,min,12.5,10.0,Green,18.2849,-2.6851
+American Express,20211231,total_capital,13.7477,min,12.5,10.0,Green,18.3202,-4.5725
+American Express,20220331,total_capital,14.6025,min,12.5,10.0,Green,17.7709,-3.1684
+American Express,20220630,total_capital,13.5856,min,12.5,10.0,Green,16.1662,-2.5806
+American Express,20220930,total_capital,13.1225,min,12.5,10.0,Green,15.5998,-2.4773
+American Express,20221231,total_capital,13.168,min,12.5,10.0,Green,13.7477,-0.5797
+American Express,20230331,total_capital,13.2122,min,12.5,10.0,Green,14.6025,-1.3903
+American Express,20230630,total_capital,13.1805,min,12.5,10.0,Green,13.5856,-0.4051
+American Express,20230930,total_capital,13.1682,min,12.5,10.0,Green,13.1225,0.0457
+American Express,20231231,total_capital,13.294,min,12.5,10.0,Green,13.168,0.126
+American Express,20240331,total_capital,12.9367,min,12.5,10.0,Green,13.2122,-0.2755
+American Express,20240630,total_capital,12.98,min,12.5,10.0,Green,13.1805,-0.2005
+American Express,20240930,total_capital,13.1762,min,12.5,10.0,Green,13.1682,0.008
+American Express,20241231,total_capital,13.1737,min,12.5,10.0,Green,13.294,-0.1203
+American Express,20250331,total_capital,13.4224,min,12.5,10.0,Green,12.9367,0.4857
+American Express,20250630,total_capital,13.2759,min,12.5,10.0,Green,12.98,0.2959
+American Express,20250930,total_capital,13.139,min,12.5,10.0,Green,13.1762,-0.0372
+American Express,20251231,total_capital,13.0795,min,12.5,10.0,Green,13.1737,-0.0942
+American Express,20260331,total_capital,13.1009,min,12.5,10.0,Green,13.4224,-0.3215
+American Express,20260630,total_capital,12.9867,min,12.5,10.0,Green,13.2759,-0.2892
+American Express,20260930,total_capital,13.0177,min,12.5,10.0,Green,13.139,-0.1213
+Bank of America,20190930,cet1,12.53,min,9.0,6.5,Green,,
+Bank of America,20191231,cet1,12.46,min,9.0,6.5,Green,,
+Bank of America,20200331,cet1,11.88,min,9.0,6.5,Green,,
+Bank of America,20200630,cet1,12.68,min,9.0,6.5,Green,,
+Bank of America,20200930,cet1,13.2,min,9.0,6.5,Green,12.53,0.67
+Bank of America,20201231,cet1,13.48,min,9.0,6.5,Green,12.46,1.02
+Bank of America,20210331,cet1,13.55,min,9.0,6.5,Green,11.88,1.67
+Bank of America,20210630,cet1,13.43,min,9.0,6.5,Green,12.68,0.75
+Bank of America,20210930,cet1,13.49,min,9.0,6.5,Green,13.2,0.29
+Bank of America,20211231,cet1,13.5,min,9.0,6.5,Green,13.48,0.02
+Bank of America,20220331,cet1,13.06,min,9.0,6.5,Green,13.55,-0.49
+Bank of America,20220630,cet1,13.12,min,9.0,6.5,Green,13.43,-0.31
+Bank of America,20220930,cet1,13.47,min,9.0,6.5,Green,13.49,-0.02
+Bank of America,20221231,cet1,13.07,min,9.0,6.5,Green,13.5,-0.43
+Bank of America,20230331,cet1,13.35,min,9.0,6.5,Green,13.06,0.29
+Bank of America,20230630,cet1,13.29,min,9.0,6.5,Green,13.12,0.17
+Bank of America,20230930,cet1,13.32,min,9.0,6.5,Green,13.47,-0.15
+Bank of America,20231231,cet1,13.45,min,9.0,6.5,Green,13.07,0.38
+Bank of America,20240331,cet1,13.5,min,9.0,6.5,Green,13.35,0.15
+Bank of America,20240630,cet1,13.53,min,9.0,6.5,Green,13.29,0.24
+Bank of America,20240930,cet1,13.4,min,9.0,6.5,Green,13.32,0.08
+Bank of America,20241231,cet1,13.46,min,9.0,6.5,Green,13.45,0.01
+Bank of America,20250331,cet1,13.36,min,9.0,6.5,Green,13.5,-0.14
+Bank of America,20250630,cet1,13.25,min,9.0,6.5,Green,13.53,-0.28
+Bank of America,20250930,cet1,13.03,min,9.0,6.5,Green,13.4,-0.37
+Bank of America,20251231,cet1,12.47,min,9.0,6.5,Green,13.46,-0.99
+Bank of America,20260331,cet1,12.17,min,9.0,6.5,Green,13.36,-1.19
+Bank of America,20260630,cet1,12.1,min,9.0,6.5,Green,13.25,-1.15
+Bank of America,20260930,cet1,11.73,min,9.0,6.5,Green,13.03,-1.3
+Bank of America,20190930,early_delinquency,1.029,max,1.37,2.08,Green,,
+Bank of America,20191231,early_delinquency,1.0184,max,1.37,2.08,Green,,
+Bank of America,20200331,early_delinquency,0.9892,max,1.37,2.08,Green,,
+Bank of America,20200630,early_delinquency,0.7573,max,1.37,2.08,Green,,
+Bank of America,20200930,early_delinquency,0.9081,max,1.37,2.08,Green,1.029,-0.1209
+Bank of America,20201231,early_delinquency,0.9974,max,1.37,2.08,Green,1.0184,-0.021
+Bank of America,20210331,early_delinquency,0.7721,max,1.37,2.08,Green,0.9892,-0.2171
+Bank of America,20210630,early_delinquency,0.586,max,1.37,2.08,Green,0.7573,-0.1713
+Bank of America,20210930,early_delinquency,0.6302,max,1.37,2.08,Green,0.9081,-0.2779
+Bank of America,20211231,early_delinquency,0.6268,max,1.37,2.08,Green,0.9974,-0.3706
+Bank of America,20220331,early_delinquency,0.6437,max,1.37,2.08,Green,0.7721,-0.1284
+Bank of America,20220630,early_delinquency,0.6119,max,1.37,2.08,Green,0.586,0.0259
+Bank of America,20220930,early_delinquency,0.7509,max,1.37,2.08,Green,0.6302,0.1207
+Bank of America,20221231,early_delinquency,0.8435,max,1.37,2.08,Green,0.6268,0.2167
+Bank of America,20230331,early_delinquency,0.9149,max,1.37,2.08,Green,0.6437,0.2712
+Bank of America,20230630,early_delinquency,0.9422,max,1.37,2.08,Green,0.6119,0.3303
+Bank of America,20230930,early_delinquency,1.0844,max,1.37,2.08,Green,0.7509,0.3335
+Bank of America,20231231,early_delinquency,1.1693,max,1.37,2.08,Green,0.8435,0.3258
+Bank of America,20240331,early_delinquency,1.164,max,1.37,2.08,Green,0.9149,0.2491
+Bank of America,20240630,early_delinquency,1.1644,max,1.37,2.08,Green,0.9422,0.2222
+Bank of America,20240930,early_delinquency,1.2475,max,1.37,2.08,Green,1.0844,0.1631
+Bank of America,20241231,early_delinquency,1.1944,max,1.37,2.08,Green,1.1693,0.0251
+Bank of America,20250331,early_delinquency,1.1661,max,1.37,2.08,Green,1.164,0.0021
+Bank of America,20250630,early_delinquency,1.1185,max,1.37,2.08,Green,1.1644,-0.0459
+Bank of America,20250930,early_delinquency,1.1801,max,1.37,2.08,Green,1.2475,-0.0674
+Bank of America,20251231,early_delinquency,1.1818,max,1.37,2.08,Green,1.1944,-0.0126
+Bank of America,20260331,early_delinquency,1.1378,max,1.37,2.08,Green,1.1661,-0.0283
+Bank of America,20260630,early_delinquency,1.0515,max,1.37,2.08,Green,1.1185,-0.067
+Bank of America,20260930,early_delinquency,1.1897,max,1.37,2.08,Green,1.1801,0.0096
+Bank of America,20190930,leverage,8.8469,min,6.0,5.0,Green,,
+Bank of America,20191231,leverage,8.6868,min,6.0,5.0,Green,,
+Bank of America,20200331,leverage,8.52,min,6.0,5.0,Green,,
+Bank of America,20200630,leverage,7.6081,min,6.0,5.0,Green,,
+Bank of America,20200930,leverage,7.6524,min,6.0,5.0,Green,8.8469,-1.1945
+Bank of America,20201231,leverage,7.68,min,6.0,5.0,Green,8.6868,-1.0068
+Bank of America,20210331,leverage,7.6379,min,6.0,5.0,Green,8.52,-0.8821
+Bank of America,20210630,leverage,7.5138,min,6.0,5.0,Green,7.6081,-0.0943
+Bank of America,20210930,leverage,7.4577,min,6.0,5.0,Green,7.6524,-0.1947
+Bank of America,20211231,leverage,7.5611,min,6.0,5.0,Green,7.68,-0.1189
+Bank of America,20220331,leverage,7.3752,min,6.0,5.0,Green,7.6379,-0.2627
+Bank of America,20220630,leverage,7.622,min,6.0,5.0,Green,7.5138,0.1082
+Bank of America,20220930,leverage,7.7751,min,6.0,5.0,Green,7.4577,0.3174
+Bank of America,20221231,leverage,7.6806,min,6.0,5.0,Green,7.5611,0.1195
+Bank of America,20230331,leverage,7.8401,min,6.0,5.0,Green,7.3752,0.4649
+Bank of America,20230630,leverage,7.6153,min,6.0,5.0,Green,7.622,-0.0067
+Bank of America,20230930,leverage,7.7312,min,6.0,5.0,Green,7.7751,-0.0439
+Bank of America,20231231,leverage,7.5923,min,6.0,5.0,Green,7.6806,-0.0883
+Bank of America,20240331,leverage,7.6064,min,6.0,5.0,Green,7.8401,-0.2337
+Bank of America,20240630,leverage,7.6283,min,6.0,5.0,Green,7.6153,0.013
+Bank of America,20240930,leverage,7.6354,min,6.0,5.0,Green,7.7312,-0.0958
+Bank of America,20241231,leverage,7.6326,min,6.0,5.0,Green,7.5923,0.0403
+Bank of America,20250331,leverage,7.6139,min,6.0,5.0,Green,7.6064,0.0075
+Bank of America,20250630,leverage,7.5947,min,6.0,5.0,Green,7.6283,-0.0336
+Bank of America,20250930,leverage,7.5432,min,6.0,5.0,Green,7.6354,-0.0922
+Bank of America,20251231,leverage,7.3622,min,6.0,5.0,Green,7.6326,-0.2704
+Bank of America,20260331,leverage,7.1362,min,6.0,5.0,Green,7.6139,-0.4777
+Bank of America,20260630,leverage,7.1144,min,6.0,5.0,Green,7.5947,-0.4803
+Bank of America,20260930,leverage,7.0751,min,6.0,5.0,Green,7.5432,-0.4681
+Bank of America,20190930,nco_rate,3.0317,max,4.01,5.17,Green,,
+Bank of America,20191231,nco_rate,3.0122,max,4.01,5.17,Green,,
+Bank of America,20200331,nco_rate,3.2507,max,4.01,5.17,Green,,
+Bank of America,20200630,nco_rate,3.0159,max,4.01,5.17,Green,,
+Bank of America,20200930,nco_rate,2.4817,max,4.01,5.17,Green,3.0317,-0.55
+Bank of America,20201231,nco_rate,2.0487,max,4.01,5.17,Green,3.0122,-0.9635
+Bank of America,20210331,nco_rate,3.348,max,4.01,5.17,Green,3.2507,0.0973
+Bank of America,20210630,nco_rate,2.631,max,4.01,5.17,Green,3.0159,-0.3849
+Bank of America,20210930,nco_rate,1.6833,max,4.01,5.17,Green,2.4817,-0.7984
+Bank of America,20211231,nco_rate,1.4134,max,4.01,5.17,Green,2.0487,-0.6353
+Bank of America,20220331,nco_rate,1.4624,max,4.01,5.17,Green,3.348,-1.8856
+Bank of America,20220630,nco_rate,1.5545,max,4.01,5.17,Green,2.631,-1.0765
+Bank of America,20220930,nco_rate,1.4969,max,4.01,5.17,Green,1.6833,-0.1864
+Bank of America,20221231,nco_rate,1.6975,max,4.01,5.17,Green,1.4134,0.2841
+Bank of America,20230331,nco_rate,2.1518,max,4.01,5.17,Green,1.4624,0.6894
+Bank of America,20230630,nco_rate,2.5797,max,4.01,5.17,Green,1.5545,1.0252
+Bank of America,20230930,nco_rate,2.7332,max,4.01,5.17,Green,1.4969,1.2363
+Bank of America,20231231,nco_rate,3.0829,max,4.01,5.17,Green,1.6975,1.3854
+Bank of America,20240331,nco_rate,3.5843,max,4.01,5.17,Green,2.1518,1.4325
+Bank of America,20240630,nco_rate,3.8605,max,4.01,5.17,Green,2.5797,1.2808
+Bank of America,20240930,nco_rate,3.7106,max,4.01,5.17,Green,2.7332,0.9774
+Bank of America,20241231,nco_rate,3.7572,max,4.01,5.17,Green,3.0829,0.6743
+Bank of America,20250331,nco_rate,3.9391,max,4.01,5.17,Green,3.5843,0.3548
+Bank of America,20250630,nco_rate,3.7942,max,4.01,5.17,Green,3.8605,-0.0663
+Bank of America,20250930,nco_rate,3.4626,max,4.01,5.17,Green,3.7106,-0.248
+Bank of America,20251231,nco_rate,3.3901,max,4.01,5.17,Green,3.7572,-0.3671
+Bank of America,20260331,nco_rate,3.543,max,4.01,5.17,Green,3.9391,-0.3961
+Bank of America,20260630,nco_rate,3.5186,max,4.01,5.17,Green,3.7942,-0.2756
+Bank of America,20260930,nco_rate,3.2225,max,4.01,5.17,Green,3.4626,-0.2401
+Bank of America,20190930,serious_delinquency,1.0111,max,1.46,2.01,Green,,
+Bank of America,20191231,serious_delinquency,1.0675,max,1.46,2.01,Green,,
+Bank of America,20200331,serious_delinquency,1.0785,max,1.46,2.01,Green,,
+Bank of America,20200630,serious_delinquency,0.9283,max,1.46,2.01,Green,,
+Bank of America,20200930,serious_delinquency,0.6827,max,1.46,2.01,Green,1.0111,-0.3284
+Bank of America,20201231,serious_delinquency,1.1473,max,1.46,2.01,Green,1.0675,0.0798
+Bank of America,20210331,serious_delinquency,1.0373,max,1.46,2.01,Green,1.0785,-0.0412
+Bank of America,20210630,serious_delinquency,0.705,max,1.46,2.01,Green,0.9283,-0.2233
+Bank of America,20210930,serious_delinquency,0.5848,max,1.46,2.01,Green,0.6827,-0.0979
+Bank of America,20211231,serious_delinquency,0.5986,max,1.46,2.01,Green,1.1473,-0.5487
+Bank of America,20220331,serious_delinquency,0.6202,max,1.46,2.01,Green,1.0373,-0.4171
+Bank of America,20220630,serious_delinquency,0.5863,max,1.46,2.01,Green,0.705,-0.1187
+Bank of America,20220930,serious_delinquency,0.6261,max,1.46,2.01,Green,0.5848,0.0413
+Bank of America,20221231,serious_delinquency,0.7675,max,1.46,2.01,Green,0.5986,0.1689
+Bank of America,20230331,serious_delinquency,0.8954,max,1.46,2.01,Green,0.6202,0.2752
+Bank of America,20230630,serious_delinquency,0.9247,max,1.46,2.01,Green,0.5863,0.3384
+Bank of America,20230930,serious_delinquency,1.0192,max,1.46,2.01,Green,0.6261,0.3931
+Bank of America,20231231,serious_delinquency,1.1977,max,1.46,2.01,Green,0.7675,0.4302
+Bank of America,20240331,serious_delinquency,1.3194,max,1.46,2.01,Green,0.8954,0.424
+Bank of America,20240630,serious_delinquency,1.264,max,1.46,2.01,Green,0.9247,0.3393
+Bank of America,20240930,serious_delinquency,1.2951,max,1.46,2.01,Green,1.0192,0.2759
+Bank of America,20241231,serious_delinquency,1.3528,max,1.46,2.01,Green,1.1977,0.1551
+Bank of America,20250331,serious_delinquency,1.3376,max,1.46,2.01,Green,1.3194,0.0182
+Bank of America,20250630,serious_delinquency,1.242,max,1.46,2.01,Green,1.264,-0.022
+Bank of America,20250930,serious_delinquency,1.233,max,1.46,2.01,Green,1.2951,-0.0621
+Bank of America,20251231,serious_delinquency,1.2751,max,1.46,2.01,Green,1.3528,-0.0777
+Bank of America,20260331,serious_delinquency,1.3041,max,1.46,2.01,Green,1.3376,-0.0335
+Bank of America,20260630,serious_delinquency,1.1745,max,1.46,2.01,Green,1.242,-0.0675
+Bank of America,20260930,serious_delinquency,1.1282,max,1.46,2.01,Green,1.233,-0.1048
+Bank of America,20190930,total_capital,13.5066,min,12.5,10.0,Green,,
+Bank of America,20191231,total_capital,13.4227,min,12.5,10.0,Green,,
+Bank of America,20200331,total_capital,13.0351,min,12.5,10.0,Green,,
+Bank of America,20200630,total_capital,14.0515,min,12.5,10.0,Green,,
+Bank of America,20200930,total_capital,14.5787,min,12.5,10.0,Green,13.5066,1.0721
+Bank of America,20201231,total_capital,14.8545,min,12.5,10.0,Green,13.4227,1.4318
+Bank of America,20210331,total_capital,14.7909,min,12.5,10.0,Green,13.0351,1.7558
+Bank of America,20210630,total_capital,14.5069,min,12.5,10.0,Green,14.0515,0.4554
+Bank of America,20210930,total_capital,14.4874,min,12.5,10.0,Green,14.5787,-0.0913
+Bank of America,20211231,total_capital,14.4072,min,12.5,10.0,Green,14.8545,-0.4473
+Bank of America,20220331,total_capital,13.9776,min,12.5,10.0,Green,14.7909,-0.8133
+Bank of America,20220630,total_capital,14.011,min,12.5,10.0,Green,14.5069,-0.4959
+Bank of America,20220930,total_capital,14.394,min,12.5,10.0,Green,14.4874,-0.0934
+Bank of America,20221231,total_capital,14.0185,min,12.5,10.0,Green,14.4072,-0.3887
+Bank of America,20230331,total_capital,14.3497,min,12.5,10.0,Green,13.9776,0.3721
+Bank of America,20230630,total_capital,14.2983,min,12.5,10.0,Green,14.011,0.2873
+Bank of America,20230930,total_capital,14.3554,min,12.5,10.0,Green,14.394,-0.0386
+Bank of America,20231231,total_capital,14.4779,min,12.5,10.0,Green,14.0185,0.4594
+Bank of America,20240331,total_capital,14.5699,min,12.5,10.0,Green,14.3497,0.2202
+Bank of America,20240630,total_capital,14.5878,min,12.5,10.0,Green,14.2983,0.2895
+Bank of America,20240930,total_capital,14.4524,min,12.5,10.0,Green,14.3554,0.097
+Bank of America,20241231,total_capital,14.4934,min,12.5,10.0,Green,14.4779,0.0155
+Bank of America,20250331,total_capital,14.4537,min,12.5,10.0,Green,14.5699,-0.1162
+Bank of America,20250630,total_capital,14.3259,min,12.5,10.0,Green,14.5878,-0.2619
+Bank of America,20250930,total_capital,14.0778,min,12.5,10.0,Green,14.4524,-0.3746
+Bank of America,20251231,total_capital,13.505,min,12.5,10.0,Green,14.4934,-0.9884
+Bank of America,20260331,total_capital,13.194,min,12.5,10.0,Green,14.4537,-1.2597
+Bank of America,20260630,total_capital,13.1129,min,12.5,10.0,Green,14.3259,-1.213
+Bank of America,20260930,total_capital,12.7288,min,12.5,10.0,Green,14.0778,-1.349
+Barclays Delaware,20190930,cet1,15.37,min,9.0,6.5,Green,,
+Barclays Delaware,20191231,cet1,15.45,min,9.0,6.5,Green,,
+Barclays Delaware,20200331,cet1,16.96,min,9.0,6.5,Green,,
+Barclays Delaware,20200630,cet1,18.2,min,9.0,6.5,Green,,
+Barclays Delaware,20200930,cet1,19.49,min,9.0,6.5,Green,15.37,4.12
+Barclays Delaware,20201231,cet1,19.68,min,9.0,6.5,Green,15.45,4.23
+Barclays Delaware,20210331,cet1,21.23,min,9.0,6.5,Green,16.96,4.27
+Barclays Delaware,20210630,cet1,18.38,min,9.0,6.5,Green,18.2,0.18
+Barclays Delaware,20210930,cet1,18.09,min,9.0,6.5,Green,19.49,-1.4
+Barclays Delaware,20211231,cet1,17.28,min,9.0,6.5,Green,19.68,-2.4
+Barclays Delaware,20220331,cet1,17.41,min,9.0,6.5,Green,21.23,-3.82
+Barclays Delaware,20220630,cet1,14.74,min,9.0,6.5,Green,18.38,-3.64
+Barclays Delaware,20220930,cet1,14.11,min,9.0,6.5,Green,18.09,-3.98
+Barclays Delaware,20221231,cet1,13.28,min,9.0,6.5,Green,17.28,-4.0
+Barclays Delaware,20230331,cet1,13.69,min,9.0,6.5,Green,17.41,-3.72
+Barclays Delaware,20230630,cet1,13.25,min,9.0,6.5,Green,14.74,-1.49
+Barclays Delaware,20230930,cet1,14.28,min,9.0,6.5,Green,14.11,0.17
+Barclays Delaware,20231231,cet1,13.8,min,9.0,6.5,Green,13.28,0.52
+Barclays Delaware,20240331,cet1,13.68,min,9.0,6.5,Green,13.69,-0.01
+Barclays Delaware,20240630,cet1,13.7,min,9.0,6.5,Green,13.25,0.45
+Barclays Delaware,20240930,cet1,13.74,min,9.0,6.5,Green,14.28,-0.54
+Barclays Delaware,20241231,cet1,13.54,min,9.0,6.5,Green,13.8,-0.26
+Barclays Delaware,20250331,cet1,14.29,min,9.0,6.5,Green,13.68,0.61
+Barclays Delaware,20250630,cet1,14.9,min,9.0,6.5,Green,13.7,1.2
+Barclays Delaware,20250930,cet1,14.35,min,9.0,6.5,Green,13.74,0.61
+Barclays Delaware,20251231,cet1,13.63,min,9.0,6.5,Green,13.54,0.09
+Barclays Delaware,20260331,cet1,14.26,min,9.0,6.5,Green,14.29,-0.03
+Barclays Delaware,20260630,cet1,13.69,min,9.0,6.5,Green,14.9,-1.21
+Barclays Delaware,20260930,cet1,12.6,min,9.0,6.5,Green,14.35,-1.75
+Barclays Delaware,20190930,early_delinquency,1.2234,max,1.37,2.08,Green,,
+Barclays Delaware,20191231,early_delinquency,1.2222,max,1.37,2.08,Green,,
+Barclays Delaware,20200331,early_delinquency,1.2166,max,1.37,2.08,Green,,
+Barclays Delaware,20200630,early_delinquency,0.9493,max,1.37,2.08,Green,,
+Barclays Delaware,20200930,early_delinquency,1.2038,max,1.37,2.08,Green,1.2234,-0.0196
+Barclays Delaware,20201231,early_delinquency,1.0569,max,1.37,2.08,Green,1.2222,-0.1653
+Barclays Delaware,20210331,early_delinquency,0.8622,max,1.37,2.08,Green,1.2166,-0.3544
+Barclays Delaware,20210630,early_delinquency,0.6593,max,1.37,2.08,Green,0.9493,-0.29
+Barclays Delaware,20210930,early_delinquency,0.7087,max,1.37,2.08,Green,1.2038,-0.4951
+Barclays Delaware,20211231,early_delinquency,0.7623,max,1.37,2.08,Green,1.0569,-0.2946
+Barclays Delaware,20220331,early_delinquency,0.7444,max,1.37,2.08,Green,0.8622,-0.1178
+Barclays Delaware,20220630,early_delinquency,0.6891,max,1.37,2.08,Green,0.6593,0.0298
+Barclays Delaware,20220930,early_delinquency,1.1419,max,1.37,2.08,Green,0.7087,0.4332
+Barclays Delaware,20221231,early_delinquency,1.0526,max,1.37,2.08,Green,0.7623,0.2903
+Barclays Delaware,20230331,early_delinquency,1.0874,max,1.37,2.08,Green,0.7444,0.343
+Barclays Delaware,20230630,early_delinquency,1.1252,max,1.37,2.08,Green,0.6891,0.4361
+Barclays Delaware,20230930,early_delinquency,1.3096,max,1.37,2.08,Green,1.1419,0.1677
+Barclays Delaware,20231231,early_delinquency,1.3715,max,1.37,2.08,Amber,1.0526,0.3189
+Barclays Delaware,20240331,early_delinquency,1.3582,max,1.37,2.08,Green,1.0874,0.2708
+Barclays Delaware,20240630,early_delinquency,1.2921,max,1.37,2.08,Green,1.1252,0.1669
+Barclays Delaware,20240930,early_delinquency,1.4366,max,1.37,2.08,Amber,1.3096,0.127
+Barclays Delaware,20241231,early_delinquency,1.3662,max,1.37,2.08,Green,1.3715,-0.0053
+Barclays Delaware,20250331,early_delinquency,1.3175,max,1.37,2.08,Green,1.3582,-0.0407
+Barclays Delaware,20250630,early_delinquency,1.2263,max,1.37,2.08,Green,1.2921,-0.0658
+Barclays Delaware,20250930,early_delinquency,1.3635,max,1.37,2.08,Green,1.4366,-0.0731
+Barclays Delaware,20251231,early_delinquency,1.3811,max,1.37,2.08,Amber,1.3662,0.0149
+Barclays Delaware,20260331,early_delinquency,1.3158,max,1.37,2.08,Green,1.3175,-0.0017
+Barclays Delaware,20260630,early_delinquency,1.2651,max,1.37,2.08,Green,1.2263,0.0388
+Barclays Delaware,20260930,early_delinquency,1.4125,max,1.37,2.08,Amber,1.3635,0.049
+Barclays Delaware,20190930,leverage,14.0489,min,6.0,5.0,Green,,
+Barclays Delaware,20191231,leverage,14.5835,min,6.0,5.0,Green,,
+Barclays Delaware,20200331,leverage,15.0954,min,6.0,5.0,Green,,
+Barclays Delaware,20200630,leverage,14.4363,min,6.0,5.0,Green,,
+Barclays Delaware,20200930,leverage,15.0751,min,6.0,5.0,Green,14.0489,1.0262
+Barclays Delaware,20201231,leverage,16.043,min,6.0,5.0,Green,14.5835,1.4595
+Barclays Delaware,20210331,leverage,16.2778,min,6.0,5.0,Green,15.0954,1.1824
+Barclays Delaware,20210630,leverage,15.6843,min,6.0,5.0,Green,14.4363,1.248
+Barclays Delaware,20210930,leverage,16.5091,min,6.0,5.0,Green,15.0751,1.434
+Barclays Delaware,20211231,leverage,16.3947,min,6.0,5.0,Green,16.043,0.3517
+Barclays Delaware,20220331,leverage,15.9994,min,6.0,5.0,Green,16.2778,-0.2784
+Barclays Delaware,20220630,leverage,14.9588,min,6.0,5.0,Green,15.6843,-0.7255
+Barclays Delaware,20220930,leverage,13.1739,min,6.0,5.0,Green,16.5091,-3.3352
+Barclays Delaware,20221231,leverage,13.3176,min,6.0,5.0,Green,16.3947,-3.0771
+Barclays Delaware,20230331,leverage,12.9977,min,6.0,5.0,Green,15.9994,-3.0017
+Barclays Delaware,20230630,leverage,12.7445,min,6.0,5.0,Green,14.9588,-2.2143
+Barclays Delaware,20230930,leverage,13.4203,min,6.0,5.0,Green,13.1739,0.2464
+Barclays Delaware,20231231,leverage,13.0393,min,6.0,5.0,Green,13.3176,-0.2783
+Barclays Delaware,20240331,leverage,12.5729,min,6.0,5.0,Green,12.9977,-0.4248
+Barclays Delaware,20240630,leverage,13.38,min,6.0,5.0,Green,12.7445,0.6355
+Barclays Delaware,20240930,leverage,13.1444,min,6.0,5.0,Green,13.4203,-0.2759
+Barclays Delaware,20241231,leverage,12.9537,min,6.0,5.0,Green,13.0393,-0.0856
+Barclays Delaware,20250331,leverage,12.5622,min,6.0,5.0,Green,12.5729,-0.0107
+Barclays Delaware,20250630,leverage,13.2129,min,6.0,5.0,Green,13.38,-0.1671
+Barclays Delaware,20250930,leverage,12.8758,min,6.0,5.0,Green,13.1444,-0.2686
+Barclays Delaware,20251231,leverage,12.6727,min,6.0,5.0,Green,12.9537,-0.281
+Barclays Delaware,20260331,leverage,12.6016,min,6.0,5.0,Green,12.5622,0.0394
+Barclays Delaware,20260630,leverage,10.7567,min,6.0,5.0,Green,13.2129,-2.4562
+Barclays Delaware,20260930,leverage,10.8481,min,6.0,5.0,Green,12.8758,-2.0277
+Barclays Delaware,20190930,nco_rate,3.8265,max,4.01,5.17,Green,,
+Barclays Delaware,20191231,nco_rate,3.7448,max,4.01,5.17,Green,,
+Barclays Delaware,20200331,nco_rate,4.1138,max,4.01,5.17,Amber,,
+Barclays Delaware,20200630,nco_rate,4.7293,max,4.01,5.17,Amber,,
+Barclays Delaware,20200930,nco_rate,4.0652,max,4.01,5.17,Amber,3.8265,0.2387
+Barclays Delaware,20201231,nco_rate,3.1181,max,4.01,5.17,Green,3.7448,-0.6267
+Barclays Delaware,20210331,nco_rate,4.1787,max,4.01,5.17,Amber,4.1138,0.0649
+Barclays Delaware,20210630,nco_rate,3.1068,max,4.01,5.17,Green,4.7293,-1.6225
+Barclays Delaware,20210930,nco_rate,2.2068,max,4.01,5.17,Green,4.0652,-1.8584
+Barclays Delaware,20211231,nco_rate,2.1126,max,4.01,5.17,Green,3.1181,-1.0055
+Barclays Delaware,20220331,nco_rate,2.1316,max,4.01,5.17,Green,4.1787,-2.0471
+Barclays Delaware,20220630,nco_rate,2.1008,max,4.01,5.17,Green,3.1068,-1.006
+Barclays Delaware,20220930,nco_rate,1.9523,max,4.01,5.17,Green,2.2068,-0.2545
+Barclays Delaware,20221231,nco_rate,2.3239,max,4.01,5.17,Green,2.1126,0.2113
+Barclays Delaware,20230331,nco_rate,3.0535,max,4.01,5.17,Green,2.1316,0.9219
+Barclays Delaware,20230630,nco_rate,3.569,max,4.01,5.17,Green,2.1008,1.4682
+Barclays Delaware,20230930,nco_rate,3.5521,max,4.01,5.17,Green,1.9523,1.5998
+Barclays Delaware,20231231,nco_rate,3.9191,max,4.01,5.17,Green,2.3239,1.5952
+Barclays Delaware,20240331,nco_rate,5.8742,max,4.01,5.17,Red,3.0535,2.8207
+Barclays Delaware,20240630,nco_rate,4.766,max,4.01,5.17,Amber,3.569,1.197
+Barclays Delaware,20240930,nco_rate,3.8724,max,4.01,5.17,Green,3.5521,0.3203
+Barclays Delaware,20241231,nco_rate,4.1625,max,4.01,5.17,Amber,3.9191,0.2434
+Barclays Delaware,20250331,nco_rate,4.0754,max,4.01,5.17,Amber,5.8742,-1.7988
+Barclays Delaware,20250630,nco_rate,3.704,max,4.01,5.17,Green,4.766,-1.062
+Barclays Delaware,20250930,nco_rate,3.3977,max,4.01,5.17,Green,3.8724,-0.4747
+Barclays Delaware,20251231,nco_rate,3.3776,max,4.01,5.17,Green,4.1625,-0.7849
+Barclays Delaware,20260331,nco_rate,3.6509,max,4.01,5.17,Green,4.0754,-0.4245
+Barclays Delaware,20260630,nco_rate,4.5388,max,4.01,5.17,Amber,3.704,0.8348
+Barclays Delaware,20260930,nco_rate,3.9985,max,4.01,5.17,Green,3.3977,0.6008
+Barclays Delaware,20190930,serious_delinquency,1.3937,max,1.46,2.01,Green,,
+Barclays Delaware,20191231,serious_delinquency,1.5014,max,1.46,2.01,Amber,,
+Barclays Delaware,20200331,serious_delinquency,1.5796,max,1.46,2.01,Amber,,
+Barclays Delaware,20200630,serious_delinquency,1.5328,max,1.46,2.01,Amber,,
+Barclays Delaware,20200930,serious_delinquency,1.1989,max,1.46,2.01,Green,1.3937,-0.1948
+Barclays Delaware,20201231,serious_delinquency,1.4952,max,1.46,2.01,Amber,1.5014,-0.0062
+Barclays Delaware,20210331,serious_delinquency,1.3382,max,1.46,2.01,Green,1.5796,-0.2414
+Barclays Delaware,20210630,serious_delinquency,0.9788,max,1.46,2.01,Green,1.5328,-0.554
+Barclays Delaware,20210930,serious_delinquency,0.838,max,1.46,2.01,Green,1.1989,-0.3609
+Barclays Delaware,20211231,serious_delinquency,0.8764,max,1.46,2.01,Green,1.4952,-0.6188
+Barclays Delaware,20220331,serious_delinquency,0.9294,max,1.46,2.01,Green,1.3382,-0.4088
+Barclays Delaware,20220630,serious_delinquency,0.7315,max,1.46,2.01,Green,0.9788,-0.2473
+Barclays Delaware,20220930,serious_delinquency,0.8852,max,1.46,2.01,Green,0.838,0.0472
+Barclays Delaware,20221231,serious_delinquency,1.243,max,1.46,2.01,Green,0.8764,0.3666
+Barclays Delaware,20230331,serious_delinquency,1.2645,max,1.46,2.01,Green,0.9294,0.3351
+Barclays Delaware,20230630,serious_delinquency,1.3001,max,1.46,2.01,Green,0.7315,0.5686
+Barclays Delaware,20230930,serious_delinquency,1.4202,max,1.46,2.01,Green,0.8852,0.535
+Barclays Delaware,20231231,serious_delinquency,1.5791,max,1.46,2.01,Amber,1.243,0.3361
+Barclays Delaware,20240331,serious_delinquency,1.761,max,1.46,2.01,Amber,1.2645,0.4965
+Barclays Delaware,20240630,serious_delinquency,1.6534,max,1.46,2.01,Amber,1.3001,0.3533
+Barclays Delaware,20240930,serious_delinquency,1.646,max,1.46,2.01,Amber,1.4202,0.2258
+Barclays Delaware,20241231,serious_delinquency,1.7132,max,1.46,2.01,Amber,1.5791,0.1341
+Barclays Delaware,20250331,serious_delinquency,1.7281,max,1.46,2.01,Amber,1.761,-0.0329
+Barclays Delaware,20250630,serious_delinquency,1.6443,max,1.46,2.01,Amber,1.6534,-0.0091
+Barclays Delaware,20250930,serious_delinquency,1.6068,max,1.46,2.01,Amber,1.646,-0.0392
+Barclays Delaware,20251231,serious_delinquency,1.6998,max,1.46,2.01,Amber,1.7132,-0.0134
+Barclays Delaware,20260331,serious_delinquency,1.7816,max,1.46,2.01,Amber,1.7281,0.0535
+Barclays Delaware,20260630,serious_delinquency,1.7222,max,1.46,2.01,Amber,1.6443,0.0779
+Barclays Delaware,20260930,serious_delinquency,1.5908,max,1.46,2.01,Amber,1.6068,-0.016
+Barclays Delaware,20190930,total_capital,19.4848,min,12.5,10.0,Green,,
+Barclays Delaware,20191231,total_capital,19.5319,min,12.5,10.0,Green,,
+Barclays Delaware,20200331,total_capital,21.1439,min,12.5,10.0,Green,,
+Barclays Delaware,20200630,total_capital,22.3072,min,12.5,10.0,Green,,
+Barclays Delaware,20200930,total_capital,23.7763,min,12.5,10.0,Green,19.4848,4.2915
+Barclays Delaware,20201231,total_capital,23.9518,min,12.5,10.0,Green,19.5319,4.4199
+Barclays Delaware,20210331,total_capital,25.7579,min,12.5,10.0,Green,21.1439,4.614
+Barclays Delaware,20210630,total_capital,22.7438,min,12.5,10.0,Green,22.3072,0.4366
+Barclays Delaware,20210930,total_capital,22.2932,min,12.5,10.0,Green,23.7763,-1.4831
+Barclays Delaware,20211231,total_capital,21.2973,min,12.5,10.0,Green,23.9518,-2.6545
+Barclays Delaware,20220331,total_capital,21.4503,min,12.5,10.0,Green,25.7579,-4.3076
+Barclays Delaware,20220630,total_capital,18.3243,min,12.5,10.0,Green,22.7438,-4.4195
+Barclays Delaware,20220930,total_capital,17.6256,min,12.5,10.0,Green,22.2932,-4.6676
+Barclays Delaware,20221231,total_capital,16.6184,min,12.5,10.0,Green,21.2973,-4.6789
+Barclays Delaware,20230331,total_capital,17.0917,min,12.5,10.0,Green,21.4503,-4.3586
+Barclays Delaware,20230630,total_capital,16.594,min,12.5,10.0,Green,18.3243,-1.7303
+Barclays Delaware,20230930,total_capital,17.5579,min,12.5,10.0,Green,17.6256,-0.0677
+Barclays Delaware,20231231,total_capital,16.9581,min,12.5,10.0,Green,16.6184,0.3397
+Barclays Delaware,20240331,total_capital,16.878,min,12.5,10.0,Green,17.0917,-0.2137
+Barclays Delaware,20240630,total_capital,16.8412,min,12.5,10.0,Green,16.594,0.2472
+Barclays Delaware,20240930,total_capital,16.874,min,12.5,10.0,Green,17.5579,-0.6839
+Barclays Delaware,20241231,total_capital,16.5672,min,12.5,10.0,Green,16.9581,-0.3909
+Barclays Delaware,20250331,total_capital,17.3778,min,12.5,10.0,Green,16.878,0.4998
+Barclays Delaware,20250630,total_capital,18.0049,min,12.5,10.0,Green,16.8412,1.1637
+Barclays Delaware,20250930,total_capital,17.3751,min,12.5,10.0,Green,16.874,0.5011
+Barclays Delaware,20251231,total_capital,16.5613,min,12.5,10.0,Green,16.5672,-0.0059
+Barclays Delaware,20260331,total_capital,17.2722,min,12.5,10.0,Green,17.3778,-0.1056
+Barclays Delaware,20260630,total_capital,17.044,min,12.5,10.0,Green,18.0049,-0.9609
+Barclays Delaware,20260930,total_capital,15.9059,min,12.5,10.0,Green,17.3751,-1.4692
+Capital One,20190930,cet1,14.04,min,9.0,6.5,Green,,
+Capital One,20191231,cet1,13.35,min,9.0,6.5,Green,,
+Capital One,20200331,cet1,13.0,min,9.0,6.5,Green,,
+Capital One,20200630,cet1,11.81,min,9.0,6.5,Green,,
+Capital One,20200930,cet1,12.1,min,9.0,6.5,Green,14.04,-1.94
+Capital One,20201231,cet1,12.42,min,9.0,6.5,Green,13.35,-0.93
+Capital One,20210331,cet1,13.06,min,9.0,6.5,Green,13.0,0.06
+Capital One,20210630,cet1,12.58,min,9.0,6.5,Green,11.81,0.77
+Capital One,20210930,cet1,11.7,min,9.0,6.5,Green,12.1,-0.4
+Capital One,20211231,cet1,11.1,min,9.0,6.5,Green,12.42,-1.32
+Capital One,20220331,cet1,11.22,min,9.0,6.5,Green,13.06,-1.84
+Capital One,20220630,cet1,11.07,min,9.0,6.5,Green,12.58,-1.51
+Capital One,20220930,cet1,11.07,min,9.0,6.5,Green,11.7,-0.63
+Capital One,20221231,cet1,13.08,min,9.0,6.5,Green,11.1,1.98
+Capital One,20230331,cet1,12.92,min,9.0,6.5,Green,11.22,1.7
+Capital One,20230630,cet1,13.0,min,9.0,6.5,Green,11.07,1.93
+Capital One,20230930,cet1,13.17,min,9.0,6.5,Green,11.07,2.1
+Capital One,20231231,cet1,13.05,min,9.0,6.5,Green,13.08,-0.03
+Capital One,20240331,cet1,13.37,min,9.0,6.5,Green,12.92,0.45
+Capital One,20240630,cet1,13.53,min,9.0,6.5,Green,13.0,0.53
+Capital One,20240930,cet1,14.02,min,9.0,6.5,Green,13.17,0.85
+Capital One,20241231,cet1,13.63,min,9.0,6.5,Green,13.05,0.58
+Capital One,20250331,cet1,13.94,min,9.0,6.5,Green,13.37,0.57
+Capital One,20250630,cet1,13.59,min,9.0,6.5,Green,13.53,0.06
+Capital One,20250930,cet1,13.46,min,9.0,6.5,Green,14.02,-0.56
+Capital One,20251231,cet1,13.44,min,9.0,6.5,Green,13.63,-0.19
+Capital One,20260331,cet1,13.73,min,9.0,6.5,Green,13.94,-0.21
+Capital One,20260630,cet1,13.21,min,9.0,6.5,Green,13.59,-0.38
+Capital One,20260930,cet1,12.72,min,9.0,6.5,Green,13.46,-0.74
+Capital One,20190930,early_delinquency,1.6755,max,1.37,2.08,Amber,,
+Capital One,20191231,early_delinquency,1.7467,max,1.37,2.08,Amber,,
+Capital One,20200331,early_delinquency,1.6486,max,1.37,2.08,Amber,,
+Capital One,20200630,early_delinquency,1.1959,max,1.37,2.08,Green,,
+Capital One,20200930,early_delinquency,1.1491,max,1.37,2.08,Green,1.6755,-0.5264
+Capital One,20201231,early_delinquency,1.2935,max,1.37,2.08,Green,1.7467,-0.4532
+Capital One,20210331,early_delinquency,0.987,max,1.37,2.08,Green,1.6486,-0.6616
+Capital One,20210630,early_delinquency,0.865,max,1.37,2.08,Green,1.1959,-0.3309
+Capital One,20210930,early_delinquency,1.0636,max,1.37,2.08,Green,1.1491,-0.0855
+Capital One,20211231,early_delinquency,1.1595,max,1.37,2.08,Green,1.2935,-0.134
+Capital One,20220331,early_delinquency,1.2077,max,1.37,2.08,Green,0.987,0.2207
+Capital One,20220630,early_delinquency,1.281,max,1.37,2.08,Green,0.865,0.416
+Capital One,20220930,early_delinquency,1.5886,max,1.37,2.08,Amber,1.0636,0.525
+Capital One,20221231,early_delinquency,1.7608,max,1.37,2.08,Amber,1.1595,0.6013
+Capital One,20230331,early_delinquency,1.789,max,1.37,2.08,Amber,1.2077,0.5813
+Capital One,20230630,early_delinquency,1.9242,max,1.37,2.08,Amber,1.281,0.6432
+Capital One,20230930,early_delinquency,2.2226,max,1.37,2.08,Red,1.5886,0.634
+Capital One,20231231,early_delinquency,2.3246,max,1.37,2.08,Red,1.7608,0.5638
+Capital One,20240331,early_delinquency,2.1747,max,1.37,2.08,Red,1.789,0.3857
+Capital One,20240630,early_delinquency,2.1683,max,1.37,2.08,Red,1.9242,0.2441
+Capital One,20240930,early_delinquency,2.3294,max,1.37,2.08,Red,2.2226,0.1068
+Capital One,20241231,early_delinquency,2.2367,max,1.37,2.08,Red,2.3246,-0.0879
+Capital One,20250331,early_delinquency,2.1101,max,1.37,2.08,Red,2.1747,-0.0646
+Capital One,20250630,early_delinquency,2.0444,max,1.37,2.08,Amber,2.1683,-0.1239
+Capital One,20250930,early_delinquency,2.2565,max,1.37,2.08,Red,2.3294,-0.0729
+Capital One,20251231,early_delinquency,2.2148,max,1.37,2.08,Red,2.2367,-0.0219
+Capital One,20260331,early_delinquency,2.0151,max,1.37,2.08,Amber,2.1101,-0.095
+Capital One,20260630,early_delinquency,1.9575,max,1.37,2.08,Amber,2.0444,-0.0869
+Capital One,20260930,early_delinquency,2.2298,max,1.37,2.08,Red,2.2565,-0.0267
+Capital One,20190930,leverage,9.4175,min,6.0,5.0,Green,,
+Capital One,20191231,leverage,9.2356,min,6.0,5.0,Green,,
+Capital One,20200331,leverage,8.7892,min,6.0,5.0,Green,,
+Capital One,20200630,leverage,7.2818,min,6.0,5.0,Green,,
+Capital One,20200930,leverage,7.366,min,6.0,5.0,Green,9.4175,-2.0515
+Capital One,20201231,leverage,7.6485,min,6.0,5.0,Green,9.2356,-1.5871
+Capital One,20210331,leverage,7.9833,min,6.0,5.0,Green,8.7892,-0.8059
+Capital One,20210630,leverage,7.863,min,6.0,5.0,Green,7.2818,0.5812
+Capital One,20210930,leverage,7.5937,min,6.0,5.0,Green,7.366,0.2277
+Capital One,20211231,leverage,7.3732,min,6.0,5.0,Green,7.6485,-0.2753
+Capital One,20220331,leverage,7.4715,min,6.0,5.0,Green,7.9833,-0.5118
+Capital One,20220630,leverage,7.5198,min,6.0,5.0,Green,7.863,-0.3432
+Capital One,20220930,leverage,7.3417,min,6.0,5.0,Green,7.5937,-0.252
+Capital One,20221231,leverage,10.5293,min,6.0,5.0,Green,7.3732,3.1561
+Capital One,20230331,leverage,10.0999,min,6.0,5.0,Green,7.4715,2.6284
+Capital One,20230630,leverage,10.1696,min,6.0,5.0,Green,7.5198,2.6498
+Capital One,20230930,leverage,10.3003,min,6.0,5.0,Green,7.3417,2.9586
+Capital One,20231231,leverage,10.3042,min,6.0,5.0,Green,10.5293,-0.2251
+Capital One,20240331,leverage,10.4653,min,6.0,5.0,Green,10.0999,0.3654
+Capital One,20240630,leverage,10.5517,min,6.0,5.0,Green,10.1696,0.3821
+Capital One,20240930,leverage,10.9143,min,6.0,5.0,Green,10.3003,0.614
+Capital One,20241231,leverage,10.6864,min,6.0,5.0,Green,10.3042,0.3822
+Capital One,20250331,leverage,10.8168,min,6.0,5.0,Green,10.4653,0.3515
+Capital One,20250630,leverage,12.6089,min,6.0,5.0,Green,10.5517,2.0572
+Capital One,20250930,leverage,10.9418,min,6.0,5.0,Green,10.9143,0.0275
+Capital One,20251231,leverage,10.8977,min,6.0,5.0,Green,10.6864,0.2113
+Capital One,20260331,leverage,10.802,min,6.0,5.0,Green,10.8168,-0.0148
+Capital One,20260630,leverage,10.5822,min,6.0,5.0,Green,12.6089,-2.0267
+Capital One,20260930,leverage,10.3442,min,6.0,5.0,Green,10.9418,-0.5976
+Capital One,20190930,nco_rate,3.8388,max,4.01,5.17,Green,,
+Capital One,20191231,nco_rate,4.0527,max,4.01,5.17,Amber,,
+Capital One,20200331,nco_rate,4.3338,max,4.01,5.17,Amber,,
+Capital One,20200630,nco_rate,4.1809,max,4.01,5.17,Amber,,
+Capital One,20200930,nco_rate,3.5408,max,4.01,5.17,Green,3.8388,-0.298
+Capital One,20201231,nco_rate,2.5871,max,4.01,5.17,Green,4.0527,-1.4656
+Capital One,20210331,nco_rate,2.5812,max,4.01,5.17,Green,4.3338,-1.7526
+Capital One,20210630,nco_rate,2.3326,max,4.01,5.17,Green,4.1809,-1.8483
+Capital One,20210930,nco_rate,1.5052,max,4.01,5.17,Green,3.5408,-2.0356
+Capital One,20211231,nco_rate,1.4408,max,4.01,5.17,Green,2.5871,-1.1463
+Capital One,20220331,nco_rate,2.0264,max,4.01,5.17,Green,2.5812,-0.5548
+Capital One,20220630,nco_rate,2.2525,max,4.01,5.17,Green,2.3326,-0.0801
+Capital One,20220930,nco_rate,2.1864,max,4.01,5.17,Green,1.5052,0.6812
+Capital One,20221231,nco_rate,2.9538,max,4.01,5.17,Green,1.4408,1.513
+Capital One,20230331,nco_rate,3.6985,max,4.01,5.17,Green,2.0264,1.6721
+Capital One,20230630,nco_rate,4.1813,max,4.01,5.17,Amber,2.2525,1.9288
+Capital One,20230930,nco_rate,4.356,max,4.01,5.17,Amber,2.1864,2.1696
+Capital One,20231231,nco_rate,5.1451,max,4.01,5.17,Amber,2.9538,2.1913
+Capital One,20240331,nco_rate,5.8534,max,4.01,5.17,Red,3.6985,2.1549
+Capital One,20240630,nco_rate,5.9114,max,4.01,5.17,Red,4.1813,1.7301
+Capital One,20240930,nco_rate,5.6112,max,4.01,5.17,Red,4.356,1.2552
+Capital One,20241231,nco_rate,5.7811,max,4.01,5.17,Red,5.1451,0.636
+Capital One,20250331,nco_rate,5.9019,max,4.01,5.17,Red,5.8534,0.0485
+Capital One,20250630,nco_rate,4.245,max,4.01,5.17,Amber,5.9114,-1.6664
+Capital One,20250930,nco_rate,4.7364,max,4.01,5.17,Amber,5.6112,-0.8748
+Capital One,20251231,nco_rate,5.0187,max,4.01,5.17,Amber,5.7811,-0.7624
+Capital One,20260331,nco_rate,5.1375,max,4.01,5.17,Amber,5.9019,-0.7644
+Capital One,20260630,nco_rate,4.8291,max,4.01,5.17,Amber,4.245,0.5841
+Capital One,20260930,nco_rate,4.0901,max,4.01,5.17,Amber,4.7364,-0.6463
+Capital One,20190930,serious_delinquency,1.6939,max,1.46,2.01,Amber,,
+Capital One,20191231,serious_delinquency,1.8517,max,1.46,2.01,Amber,,
+Capital One,20200331,serious_delinquency,2.0328,max,1.46,2.01,Red,,
+Capital One,20200630,serious_delinquency,1.6875,max,1.46,2.01,Amber,,
+Capital One,20200930,serious_delinquency,1.2819,max,1.46,2.01,Green,1.6939,-0.412
+Capital One,20201231,serious_delinquency,1.3389,max,1.46,2.01,Green,1.8517,-0.5128
+Capital One,20210331,serious_delinquency,1.3894,max,1.46,2.01,Green,2.0328,-0.6434
+Capital One,20210630,serious_delinquency,0.9811,max,1.46,2.01,Green,1.6875,-0.7064
+Capital One,20210930,serious_delinquency,0.992,max,1.46,2.01,Green,1.2819,-0.2899
+Capital One,20211231,serious_delinquency,1.1345,max,1.46,2.01,Green,1.3389,-0.2044
+Capital One,20220331,serious_delinquency,1.2677,max,1.46,2.01,Green,1.3894,-0.1217
+Capital One,20220630,serious_delinquency,1.1963,max,1.46,2.01,Green,0.9811,0.2152
+Capital One,20220930,serious_delinquency,1.4419,max,1.46,2.01,Green,0.992,0.4499
+Capital One,20221231,serious_delinquency,1.7088,max,1.46,2.01,Amber,1.1345,0.5743
+Capital One,20230331,serious_delinquency,1.9119,max,1.46,2.01,Amber,1.2677,0.6442
+Capital One,20230630,serious_delinquency,1.89,max,1.46,2.01,Amber,1.1963,0.6937
+Capital One,20230930,serious_delinquency,2.1831,max,1.46,2.01,Red,1.4419,0.7412
+Capital One,20231231,serious_delinquency,2.4343,max,1.46,2.01,Red,1.7088,0.7255
+Capital One,20240331,serious_delinquency,2.5113,max,1.46,2.01,Red,1.9119,0.5994
+Capital One,20240630,serious_delinquency,2.292,max,1.46,2.01,Red,1.89,0.402
+Capital One,20240930,serious_delinquency,2.441,max,1.46,2.01,Red,2.1831,0.2579
+Capital One,20241231,serious_delinquency,2.4997,max,1.46,2.01,Red,2.4343,0.0654
+Capital One,20250331,serious_delinquency,2.4027,max,1.46,2.01,Red,2.5113,-0.1086
+Capital One,20250630,serious_delinquency,2.0737,max,1.46,2.01,Red,2.292,-0.2183
+Capital One,20250930,serious_delinquency,2.1859,max,1.46,2.01,Red,2.441,-0.2551
+Capital One,20251231,serious_delinquency,2.3067,max,1.46,2.01,Red,2.4997,-0.193
+Capital One,20260331,serious_delinquency,2.2393,max,1.46,2.01,Red,2.4027,-0.1634
+Capital One,20260630,serious_delinquency,1.9428,max,1.46,2.01,Amber,2.0737,-0.1309
+Capital One,20260930,serious_delinquency,2.1008,max,1.46,2.01,Red,2.1859,-0.0851
+Capital One,20190930,total_capital,15.1755,min,12.5,10.0,Green,,
+Capital One,20191231,total_capital,14.4816,min,12.5,10.0,Green,,
+Capital One,20200331,total_capital,14.2542,min,12.5,10.0,Green,,
+Capital One,20200630,total_capital,13.0698,min,12.5,10.0,Green,,
+Capital One,20200930,total_capital,13.3592,min,12.5,10.0,Green,15.1755,-1.8163
+Capital One,20201231,total_capital,13.6746,min,12.5,10.0,Green,14.4816,-0.807
+Capital One,20210331,total_capital,14.3107,min,12.5,10.0,Green,14.2542,0.0565
+Capital One,20210630,total_capital,13.8275,min,12.5,10.0,Green,13.0698,0.7577
+Capital One,20210930,total_capital,12.941,min,12.5,10.0,Green,13.3592,-0.4182
+Capital One,20211231,total_capital,12.2462,min,12.5,10.0,Amber,13.6746,-1.4284
+Capital One,20220331,total_capital,12.4538,min,12.5,10.0,Amber,14.3107,-1.8569
+Capital One,20220630,total_capital,12.3227,min,12.5,10.0,Amber,13.8275,-1.5048
+Capital One,20220930,total_capital,12.3185,min,12.5,10.0,Amber,12.941,-0.6225
+Capital One,20221231,total_capital,14.3559,min,12.5,10.0,Green,12.2462,2.1097
+Capital One,20230331,total_capital,14.2011,min,12.5,10.0,Green,12.4538,1.7473
+Capital One,20230630,total_capital,14.2779,min,12.5,10.0,Green,12.3227,1.9552
+Capital One,20230930,total_capital,14.4502,min,12.5,10.0,Green,12.3185,2.1317
+Capital One,20231231,total_capital,14.3328,min,12.5,10.0,Green,14.3559,-0.0231
+Capital One,20240331,total_capital,14.6523,min,12.5,10.0,Green,14.2011,0.4512
+Capital One,20240630,total_capital,14.8221,min,12.5,10.0,Green,14.2779,0.5442
+Capital One,20240930,total_capital,15.5806,min,12.5,10.0,Green,14.4502,1.1304
+Capital One,20241231,total_capital,15.1846,min,12.5,10.0,Green,14.3328,0.8518
+Capital One,20250331,total_capital,15.4911,min,12.5,10.0,Green,14.6523,0.8388
+Capital One,20250630,total_capital,15.2935,min,12.5,10.0,Green,14.8221,0.4714
+Capital One,20250930,total_capital,15.1377,min,12.5,10.0,Green,15.5806,-0.4429
+Capital One,20251231,total_capital,15.1174,min,12.5,10.0,Green,15.1846,-0.0672
+Capital One,20260331,total_capital,15.4122,min,12.5,10.0,Green,15.4911,-0.0789
+Capital One,20260630,total_capital,14.8782,min,12.5,10.0,Green,15.2935,-0.4153
+Capital One,20260930,total_capital,14.3632,min,12.5,10.0,Green,15.1377,-0.7745
+Citibank,20190930,cet1,12.42,min,9.0,6.5,Green,,
+Citibank,20191231,cet1,12.67,min,9.0,6.5,Green,,
+Citibank,20200331,cet1,12.62,min,9.0,6.5,Green,,
+Citibank,20200630,cet1,13.58,min,9.0,6.5,Green,,
+Citibank,20200930,cet1,13.56,min,9.0,6.5,Green,12.42,1.14
+Citibank,20201231,cet1,13.55,min,9.0,6.5,Green,12.67,0.88
+Citibank,20210331,cet1,13.48,min,9.0,6.5,Green,12.62,0.86
+Citibank,20210630,cet1,13.31,min,9.0,6.5,Green,13.58,-0.27
+Citibank,20210930,cet1,13.32,min,9.0,6.5,Green,13.56,-0.24
+Citibank,20211231,cet1,13.92,min,9.0,6.5,Green,13.55,0.37
+Citibank,20220331,cet1,13.6,min,9.0,6.5,Green,13.48,0.12
+Citibank,20220630,cet1,14.03,min,9.0,6.5,Green,13.31,0.72
+Citibank,20220930,cet1,14.06,min,9.0,6.5,Green,13.32,0.74
+Citibank,20221231,cet1,14.75,min,9.0,6.5,Green,13.92,0.83
+Citibank,20230331,cet1,14.54,min,9.0,6.5,Green,13.6,0.94
+Citibank,20230630,cet1,14.36,min,9.0,6.5,Green,14.03,0.33
+Citibank,20230930,cet1,14.66,min,9.0,6.5,Green,14.06,0.6
+Citibank,20231231,cet1,13.92,min,9.0,6.5,Green,14.75,-0.83
+Citibank,20240331,cet1,14.04,min,9.0,6.5,Green,14.54,-0.5
+Citibank,20240630,cet1,14.11,min,9.0,6.5,Green,14.36,-0.25
+Citibank,20240930,cet1,13.93,min,9.0,6.5,Green,14.66,-0.73
+Citibank,20241231,cet1,13.83,min,9.0,6.5,Green,13.92,-0.09
+Citibank,20250331,cet1,13.97,min,9.0,6.5,Green,14.04,-0.07
+Citibank,20250630,cet1,13.76,min,9.0,6.5,Green,14.11,-0.35
+Citibank,20250930,cet1,14.01,min,9.0,6.5,Green,13.93,0.08
+Citibank,20251231,cet1,14.33,min,9.0,6.5,Green,13.83,0.5
+Citibank,20260331,cet1,13.77,min,9.0,6.5,Green,13.97,-0.2
+Citibank,20260630,cet1,13.79,min,9.0,6.5,Green,13.76,0.03
+Citibank,20260930,cet1,13.67,min,9.0,6.5,Green,14.01,-0.34
+Citibank,20190930,early_delinquency,1.242,max,1.37,2.08,Green,,
+Citibank,20191231,early_delinquency,1.1798,max,1.37,2.08,Green,,
+Citibank,20200331,early_delinquency,1.2119,max,1.37,2.08,Green,,
+Citibank,20200630,early_delinquency,0.9796,max,1.37,2.08,Green,,
+Citibank,20200930,early_delinquency,0.9375,max,1.37,2.08,Green,1.242,-0.3045
+Citibank,20201231,early_delinquency,1.0,max,1.37,2.08,Green,1.1798,-0.1798
+Citibank,20210331,early_delinquency,0.8568,max,1.37,2.08,Green,1.2119,-0.3551
+Citibank,20210630,early_delinquency,0.6746,max,1.37,2.08,Green,0.9796,-0.305
+Citibank,20210930,early_delinquency,0.7218,max,1.37,2.08,Green,0.9375,-0.2157
+Citibank,20211231,early_delinquency,0.7049,max,1.37,2.08,Green,1.0,-0.2951
+Citibank,20220331,early_delinquency,0.7808,max,1.37,2.08,Green,0.8568,-0.076
+Citibank,20220630,early_delinquency,0.7438,max,1.37,2.08,Green,0.6746,0.0692
+Citibank,20220930,early_delinquency,0.895,max,1.37,2.08,Green,0.7218,0.1732
+Citibank,20221231,early_delinquency,0.977,max,1.37,2.08,Green,0.7049,0.2721
+Citibank,20230331,early_delinquency,1.036,max,1.37,2.08,Green,0.7808,0.2552
+Citibank,20230630,early_delinquency,1.1117,max,1.37,2.08,Green,0.7438,0.3679
+Citibank,20230930,early_delinquency,1.3225,max,1.37,2.08,Green,0.895,0.4275
+Citibank,20231231,early_delinquency,1.3644,max,1.37,2.08,Green,0.977,0.3874
+Citibank,20240331,early_delinquency,1.3495,max,1.37,2.08,Green,1.036,0.3135
+Citibank,20240630,early_delinquency,1.2706,max,1.37,2.08,Green,1.1117,0.1589
+Citibank,20240930,early_delinquency,1.4111,max,1.37,2.08,Amber,1.3225,0.0886
+Citibank,20241231,early_delinquency,1.3388,max,1.37,2.08,Green,1.3644,-0.0256
+Citibank,20250331,early_delinquency,1.3342,max,1.37,2.08,Green,1.3495,-0.0153
+Citibank,20250630,early_delinquency,1.2441,max,1.37,2.08,Green,1.2706,-0.0265
+Citibank,20250930,early_delinquency,1.3392,max,1.37,2.08,Green,1.4111,-0.0719
+Citibank,20251231,early_delinquency,1.3396,max,1.37,2.08,Green,1.3388,0.0008
+Citibank,20260331,early_delinquency,1.3058,max,1.37,2.08,Green,1.3342,-0.0284
+Citibank,20260630,early_delinquency,1.2635,max,1.37,2.08,Green,1.2441,0.0194
+Citibank,20260930,early_delinquency,1.2675,max,1.37,2.08,Green,1.3392,-0.0717
+Citibank,20190930,leverage,9.1086,min,6.0,5.0,Green,,
+Citibank,20191231,leverage,9.1005,min,6.0,5.0,Green,,
+Citibank,20200331,leverage,9.0616,min,6.0,5.0,Green,,
+Citibank,20200630,leverage,8.4881,min,6.0,5.0,Green,,
+Citibank,20200930,leverage,8.5862,min,6.0,5.0,Green,9.1086,-0.5224
+Citibank,20201231,leverage,8.6954,min,6.0,5.0,Green,9.1005,-0.4051
+Citibank,20210331,leverage,9.0004,min,6.0,5.0,Green,9.0616,-0.0612
+Citibank,20210630,leverage,8.9431,min,6.0,5.0,Green,8.4881,0.455
+Citibank,20210930,leverage,8.8882,min,6.0,5.0,Green,8.5862,0.302
+Citibank,20211231,leverage,8.7626,min,6.0,5.0,Green,8.6954,0.0672
+Citibank,20220331,leverage,8.8092,min,6.0,5.0,Green,9.0004,-0.1912
+Citibank,20220630,leverage,8.8682,min,6.0,5.0,Green,8.9431,-0.0749
+Citibank,20220930,leverage,8.8564,min,6.0,5.0,Green,8.8882,-0.0318
+Citibank,20221231,leverage,8.7258,min,6.0,5.0,Green,8.7626,-0.0368
+Citibank,20230331,leverage,8.8239,min,6.0,5.0,Green,8.8092,0.0147
+Citibank,20230630,leverage,8.8884,min,6.0,5.0,Green,8.8682,0.0202
+Citibank,20230930,leverage,9.1656,min,6.0,5.0,Green,8.8564,0.3092
+Citibank,20231231,leverage,8.9546,min,6.0,5.0,Green,8.7258,0.2288
+Citibank,20240331,leverage,8.9954,min,6.0,5.0,Green,8.8239,0.1715
+Citibank,20240630,leverage,8.9861,min,6.0,5.0,Green,8.8884,0.0977
+Citibank,20240930,leverage,9.0431,min,6.0,5.0,Green,9.1656,-0.1225
+Citibank,20241231,leverage,9.0142,min,6.0,5.0,Green,8.9546,0.0596
+Citibank,20250331,leverage,9.1828,min,6.0,5.0,Green,8.9954,0.1874
+Citibank,20250630,leverage,8.9502,min,6.0,5.0,Green,8.9861,-0.0359
+Citibank,20250930,leverage,8.7754,min,6.0,5.0,Green,9.0431,-0.2677
+Citibank,20251231,leverage,8.6001,min,6.0,5.0,Green,9.0142,-0.4141
+Citibank,20260331,leverage,8.1633,min,6.0,5.0,Green,9.1828,-1.0195
+Citibank,20260630,leverage,7.8722,min,6.0,5.0,Green,8.9502,-1.078
+Citibank,20260930,leverage,7.6463,min,6.0,5.0,Green,8.7754,-1.1291
+Citibank,20190930,nco_rate,3.5967,max,4.01,5.17,Green,,
+Citibank,20191231,nco_rate,3.5993,max,4.01,5.17,Green,,
+Citibank,20200331,nco_rate,3.8771,max,4.01,5.17,Green,,
+Citibank,20200630,nco_rate,4.1246,max,4.01,5.17,Amber,,
+Citibank,20200930,nco_rate,3.5772,max,4.01,5.17,Green,3.5967,-0.0195
+Citibank,20201231,nco_rate,2.7539,max,4.01,5.17,Green,3.5993,-0.8454
+Citibank,20210331,nco_rate,3.1377,max,4.01,5.17,Green,3.8771,-0.7394
+Citibank,20210630,nco_rate,2.651,max,4.01,5.17,Green,4.1246,-1.4736
+Citibank,20210930,nco_rate,1.9556,max,4.01,5.17,Green,3.5772,-1.6216
+Citibank,20211231,nco_rate,1.6164,max,4.01,5.17,Green,2.7539,-1.1375
+Citibank,20220331,nco_rate,1.6197,max,4.01,5.17,Green,3.1377,-1.518
+Citibank,20220630,nco_rate,1.7683,max,4.01,5.17,Green,2.651,-0.8827
+Citibank,20220930,nco_rate,1.869,max,4.01,5.17,Green,1.9556,-0.0866
+Citibank,20221231,nco_rate,2.1596,max,4.01,5.17,Green,1.6164,0.5432
+Citibank,20230331,nco_rate,2.7069,max,4.01,5.17,Green,1.6197,1.0872
+Citibank,20230630,nco_rate,3.0815,max,4.01,5.17,Green,1.7683,1.3132
+Citibank,20230930,nco_rate,3.3179,max,4.01,5.17,Green,1.869,1.4489
+Citibank,20231231,nco_rate,3.9028,max,4.01,5.17,Green,2.1596,1.7432
+Citibank,20240331,nco_rate,4.385,max,4.01,5.17,Amber,2.7069,1.6781
+Citibank,20240630,nco_rate,4.5476,max,4.01,5.17,Amber,3.0815,1.4661
+Citibank,20240930,nco_rate,4.3172,max,4.01,5.17,Amber,3.3179,0.9993
+Citibank,20241231,nco_rate,4.3107,max,4.01,5.17,Amber,3.9028,0.4079
+Citibank,20250331,nco_rate,4.5118,max,4.01,5.17,Amber,4.385,0.1268
+Citibank,20250630,nco_rate,4.3206,max,4.01,5.17,Amber,4.5476,-0.227
+Citibank,20250930,nco_rate,3.9775,max,4.01,5.17,Green,4.3172,-0.3397
+Citibank,20251231,nco_rate,3.9121,max,4.01,5.17,Green,4.3107,-0.3986
+Citibank,20260331,nco_rate,3.9176,max,4.01,5.17,Green,4.5118,-0.5942
+Citibank,20260630,nco_rate,4.1212,max,4.01,5.17,Amber,4.3206,-0.1994
+Citibank,20260930,nco_rate,3.6169,max,4.01,5.17,Green,3.9775,-0.3606
+Citibank,20190930,serious_delinquency,1.2551,max,1.46,2.01,Green,,
+Citibank,20191231,serious_delinquency,1.3163,max,1.46,2.01,Green,,
+Citibank,20200331,serious_delinquency,1.3748,max,1.46,2.01,Green,,
+Citibank,20200630,serious_delinquency,1.3009,max,1.46,2.01,Green,,
+Citibank,20200930,serious_delinquency,1.011,max,1.46,2.01,Green,1.2551,-0.2441
+Citibank,20201231,serious_delinquency,1.1582,max,1.46,2.01,Green,1.3163,-0.1581
+Citibank,20210331,serious_delinquency,1.0828,max,1.46,2.01,Green,1.3748,-0.292
+Citibank,20210630,serious_delinquency,0.8507,max,1.46,2.01,Green,1.3009,-0.4502
+Citibank,20210930,serious_delinquency,0.7322,max,1.46,2.01,Green,1.011,-0.2788
+Citibank,20211231,serious_delinquency,0.734,max,1.46,2.01,Green,1.1582,-0.4242
+Citibank,20220331,serious_delinquency,0.7679,max,1.46,2.01,Green,1.0828,-0.3149
+Citibank,20220630,serious_delinquency,0.7508,max,1.46,2.01,Green,0.8507,-0.0999
+Citibank,20220930,serious_delinquency,0.8108,max,1.46,2.01,Green,0.7322,0.0786
+Citibank,20221231,serious_delinquency,0.9389,max,1.46,2.01,Green,0.734,0.2049
+Citibank,20230331,serious_delinquency,1.0995,max,1.46,2.01,Green,0.7679,0.3316
+Citibank,20230630,serious_delinquency,1.1201,max,1.46,2.01,Green,0.7508,0.3693
+Citibank,20230930,serious_delinquency,1.3071,max,1.46,2.01,Green,0.8108,0.4963
+Citibank,20231231,serious_delinquency,1.4816,max,1.46,2.01,Amber,0.9389,0.5427
+Citibank,20240331,serious_delinquency,1.5919,max,1.46,2.01,Amber,1.0995,0.4924
+Citibank,20240630,serious_delinquency,1.4812,max,1.46,2.01,Amber,1.1201,0.3611
+Citibank,20240930,serious_delinquency,1.5218,max,1.46,2.01,Amber,1.3071,0.2147
+Citibank,20241231,serious_delinquency,1.5684,max,1.46,2.01,Amber,1.4816,0.0868
+Citibank,20250331,serious_delinquency,1.5533,max,1.46,2.01,Amber,1.5919,-0.0386
+Citibank,20250630,serious_delinquency,1.4126,max,1.46,2.01,Green,1.4812,-0.0686
+Citibank,20250930,serious_delinquency,1.4135,max,1.46,2.01,Green,1.5218,-0.1083
+Citibank,20251231,serious_delinquency,1.4533,max,1.46,2.01,Green,1.5684,-0.1151
+Citibank,20260331,serious_delinquency,1.5083,max,1.46,2.01,Amber,1.5533,-0.045
+Citibank,20260630,serious_delinquency,1.3204,max,1.46,2.01,Green,1.4126,-0.0922
+Citibank,20260930,serious_delinquency,1.3174,max,1.46,2.01,Green,1.4135,-0.0961
+Citibank,20190930,total_capital,14.8666,min,12.5,10.0,Green,,
+Citibank,20191231,total_capital,15.2448,min,12.5,10.0,Green,,
+Citibank,20200331,total_capital,14.931,min,12.5,10.0,Green,,
+Citibank,20200630,total_capital,15.5579,min,12.5,10.0,Green,,
+Citibank,20200930,total_capital,15.4627,min,12.5,10.0,Green,14.8666,0.5961
+Citibank,20201231,total_capital,15.4187,min,12.5,10.0,Green,15.2448,0.1739
+Citibank,20210331,total_capital,15.4328,min,12.5,10.0,Green,14.931,0.5018
+Citibank,20210630,total_capital,15.4927,min,12.5,10.0,Green,15.5579,-0.0652
+Citibank,20210930,total_capital,15.5701,min,12.5,10.0,Green,15.4627,0.1074
+Citibank,20211231,total_capital,16.3867,min,12.5,10.0,Green,15.4187,0.968
+Citibank,20220331,total_capital,15.6623,min,12.5,10.0,Green,15.4328,0.2295
+Citibank,20220630,total_capital,15.7692,min,12.5,10.0,Green,15.4927,0.2765
+Citibank,20220930,total_capital,15.7032,min,12.5,10.0,Green,15.5701,0.1331
+Citibank,20221231,total_capital,16.291,min,12.5,10.0,Green,16.3867,-0.0957
+Citibank,20230331,total_capital,16.0113,min,12.5,10.0,Green,15.6623,0.349
+Citibank,20230630,total_capital,15.8286,min,12.5,10.0,Green,15.7692,0.0594
+Citibank,20230930,total_capital,16.1546,min,12.5,10.0,Green,15.7032,0.4514
+Citibank,20231231,total_capital,15.2012,min,12.5,10.0,Green,16.291,-1.0898
+Citibank,20240331,total_capital,15.3528,min,12.5,10.0,Green,16.0113,-0.6585
+Citibank,20240630,total_capital,15.4324,min,12.5,10.0,Green,15.8286,-0.3962
+Citibank,20240930,total_capital,15.2179,min,12.5,10.0,Green,16.1546,-0.9367
+Citibank,20241231,total_capital,14.9255,min,12.5,10.0,Green,15.2012,-0.2757
+Citibank,20250331,total_capital,15.0496,min,12.5,10.0,Green,15.3528,-0.3032
+Citibank,20250630,total_capital,14.8288,min,12.5,10.0,Green,15.4324,-0.6036
+Citibank,20250930,total_capital,15.09,min,12.5,10.0,Green,15.2179,-0.1279
+Citibank,20251231,total_capital,15.2152,min,12.5,10.0,Green,14.9255,0.2897
+Citibank,20260331,total_capital,14.6774,min,12.5,10.0,Green,15.0496,-0.3722
+Citibank,20260630,total_capital,14.7054,min,12.5,10.0,Green,14.8288,-0.1234
+Citibank,20260930,total_capital,14.2931,min,12.5,10.0,Green,15.09,-0.7969
+Goldman Sachs,20190930,cet1,11.23,min,9.0,6.5,Green,,
+Goldman Sachs,20191231,cet1,11.28,min,9.0,6.5,Green,,
+Goldman Sachs,20200331,cet1,10.91,min,9.0,6.5,Green,,
+Goldman Sachs,20200630,cet1,11.2,min,9.0,6.5,Green,,
+Goldman Sachs,20200930,cet1,12.32,min,9.0,6.5,Green,11.23,1.09
+Goldman Sachs,20201231,cet1,11.1,min,9.0,6.5,Green,11.28,-0.18
+Goldman Sachs,20210331,cet1,10.51,min,9.0,6.5,Green,10.91,-0.4
+Goldman Sachs,20210630,cet1,10.72,min,9.0,6.5,Green,11.2,-0.48
+Goldman Sachs,20210930,cet1,11.94,min,9.0,6.5,Green,12.32,-0.38
+Goldman Sachs,20211231,cet1,13.43,min,9.0,6.5,Green,11.1,2.33
+Goldman Sachs,20220331,cet1,13.41,min,9.0,6.5,Green,10.51,2.9
+Goldman Sachs,20220630,cet1,12.92,min,9.0,6.5,Green,10.72,2.2
+Goldman Sachs,20220930,cet1,13.13,min,9.0,6.5,Green,11.94,1.19
+Goldman Sachs,20221231,cet1,13.11,min,9.0,6.5,Green,13.43,-0.32
+Goldman Sachs,20230331,cet1,13.6,min,9.0,6.5,Green,13.41,0.19
+Goldman Sachs,20230630,cet1,13.19,min,9.0,6.5,Green,12.92,0.27
+Goldman Sachs,20230930,cet1,13.92,min,9.0,6.5,Green,13.13,0.79
+Goldman Sachs,20231231,cet1,14.12,min,9.0,6.5,Green,13.11,1.01
+Goldman Sachs,20240331,cet1,15.08,min,9.0,6.5,Green,13.6,1.48
+Goldman Sachs,20240630,cet1,15.81,min,9.0,6.5,Green,13.19,2.62
+Goldman Sachs,20240930,cet1,15.54,min,9.0,6.5,Green,13.92,1.62
+Goldman Sachs,20241231,cet1,16.03,min,9.0,6.5,Green,14.12,1.91
+Goldman Sachs,20250331,cet1,16.67,min,9.0,6.5,Green,15.08,1.59
+Goldman Sachs,20250630,cet1,16.27,min,9.0,6.5,Green,15.81,0.46
+Goldman Sachs,20250930,cet1,15.87,min,9.0,6.5,Green,15.54,0.33
+Goldman Sachs,20251231,cet1,15.63,min,9.0,6.5,Green,16.03,-0.4
+Goldman Sachs,20260331,cet1,14.05,min,9.0,6.5,Green,16.67,-2.62
+Goldman Sachs,20260630,cet1,13.48,min,9.0,6.5,Green,16.27,-2.79
+Goldman Sachs,20260930,cet1,11.98,min,9.0,6.5,Green,15.87,-3.89
+Goldman Sachs,20190930,early_delinquency,,max,1.37,2.08,No data,,
+Goldman Sachs,20191231,early_delinquency,1.8837,max,1.37,2.08,Amber,,
+Goldman Sachs,20200331,early_delinquency,1.6819,max,1.37,2.08,Amber,,
+Goldman Sachs,20200630,early_delinquency,0.9641,max,1.37,2.08,Green,,
+Goldman Sachs,20200930,early_delinquency,0.9285,max,1.37,2.08,Green,,
+Goldman Sachs,20201231,early_delinquency,1.0773,max,1.37,2.08,Green,1.8837,-0.8064
+Goldman Sachs,20210331,early_delinquency,0.8227,max,1.37,2.08,Green,1.6819,-0.8592
+Goldman Sachs,20210630,early_delinquency,0.9405,max,1.37,2.08,Green,0.9641,-0.0236
+Goldman Sachs,20210930,early_delinquency,1.0398,max,1.37,2.08,Green,0.9285,0.1113
+Goldman Sachs,20211231,early_delinquency,1.0472,max,1.37,2.08,Green,1.0773,-0.0301
+Goldman Sachs,20220331,early_delinquency,1.3083,max,1.37,2.08,Green,0.8227,0.4856
+Goldman Sachs,20220630,early_delinquency,1.4919,max,1.37,2.08,Amber,0.9405,0.5514
+Goldman Sachs,20220930,early_delinquency,1.6495,max,1.37,2.08,Amber,1.0398,0.6097
+Goldman Sachs,20221231,early_delinquency,1.8531,max,1.37,2.08,Amber,1.0472,0.8059
+Goldman Sachs,20230331,early_delinquency,1.8907,max,1.37,2.08,Amber,1.3083,0.5824
+Goldman Sachs,20230630,early_delinquency,2.1914,max,1.37,2.08,Red,1.4919,0.6995
+Goldman Sachs,20230930,early_delinquency,2.3787,max,1.37,2.08,Red,1.6495,0.7292
+Goldman Sachs,20231231,early_delinquency,2.3951,max,1.37,2.08,Red,1.8531,0.542
+Goldman Sachs,20240331,early_delinquency,2.0929,max,1.37,2.08,Red,1.8907,0.2022
+Goldman Sachs,20240630,early_delinquency,2.1914,max,1.37,2.08,Red,2.1914,0.0
+Goldman Sachs,20240930,early_delinquency,2.3647,max,1.37,2.08,Red,2.3787,-0.014
+Goldman Sachs,20241231,early_delinquency,2.0795,max,1.37,2.08,Amber,2.3951,-0.3156
+Goldman Sachs,20250331,early_delinquency,1.9307,max,1.37,2.08,Amber,2.0929,-0.1622
+Goldman Sachs,20250630,early_delinquency,2.0558,max,1.37,2.08,Amber,2.1914,-0.1356
+Goldman Sachs,20250930,early_delinquency,2.1332,max,1.37,2.08,Red,2.3647,-0.2315
+Goldman Sachs,20251231,early_delinquency,2.0772,max,1.37,2.08,Amber,2.0795,-0.0023
+Goldman Sachs,20260331,early_delinquency,1.9107,max,1.37,2.08,Amber,1.9307,-0.02
+Goldman Sachs,20260630,early_delinquency,1.928,max,1.37,2.08,Amber,2.0558,-0.1278
+Goldman Sachs,20260930,early_delinquency,2.2815,max,1.37,2.08,Red,2.1332,0.1483
+Goldman Sachs,20190930,leverage,13.7025,min,6.0,5.0,Green,,
+Goldman Sachs,20191231,leverage,13.2034,min,6.0,5.0,Green,,
+Goldman Sachs,20200331,leverage,12.2466,min,6.0,5.0,Green,,
+Goldman Sachs,20200630,leverage,10.6565,min,6.0,5.0,Green,,
+Goldman Sachs,20200930,leverage,10.564,min,6.0,5.0,Green,13.7025,-3.1385
+Goldman Sachs,20201231,leverage,10.7993,min,6.0,5.0,Green,13.2034,-2.4041
+Goldman Sachs,20210331,leverage,10.985,min,6.0,5.0,Green,12.2466,-1.2616
+Goldman Sachs,20210630,leverage,10.648,min,6.0,5.0,Green,10.6565,-0.0085
+Goldman Sachs,20210930,leverage,10.9005,min,6.0,5.0,Green,10.564,0.3365
+Goldman Sachs,20211231,leverage,10.381,min,6.0,5.0,Green,10.7993,-0.4183
+Goldman Sachs,20220331,leverage,9.4237,min,6.0,5.0,Green,10.985,-1.5613
+Goldman Sachs,20220630,leverage,8.9866,min,6.0,5.0,Green,10.648,-1.6614
+Goldman Sachs,20220930,leverage,9.0075,min,6.0,5.0,Green,10.9005,-1.893
+Goldman Sachs,20221231,leverage,9.3857,min,6.0,5.0,Green,10.381,-0.9953
+Goldman Sachs,20230331,leverage,9.7764,min,6.0,5.0,Green,9.4237,0.3527
+Goldman Sachs,20230630,leverage,9.703,min,6.0,5.0,Green,8.9866,0.7164
+Goldman Sachs,20230930,leverage,10.2017,min,6.0,5.0,Green,9.0075,1.1942
+Goldman Sachs,20231231,leverage,10.2724,min,6.0,5.0,Green,9.3857,0.8867
+Goldman Sachs,20240331,leverage,10.2096,min,6.0,5.0,Green,9.7764,0.4332
+Goldman Sachs,20240630,leverage,10.6497,min,6.0,5.0,Green,9.703,0.9467
+Goldman Sachs,20240930,leverage,10.8535,min,6.0,5.0,Green,10.2017,0.6518
+Goldman Sachs,20241231,leverage,10.9674,min,6.0,5.0,Green,10.2724,0.695
+Goldman Sachs,20250331,leverage,10.9054,min,6.0,5.0,Green,10.2096,0.6958
+Goldman Sachs,20250630,leverage,10.329,min,6.0,5.0,Green,10.6497,-0.3207
+Goldman Sachs,20250930,leverage,9.9528,min,6.0,5.0,Green,10.8535,-0.9007
+Goldman Sachs,20251231,leverage,9.76,min,6.0,5.0,Green,10.9674,-1.2074
+Goldman Sachs,20260331,leverage,8.7768,min,6.0,5.0,Green,10.9054,-2.1286
+Goldman Sachs,20260630,leverage,7.6689,min,6.0,5.0,Green,10.329,-2.6601
+Goldman Sachs,20260930,leverage,6.9275,min,6.0,5.0,Green,9.9528,-3.0253
+Goldman Sachs,20190930,nco_rate,,max,4.01,5.17,No data,,
+Goldman Sachs,20191231,nco_rate,,max,4.01,5.17,No data,,
+Goldman Sachs,20200331,nco_rate,0.8124,max,4.01,5.17,Green,,
+Goldman Sachs,20200630,nco_rate,4.9507,max,4.01,5.17,Amber,,
+Goldman Sachs,20200930,nco_rate,3.3911,max,4.01,5.17,Green,,
+Goldman Sachs,20201231,nco_rate,2.1176,max,4.01,5.17,Green,,
+Goldman Sachs,20210331,nco_rate,2.4057,max,4.01,5.17,Green,0.8124,1.5933
+Goldman Sachs,20210630,nco_rate,2.9209,max,4.01,5.17,Green,4.9507,-2.0298
+Goldman Sachs,20210930,nco_rate,2.0941,max,4.01,5.17,Green,3.3911,-1.297
+Goldman Sachs,20211231,nco_rate,2.4338,max,4.01,5.17,Green,2.1176,0.3162
+Goldman Sachs,20220331,nco_rate,2.6119,max,4.01,5.17,Green,2.4057,0.2062
+Goldman Sachs,20220630,nco_rate,3.0628,max,4.01,5.17,Green,2.9209,0.1419
+Goldman Sachs,20220930,nco_rate,3.793,max,4.01,5.17,Green,2.0941,1.6989
+Goldman Sachs,20221231,nco_rate,4.3985,max,4.01,5.17,Amber,2.4338,1.9647
+Goldman Sachs,20230331,nco_rate,5.3424,max,4.01,5.17,Red,2.6119,2.7305
+Goldman Sachs,20230630,nco_rate,6.0638,max,4.01,5.17,Red,3.0628,3.001
+Goldman Sachs,20230930,nco_rate,6.2167,max,4.01,5.17,Red,3.793,2.4237
+Goldman Sachs,20231231,nco_rate,7.1887,max,4.01,5.17,Red,4.3985,2.7902
+Goldman Sachs,20240331,nco_rate,7.463,max,4.01,5.17,Red,5.3424,2.1206
+Goldman Sachs,20240630,nco_rate,7.4709,max,4.01,5.17,Red,6.0638,1.4071
+Goldman Sachs,20240930,nco_rate,6.5579,max,4.01,5.17,Red,6.2167,0.3412
+Goldman Sachs,20241231,nco_rate,6.4969,max,4.01,5.17,Red,7.1887,-0.6918
+Goldman Sachs,20250331,nco_rate,6.1908,max,4.01,5.17,Red,7.463,-1.2722
+Goldman Sachs,20250630,nco_rate,5.6219,max,4.01,5.17,Red,7.4709,-1.849
+Goldman Sachs,20250930,nco_rate,5.3939,max,4.01,5.17,Red,6.5579,-1.164
+Goldman Sachs,20251231,nco_rate,6.0973,max,4.01,5.17,Red,6.4969,-0.3996
+Goldman Sachs,20260331,nco_rate,,max,4.01,5.17,No data,6.1908,
+Goldman Sachs,20260630,nco_rate,,max,4.01,5.17,No data,5.6219,
+Goldman Sachs,20260930,nco_rate,,max,4.01,5.17,No data,5.3939,
+Goldman Sachs,20190930,serious_delinquency,,max,1.46,2.01,No data,,
+Goldman Sachs,20191231,serious_delinquency,0.2153,max,1.46,2.01,Green,,
+Goldman Sachs,20200331,serious_delinquency,1.8741,max,1.46,2.01,Amber,,
+Goldman Sachs,20200630,serious_delinquency,1.3585,max,1.46,2.01,Green,,
+Goldman Sachs,20200930,serious_delinquency,0.8253,max,1.46,2.01,Green,,
+Goldman Sachs,20201231,serious_delinquency,0.726,max,1.46,2.01,Green,0.2153,0.5107
+Goldman Sachs,20210331,serious_delinquency,0.9826,max,1.46,2.01,Green,1.8741,-0.8915
+Goldman Sachs,20210630,serious_delinquency,0.691,max,1.46,2.01,Green,1.3585,-0.6675
+Goldman Sachs,20210930,serious_delinquency,0.8319,max,1.46,2.01,Green,0.8253,0.0066
+Goldman Sachs,20211231,serious_delinquency,0.8646,max,1.46,2.01,Green,0.726,0.1386
+Goldman Sachs,20220331,serious_delinquency,1.0122,max,1.46,2.01,Green,0.9826,0.0296
+Goldman Sachs,20220630,serious_delinquency,1.2532,max,1.46,2.01,Green,0.691,0.5622
+Goldman Sachs,20220930,serious_delinquency,1.4359,max,1.46,2.01,Green,0.8319,0.604
+Goldman Sachs,20221231,serious_delinquency,1.6812,max,1.46,2.01,Amber,0.8646,0.8166
+Goldman Sachs,20230331,serious_delinquency,1.9814,max,1.46,2.01,Amber,1.0122,0.9692
+Goldman Sachs,20230630,serious_delinquency,2.0004,max,1.46,2.01,Amber,1.2532,0.7472
+Goldman Sachs,20230930,serious_delinquency,2.3674,max,1.46,2.01,Red,1.4359,0.9315
+Goldman Sachs,20231231,serious_delinquency,2.5096,max,1.46,2.01,Red,1.6812,0.8284
+Goldman Sachs,20240331,serious_delinquency,2.5598,max,1.46,2.01,Red,1.9814,0.5784
+Goldman Sachs,20240630,serious_delinquency,2.1966,max,1.46,2.01,Red,2.0004,0.1962
+Goldman Sachs,20240930,serious_delinquency,2.4508,max,1.46,2.01,Red,2.3674,0.0834
+Goldman Sachs,20241231,serious_delinquency,2.2912,max,1.46,2.01,Red,2.5096,-0.2184
+Goldman Sachs,20250331,serious_delinquency,2.1469,max,1.46,2.01,Red,2.5598,-0.4129
+Goldman Sachs,20250630,serious_delinquency,1.9981,max,1.46,2.01,Amber,2.1966,-0.1985
+Goldman Sachs,20250930,serious_delinquency,2.1032,max,1.46,2.01,Red,2.4508,-0.3476
+Goldman Sachs,20251231,serious_delinquency,2.0975,max,1.46,2.01,Red,2.2912,-0.1937
+Goldman Sachs,20260331,serious_delinquency,1.8897,max,1.46,2.01,Amber,2.1469,-0.2572
+Goldman Sachs,20260630,serious_delinquency,1.7434,max,1.46,2.01,Amber,1.9981,-0.2547
+Goldman Sachs,20260930,serious_delinquency,1.8142,max,1.46,2.01,Amber,2.1032,-0.289
+Goldman Sachs,20190930,total_capital,13.2875,min,12.5,10.0,Green,,
+Goldman Sachs,20191231,total_capital,13.3321,min,12.5,10.0,Green,,
+Goldman Sachs,20200331,total_capital,13.0045,min,12.5,10.0,Green,,
+Goldman Sachs,20200630,total_capital,13.5561,min,12.5,10.0,Green,,
+Goldman Sachs,20200930,total_capital,14.8447,min,12.5,10.0,Green,13.2875,1.5572
+Goldman Sachs,20201231,total_capital,13.3778,min,12.5,10.0,Green,13.3321,0.0457
+Goldman Sachs,20210331,total_capital,12.5755,min,12.5,10.0,Green,13.0045,-0.429
+Goldman Sachs,20210630,total_capital,12.7405,min,12.5,10.0,Green,13.5561,-0.8156
+Goldman Sachs,20210930,total_capital,13.7714,min,12.5,10.0,Green,14.8447,-1.0733
+Goldman Sachs,20211231,total_capital,15.4621,min,12.5,10.0,Green,13.3778,2.0843
+Goldman Sachs,20220331,total_capital,15.6253,min,12.5,10.0,Green,12.5755,3.0498
+Goldman Sachs,20220630,total_capital,15.1515,min,12.5,10.0,Green,12.7405,2.411
+Goldman Sachs,20220930,total_capital,15.3576,min,12.5,10.0,Green,13.7714,1.5862
+Goldman Sachs,20221231,total_capital,15.3608,min,12.5,10.0,Green,15.4621,-0.1013
+Goldman Sachs,20230331,total_capital,15.2957,min,12.5,10.0,Green,15.6253,-0.3296
+Goldman Sachs,20230630,total_capital,14.7796,min,12.5,10.0,Green,15.1515,-0.3719
+Goldman Sachs,20230930,total_capital,15.5634,min,12.5,10.0,Green,15.3576,0.2058
+Goldman Sachs,20231231,total_capital,15.7823,min,12.5,10.0,Green,15.3608,0.4215
+Goldman Sachs,20240331,total_capital,16.7564,min,12.5,10.0,Green,15.2957,1.4607
+Goldman Sachs,20240630,total_capital,16.9291,min,12.5,10.0,Green,14.7796,2.1495
+Goldman Sachs,20240930,total_capital,16.6338,min,12.5,10.0,Green,15.5634,1.0704
+Goldman Sachs,20241231,total_capital,17.1174,min,12.5,10.0,Green,15.7823,1.3351
+Goldman Sachs,20250331,total_capital,17.7881,min,12.5,10.0,Green,16.7564,1.0317
+Goldman Sachs,20250630,total_capital,17.3763,min,12.5,10.0,Green,16.9291,0.4472
+Goldman Sachs,20250930,total_capital,16.9658,min,12.5,10.0,Green,16.6338,0.332
+Goldman Sachs,20251231,total_capital,16.1356,min,12.5,10.0,Green,17.1174,-0.9818
+Goldman Sachs,20260331,total_capital,14.5445,min,12.5,10.0,Green,17.7881,-3.2436
+Goldman Sachs,20260630,total_capital,14.7325,min,12.5,10.0,Green,17.3763,-2.6438
+Goldman Sachs,20260930,total_capital,13.9961,min,12.5,10.0,Green,16.9658,-2.9697
+JPMorgan Chase,20190930,cet1,14.2,min,9.0,6.5,Green,,
+JPMorgan Chase,20191231,cet1,14.19,min,9.0,6.5,Green,,
+JPMorgan Chase,20200331,cet1,13.4,min,9.0,6.5,Green,,
+JPMorgan Chase,20200630,cet1,14.88,min,9.0,6.5,Green,,
+JPMorgan Chase,20200930,cet1,15.62,min,9.0,6.5,Green,14.2,1.42
+JPMorgan Chase,20201231,cet1,15.7,min,9.0,6.5,Green,14.19,1.51
+JPMorgan Chase,20210331,cet1,16.13,min,9.0,6.5,Green,13.4,2.73
+JPMorgan Chase,20210630,cet1,16.53,min,9.0,6.5,Green,14.88,1.65
+JPMorgan Chase,20210930,cet1,16.64,min,9.0,6.5,Green,15.62,1.02
+JPMorgan Chase,20211231,cet1,16.87,min,9.0,6.5,Green,15.7,1.17
+JPMorgan Chase,20220331,cet1,15.89,min,9.0,6.5,Green,16.13,-0.24
+JPMorgan Chase,20220630,cet1,16.12,min,9.0,6.5,Green,16.53,-0.41
+JPMorgan Chase,20220930,cet1,16.38,min,9.0,6.5,Green,16.64,-0.26
+JPMorgan Chase,20221231,cet1,16.89,min,9.0,6.5,Green,16.87,0.02
+JPMorgan Chase,20230331,cet1,17.26,min,9.0,6.5,Green,15.89,1.37
+JPMorgan Chase,20230630,cet1,17.0,min,9.0,6.5,Green,16.12,0.88
+JPMorgan Chase,20230930,cet1,17.26,min,9.0,6.5,Green,16.38,0.88
+JPMorgan Chase,20231231,cet1,16.16,min,9.0,6.5,Green,16.89,-0.73
+JPMorgan Chase,20240331,cet1,16.02,min,9.0,6.5,Green,17.26,-1.24
+JPMorgan Chase,20240630,cet1,16.37,min,9.0,6.5,Green,17.0,-0.63
+JPMorgan Chase,20240930,cet1,16.17,min,9.0,6.5,Green,17.26,-1.09
+JPMorgan Chase,20241231,cet1,16.04,min,9.0,6.5,Green,16.16,-0.12
+JPMorgan Chase,20250331,cet1,15.75,min,9.0,6.5,Green,16.02,-0.27
+JPMorgan Chase,20250630,cet1,15.57,min,9.0,6.5,Green,16.37,-0.8
+JPMorgan Chase,20250930,cet1,15.69,min,9.0,6.5,Green,16.17,-0.48
+JPMorgan Chase,20251231,cet1,15.29,min,9.0,6.5,Green,16.04,-0.75
+JPMorgan Chase,20260331,cet1,15.08,min,9.0,6.5,Green,15.75,-0.67
+JPMorgan Chase,20260630,cet1,15.03,min,9.0,6.5,Green,15.57,-0.54
+JPMorgan Chase,20260930,cet1,14.19,min,9.0,6.5,Green,15.69,-1.5
+JPMorgan Chase,20190930,early_delinquency,0.9511,max,1.37,2.08,Green,,
+JPMorgan Chase,20191231,early_delinquency,0.9216,max,1.37,2.08,Green,,
+JPMorgan Chase,20200331,early_delinquency,0.9374,max,1.37,2.08,Green,,
+JPMorgan Chase,20200630,early_delinquency,0.7488,max,1.37,2.08,Green,,
+JPMorgan Chase,20200930,early_delinquency,0.8592,max,1.37,2.08,Green,0.9511,-0.0919
+JPMorgan Chase,20201231,early_delinquency,0.7427,max,1.37,2.08,Green,0.9216,-0.1789
+JPMorgan Chase,20210331,early_delinquency,0.5895,max,1.37,2.08,Green,0.9374,-0.3479
+JPMorgan Chase,20210630,early_delinquency,0.471,max,1.37,2.08,Green,0.7488,-0.2778
+JPMorgan Chase,20210930,early_delinquency,0.519,max,1.37,2.08,Green,0.8592,-0.3402
+JPMorgan Chase,20211231,early_delinquency,0.535,max,1.37,2.08,Green,0.7427,-0.2077
+JPMorgan Chase,20220331,early_delinquency,0.5508,max,1.37,2.08,Green,0.5895,-0.0387
+JPMorgan Chase,20220630,early_delinquency,0.5462,max,1.37,2.08,Green,0.471,0.0752
+JPMorgan Chase,20220930,early_delinquency,0.6738,max,1.37,2.08,Green,0.519,0.1548
+JPMorgan Chase,20221231,early_delinquency,0.7704,max,1.37,2.08,Green,0.535,0.2354
+JPMorgan Chase,20230331,early_delinquency,0.8454,max,1.37,2.08,Green,0.5508,0.2946
+JPMorgan Chase,20230630,early_delinquency,0.8608,max,1.37,2.08,Green,0.5462,0.3146
+JPMorgan Chase,20230930,early_delinquency,1.0065,max,1.37,2.08,Green,0.6738,0.3327
+JPMorgan Chase,20231231,early_delinquency,1.0824,max,1.37,2.08,Green,0.7704,0.312
+JPMorgan Chase,20240331,early_delinquency,1.046,max,1.37,2.08,Green,0.8454,0.2006
+JPMorgan Chase,20240630,early_delinquency,0.9825,max,1.37,2.08,Green,0.8608,0.1217
+JPMorgan Chase,20240930,early_delinquency,1.0774,max,1.37,2.08,Green,1.0065,0.0709
+JPMorgan Chase,20241231,early_delinquency,1.0026,max,1.37,2.08,Green,1.0824,-0.0798
+JPMorgan Chase,20250331,early_delinquency,1.0202,max,1.37,2.08,Green,1.046,-0.0258
+JPMorgan Chase,20250630,early_delinquency,0.9666,max,1.37,2.08,Green,0.9825,-0.0159
+JPMorgan Chase,20250930,early_delinquency,1.0559,max,1.37,2.08,Green,1.0774,-0.0215
+JPMorgan Chase,20251231,early_delinquency,1.0357,max,1.37,2.08,Green,1.0026,0.0331
+JPMorgan Chase,20260331,early_delinquency,0.9914,max,1.37,2.08,Green,1.0202,-0.0288
+JPMorgan Chase,20260630,early_delinquency,0.8882,max,1.37,2.08,Green,0.9666,-0.0784
+JPMorgan Chase,20260930,early_delinquency,0.9998,max,1.37,2.08,Green,1.0559,-0.0561
+JPMorgan Chase,20190930,leverage,8.776,min,6.0,5.0,Green,,
+JPMorgan Chase,20191231,leverage,8.7893,min,6.0,5.0,Green,,
+JPMorgan Chase,20200331,leverage,8.3899,min,6.0,5.0,Green,,
+JPMorgan Chase,20200630,leverage,7.8733,min,6.0,5.0,Green,,
+JPMorgan Chase,20200930,leverage,7.9076,min,6.0,5.0,Green,8.776,-0.8684
+JPMorgan Chase,20201231,leverage,7.886,min,6.0,5.0,Green,8.7893,-0.9033
+JPMorgan Chase,20210331,leverage,7.7694,min,6.0,5.0,Green,8.3899,-0.6205
+JPMorgan Chase,20210630,leverage,7.8777,min,6.0,5.0,Green,7.8733,0.0044
+JPMorgan Chase,20210930,leverage,8.0666,min,6.0,5.0,Green,7.9076,0.159
+JPMorgan Chase,20211231,leverage,8.0035,min,6.0,5.0,Green,7.886,0.1175
+JPMorgan Chase,20220331,leverage,7.7729,min,6.0,5.0,Green,7.7694,0.0035
+JPMorgan Chase,20220630,leverage,7.7319,min,6.0,5.0,Green,7.8777,-0.1458
+JPMorgan Chase,20220930,leverage,7.9487,min,6.0,5.0,Green,8.0666,-0.1179
+JPMorgan Chase,20221231,leverage,8.2978,min,6.0,5.0,Green,8.0035,0.2943
+JPMorgan Chase,20230331,leverage,8.6004,min,6.0,5.0,Green,7.7729,0.8275
+JPMorgan Chase,20230630,leverage,8.44,min,6.0,5.0,Green,7.7319,0.7081
+JPMorgan Chase,20230930,leverage,8.5366,min,6.0,5.0,Green,7.9487,0.5879
+JPMorgan Chase,20231231,leverage,7.8503,min,6.0,5.0,Green,8.2978,-0.4475
+JPMorgan Chase,20240331,leverage,7.9486,min,6.0,5.0,Green,8.6004,-0.6518
+JPMorgan Chase,20240630,leverage,8.1292,min,6.0,5.0,Green,8.44,-0.3108
+JPMorgan Chase,20240930,leverage,8.0375,min,6.0,5.0,Green,8.5366,-0.4991
+JPMorgan Chase,20241231,leverage,7.8979,min,6.0,5.0,Green,7.8503,0.0476
+JPMorgan Chase,20250331,leverage,7.905,min,6.0,5.0,Green,7.9486,-0.0436
+JPMorgan Chase,20250630,leverage,7.7366,min,6.0,5.0,Green,8.1292,-0.3926
+JPMorgan Chase,20250930,leverage,7.8478,min,6.0,5.0,Green,8.0375,-0.1897
+JPMorgan Chase,20251231,leverage,7.8266,min,6.0,5.0,Green,7.8979,-0.0713
+JPMorgan Chase,20260331,leverage,7.6257,min,6.0,5.0,Green,7.905,-0.2793
+JPMorgan Chase,20260630,leverage,7.4947,min,6.0,5.0,Green,7.7366,-0.2419
+JPMorgan Chase,20260930,leverage,7.2408,min,6.0,5.0,Green,7.8478,-0.607
+JPMorgan Chase,20190930,nco_rate,2.996,max,4.01,5.17,Green,,
+JPMorgan Chase,20191231,nco_rate,3.0429,max,4.01,5.17,Green,,
+JPMorgan Chase,20200331,nco_rate,3.2807,max,4.01,5.17,Green,,
+JPMorgan Chase,20200630,nco_rate,3.2135,max,4.01,5.17,Green,,
+JPMorgan Chase,20200930,nco_rate,2.8919,max,4.01,5.17,Green,2.996,-0.1041
+JPMorgan Chase,20201231,nco_rate,2.0896,max,4.01,5.17,Green,3.0429,-0.9533
+JPMorgan Chase,20210331,nco_rate,2.7552,max,4.01,5.17,Green,3.2807,-0.5255
+JPMorgan Chase,20210630,nco_rate,2.1587,max,4.01,5.17,Green,3.2135,-1.0548
+JPMorgan Chase,20210930,nco_rate,1.3392,max,4.01,5.17,Green,2.8919,-1.5527
+JPMorgan Chase,20211231,nco_rate,1.2613,max,4.01,5.17,Green,2.0896,-0.8283
+JPMorgan Chase,20220331,nco_rate,1.2997,max,4.01,5.17,Green,2.7552,-1.4555
+JPMorgan Chase,20220630,nco_rate,1.4623,max,4.01,5.17,Green,2.1587,-0.6964
+JPMorgan Chase,20220930,nco_rate,1.394,max,4.01,5.17,Green,1.3392,0.0548
+JPMorgan Chase,20221231,nco_rate,1.6354,max,4.01,5.17,Green,1.2613,0.3741
+JPMorgan Chase,20230331,nco_rate,2.0193,max,4.01,5.17,Green,1.2997,0.7196
+JPMorgan Chase,20230630,nco_rate,2.4284,max,4.01,5.17,Green,1.4623,0.9661
+JPMorgan Chase,20230930,nco_rate,2.5235,max,4.01,5.17,Green,1.394,1.1295
+JPMorgan Chase,20231231,nco_rate,2.7667,max,4.01,5.17,Green,1.6354,1.1313
+JPMorgan Chase,20240331,nco_rate,3.2028,max,4.01,5.17,Green,2.0193,1.1835
+JPMorgan Chase,20240630,nco_rate,3.4311,max,4.01,5.17,Green,2.4284,1.0027
+JPMorgan Chase,20240930,nco_rate,3.1503,max,4.01,5.17,Green,2.5235,0.6268
+JPMorgan Chase,20241231,nco_rate,3.1464,max,4.01,5.17,Green,2.7667,0.3797
+JPMorgan Chase,20250331,nco_rate,3.3354,max,4.01,5.17,Green,3.2028,0.1326
+JPMorgan Chase,20250630,nco_rate,3.2484,max,4.01,5.17,Green,3.4311,-0.1827
+JPMorgan Chase,20250930,nco_rate,3.0045,max,4.01,5.17,Green,3.1503,-0.1458
+JPMorgan Chase,20251231,nco_rate,2.9863,max,4.01,5.17,Green,3.1464,-0.1601
+JPMorgan Chase,20260331,nco_rate,3.2014,max,4.01,5.17,Green,3.3354,-0.134
+JPMorgan Chase,20260630,nco_rate,3.1519,max,4.01,5.17,Green,3.2484,-0.0965
+JPMorgan Chase,20260930,nco_rate,2.7022,max,4.01,5.17,Green,3.0045,-0.3023
+JPMorgan Chase,20190930,serious_delinquency,0.924,max,1.46,2.01,Green,,
+JPMorgan Chase,20191231,serious_delinquency,0.9615,max,1.46,2.01,Green,,
+JPMorgan Chase,20200331,serious_delinquency,1.0305,max,1.46,2.01,Green,,
+JPMorgan Chase,20200630,serious_delinquency,0.9324,max,1.46,2.01,Green,,
+JPMorgan Chase,20200930,serious_delinquency,0.6739,max,1.46,2.01,Green,0.924,-0.2501
+JPMorgan Chase,20201231,serious_delinquency,0.8954,max,1.46,2.01,Green,0.9615,-0.0661
+JPMorgan Chase,20210331,serious_delinquency,0.7959,max,1.46,2.01,Green,1.0305,-0.2346
+JPMorgan Chase,20210630,serious_delinquency,0.5336,max,1.46,2.01,Green,0.9324,-0.3988
+JPMorgan Chase,20210930,serious_delinquency,0.4907,max,1.46,2.01,Green,0.6739,-0.1832
+JPMorgan Chase,20211231,serious_delinquency,0.5009,max,1.46,2.01,Green,0.8954,-0.3945
+JPMorgan Chase,20220331,serious_delinquency,0.5478,max,1.46,2.01,Green,0.7959,-0.2481
+JPMorgan Chase,20220630,serious_delinquency,0.5148,max,1.46,2.01,Green,0.5336,-0.0188
+JPMorgan Chase,20220930,serious_delinquency,0.5789,max,1.46,2.01,Green,0.4907,0.0882
+JPMorgan Chase,20221231,serious_delinquency,0.6908,max,1.46,2.01,Green,0.5009,0.1899
+JPMorgan Chase,20230331,serious_delinquency,0.8467,max,1.46,2.01,Green,0.5478,0.2989
+JPMorgan Chase,20230630,serious_delinquency,0.8459,max,1.46,2.01,Green,0.5148,0.3311
+JPMorgan Chase,20230930,serious_delinquency,0.9479,max,1.46,2.01,Green,0.5789,0.369
+JPMorgan Chase,20231231,serious_delinquency,1.0469,max,1.46,2.01,Green,0.6908,0.3561
+JPMorgan Chase,20240331,serious_delinquency,1.1684,max,1.46,2.01,Green,0.8467,0.3217
+JPMorgan Chase,20240630,serious_delinquency,1.0555,max,1.46,2.01,Green,0.8459,0.2096
+JPMorgan Chase,20240930,serious_delinquency,1.0779,max,1.46,2.01,Green,0.9479,0.13
+JPMorgan Chase,20241231,serious_delinquency,1.1072,max,1.46,2.01,Green,1.0469,0.0603
+JPMorgan Chase,20250331,serious_delinquency,1.1348,max,1.46,2.01,Green,1.1684,-0.0336
+JPMorgan Chase,20250630,serious_delinquency,1.0326,max,1.46,2.01,Green,1.0555,-0.0229
+JPMorgan Chase,20250930,serious_delinquency,1.0524,max,1.46,2.01,Green,1.0779,-0.0255
+JPMorgan Chase,20251231,serious_delinquency,1.0797,max,1.46,2.01,Green,1.1072,-0.0275
+JPMorgan Chase,20260331,serious_delinquency,1.1291,max,1.46,2.01,Green,1.1348,-0.0057
+JPMorgan Chase,20260630,serious_delinquency,0.9636,max,1.46,2.01,Green,1.0326,-0.069
+JPMorgan Chase,20260930,serious_delinquency,0.9366,max,1.46,2.01,Green,1.0524,-0.1158
+JPMorgan Chase,20190930,total_capital,15.4282,min,12.5,10.0,Green,,
+JPMorgan Chase,20191231,total_capital,15.3935,min,12.5,10.0,Green,,
+JPMorgan Chase,20200331,total_capital,14.5947,min,12.5,10.0,Green,,
+JPMorgan Chase,20200630,total_capital,16.0868,min,12.5,10.0,Green,,
+JPMorgan Chase,20200930,total_capital,16.8224,min,12.5,10.0,Green,15.4282,1.3942
+JPMorgan Chase,20201231,total_capital,16.8915,min,12.5,10.0,Green,15.3935,1.498
+JPMorgan Chase,20210331,total_capital,17.3161,min,12.5,10.0,Green,14.5947,2.7214
+JPMorgan Chase,20210630,total_capital,17.7028,min,12.5,10.0,Green,16.0868,1.616
+JPMorgan Chase,20210930,total_capital,17.6849,min,12.5,10.0,Green,16.8224,0.8625
+JPMorgan Chase,20211231,total_capital,17.8114,min,12.5,10.0,Green,16.8915,0.9199
+JPMorgan Chase,20220331,total_capital,16.8867,min,12.5,10.0,Green,17.3161,-0.4294
+JPMorgan Chase,20220630,total_capital,17.1528,min,12.5,10.0,Green,17.7028,-0.55
+JPMorgan Chase,20220930,total_capital,17.4772,min,12.5,10.0,Green,17.6849,-0.2077
+JPMorgan Chase,20221231,total_capital,18.0601,min,12.5,10.0,Green,17.8114,0.2487
+JPMorgan Chase,20230331,total_capital,18.4429,min,12.5,10.0,Green,16.8867,1.5562
+JPMorgan Chase,20230630,total_capital,18.1751,min,12.5,10.0,Green,17.1528,1.0223
+JPMorgan Chase,20230930,total_capital,18.4535,min,12.5,10.0,Green,17.4772,0.9763
+JPMorgan Chase,20231231,total_capital,17.3455,min,12.5,10.0,Green,18.0601,-0.7146
+JPMorgan Chase,20240331,total_capital,17.2069,min,12.5,10.0,Green,18.4429,-1.236
+JPMorgan Chase,20240630,total_capital,17.5528,min,12.5,10.0,Green,18.1751,-0.6223
+JPMorgan Chase,20240930,total_capital,17.3596,min,12.5,10.0,Green,18.4535,-1.0939
+JPMorgan Chase,20241231,total_capital,17.2239,min,12.5,10.0,Green,17.3455,-0.1216
+JPMorgan Chase,20250331,total_capital,16.9215,min,12.5,10.0,Green,17.2069,-0.2854
+JPMorgan Chase,20250630,total_capital,16.7557,min,12.5,10.0,Green,17.5528,-0.7971
+JPMorgan Chase,20250930,total_capital,16.8753,min,12.5,10.0,Green,17.3596,-0.4843
+JPMorgan Chase,20251231,total_capital,16.2329,min,12.5,10.0,Green,17.2239,-0.991
+JPMorgan Chase,20260331,total_capital,16.2529,min,12.5,10.0,Green,16.9215,-0.6686
+JPMorgan Chase,20260630,total_capital,16.2112,min,12.5,10.0,Green,16.7557,-0.5445
+JPMorgan Chase,20260930,total_capital,15.3676,min,12.5,10.0,Green,16.8753,-1.5077
+Synchrony,20190930,cet1,14.58,min,9.0,6.5,Green,,
+Synchrony,20191231,cet1,14.32,min,9.0,6.5,Green,,
+Synchrony,20200331,cet1,15.11,min,9.0,6.5,Green,,
+Synchrony,20200630,cet1,16.04,min,9.0,6.5,Green,,
+Synchrony,20200930,cet1,16.59,min,9.0,6.5,Green,14.58,2.01
+Synchrony,20201231,cet1,16.46,min,9.0,6.5,Green,14.32,2.14
+Synchrony,20210331,cet1,18.52,min,9.0,6.5,Green,15.11,3.41
+Synchrony,20210630,cet1,19.24,min,9.0,6.5,Green,16.04,3.2
+Synchrony,20210930,cet1,18.62,min,9.0,6.5,Green,16.59,2.03
+Synchrony,20211231,cet1,16.94,min,9.0,6.5,Green,16.46,0.48
+Synchrony,20220331,cet1,16.69,min,9.0,6.5,Green,18.52,-1.83
+Synchrony,20220630,cet1,16.63,min,9.0,6.5,Green,19.24,-2.61
+Synchrony,20220930,cet1,15.57,min,9.0,6.5,Green,18.62,-3.05
+Synchrony,20221231,cet1,14.24,min,9.0,6.5,Green,16.94,-2.7
+Synchrony,20230331,cet1,13.89,min,9.0,6.5,Green,16.69,-2.8
+Synchrony,20230630,cet1,13.52,min,9.0,6.5,Green,16.63,-3.11
+Synchrony,20230930,cet1,13.42,min,9.0,6.5,Green,15.57,-2.15
+Synchrony,20231231,cet1,13.17,min,9.0,6.5,Green,14.24,-1.07
+Synchrony,20240331,cet1,12.95,min,9.0,6.5,Green,13.89,-0.94
+Synchrony,20240630,cet1,13.17,min,9.0,6.5,Green,13.52,-0.35
+Synchrony,20240930,cet1,13.75,min,9.0,6.5,Green,13.42,0.33
+Synchrony,20241231,cet1,13.74,min,9.0,6.5,Green,13.17,0.57
+Synchrony,20250331,cet1,14.01,min,9.0,6.5,Green,12.95,1.06
+Synchrony,20250630,cet1,14.29,min,9.0,6.5,Green,13.17,1.12
+Synchrony,20250930,cet1,14.33,min,9.0,6.5,Green,13.75,0.58
+Synchrony,20251231,cet1,13.7,min,9.0,6.5,Green,13.74,-0.04
+Synchrony,20260331,cet1,14.22,min,9.0,6.5,Green,14.01,0.21
+Synchrony,20260630,cet1,14.35,min,9.0,6.5,Green,14.29,0.06
+Synchrony,20260930,cet1,14.28,min,9.0,6.5,Green,14.33,-0.05
+Synchrony,20190930,early_delinquency,2.6066,max,1.37,2.08,Red,,
+Synchrony,20191231,early_delinquency,2.3933,max,1.37,2.08,Red,,
+Synchrony,20200331,early_delinquency,2.2185,max,1.37,2.08,Red,,
+Synchrony,20200630,early_delinquency,1.3921,max,1.37,2.08,Amber,,
+Synchrony,20200930,early_delinquency,1.5003,max,1.37,2.08,Amber,2.6066,-1.1063
+Synchrony,20201231,early_delinquency,1.7536,max,1.37,2.08,Amber,2.3933,-0.6397
+Synchrony,20210331,early_delinquency,1.3504,max,1.37,2.08,Green,2.2185,-0.8681
+Synchrony,20210630,early_delinquency,1.1536,max,1.37,2.08,Green,1.3921,-0.2385
+Synchrony,20210930,early_delinquency,1.3824,max,1.37,2.08,Amber,1.5003,-0.1179
+Synchrony,20211231,early_delinquency,1.4385,max,1.37,2.08,Amber,1.7536,-0.3151
+Synchrony,20220331,early_delinquency,1.4671,max,1.37,2.08,Amber,1.3504,0.1167
+Synchrony,20220630,early_delinquency,1.5682,max,1.37,2.08,Amber,1.1536,0.4146
+Synchrony,20220930,early_delinquency,1.8977,max,1.37,2.08,Amber,1.3824,0.5153
+Synchrony,20221231,early_delinquency,2.0082,max,1.37,2.08,Amber,1.4385,0.5697
+Synchrony,20230331,early_delinquency,1.9787,max,1.37,2.08,Amber,1.4671,0.5116
+Synchrony,20230630,early_delinquency,2.1314,max,1.37,2.08,Red,1.5682,0.5632
+Synchrony,20230930,early_delinquency,2.4041,max,1.37,2.08,Red,1.8977,0.5064
+Synchrony,20231231,early_delinquency,2.5119,max,1.37,2.08,Red,2.0082,0.5037
+Synchrony,20240331,early_delinquency,2.3878,max,1.37,2.08,Red,1.9787,0.4091
+Synchrony,20240630,early_delinquency,2.3453,max,1.37,2.08,Red,2.1314,0.2139
+Synchrony,20240930,early_delinquency,2.5175,max,1.37,2.08,Red,2.4041,0.1134
+Synchrony,20241231,early_delinquency,2.3512,max,1.37,2.08,Red,2.5119,-0.1607
+Synchrony,20250331,early_delinquency,2.2752,max,1.37,2.08,Red,2.3878,-0.1126
+Synchrony,20250630,early_delinquency,2.17,max,1.37,2.08,Red,2.3453,-0.1753
+Synchrony,20250930,early_delinquency,2.3134,max,1.37,2.08,Red,2.5175,-0.2041
+Synchrony,20251231,early_delinquency,2.3526,max,1.37,2.08,Red,2.3512,0.0014
+Synchrony,20260331,early_delinquency,2.266,max,1.37,2.08,Red,2.2752,-0.0092
+Synchrony,20260630,early_delinquency,2.1425,max,1.37,2.08,Red,2.17,-0.0275
+Synchrony,20260930,early_delinquency,2.3098,max,1.37,2.08,Red,2.3134,-0.0036
+Synchrony,20190930,leverage,12.731,min,6.0,5.0,Green,,
+Synchrony,20191231,leverage,11.8842,min,6.0,5.0,Green,,
+Synchrony,20200331,leverage,12.1988,min,6.0,5.0,Green,,
+Synchrony,20200630,leverage,12.4205,min,6.0,5.0,Green,,
+Synchrony,20200930,leverage,13.0376,min,6.0,5.0,Green,12.731,0.3066
+Synchrony,20201231,leverage,13.5702,min,6.0,5.0,Green,11.8842,1.686
+Synchrony,20210331,leverage,14.5288,min,6.0,5.0,Green,12.1988,2.33
+Synchrony,20210630,leverage,16.001,min,6.0,5.0,Green,12.4205,3.5805
+Synchrony,20210930,leverage,16.0532,min,6.0,5.0,Green,13.0376,3.0156
+Synchrony,20211231,leverage,15.1377,min,6.0,5.0,Green,13.5702,1.5675
+Synchrony,20220331,leverage,14.5686,min,6.0,5.0,Green,14.5288,0.0398
+Synchrony,20220630,leverage,14.4131,min,6.0,5.0,Green,16.001,-1.5879
+Synchrony,20220930,leverage,13.5847,min,6.0,5.0,Green,16.0532,-2.4685
+Synchrony,20221231,leverage,12.8481,min,6.0,5.0,Green,15.1377,-2.2896
+Synchrony,20230331,leverage,12.1799,min,6.0,5.0,Green,14.5686,-2.3887
+Synchrony,20230630,leverage,12.0451,min,6.0,5.0,Green,14.4131,-2.368
+Synchrony,20230930,leverage,12.0814,min,6.0,5.0,Green,13.5847,-1.5033
+Synchrony,20231231,leverage,11.9763,min,6.0,5.0,Green,12.8481,-0.8718
+Synchrony,20240331,leverage,11.3957,min,6.0,5.0,Green,12.1799,-0.7842
+Synchrony,20240630,leverage,11.5824,min,6.0,5.0,Green,12.0451,-0.4627
+Synchrony,20240930,leverage,12.0831,min,6.0,5.0,Green,12.0814,0.0017
+Synchrony,20241231,leverage,12.3664,min,6.0,5.0,Green,11.9763,0.3901
+Synchrony,20250331,leverage,12.0494,min,6.0,5.0,Green,11.3957,0.6537
+Synchrony,20250630,leverage,12.2934,min,6.0,5.0,Green,11.5824,0.711
+Synchrony,20250930,leverage,12.5747,min,6.0,5.0,Green,12.0831,0.4916
+Synchrony,20251231,leverage,12.4408,min,6.0,5.0,Green,12.3664,0.0744
+Synchrony,20260331,leverage,12.3263,min,6.0,5.0,Green,12.0494,0.2769
+Synchrony,20260630,leverage,12.5564,min,6.0,5.0,Green,12.2934,0.263
+Synchrony,20260930,leverage,12.51,min,6.0,5.0,Green,12.5747,-0.0647
+Synchrony,20190930,nco_rate,5.7738,max,4.01,5.17,Red,,
+Synchrony,20191231,nco_rate,5.2353,max,4.01,5.17,Red,,
+Synchrony,20200331,nco_rate,5.5279,max,4.01,5.17,Red,,
+Synchrony,20200630,nco_rate,5.4681,max,4.01,5.17,Red,,
+Synchrony,20200930,nco_rate,4.6764,max,4.01,5.17,Amber,5.7738,-1.0974
+Synchrony,20201231,nco_rate,3.2581,max,4.01,5.17,Green,5.2353,-1.9772
+Synchrony,20210331,nco_rate,3.6706,max,4.01,5.17,Green,5.5279,-1.8573
+Synchrony,20210630,nco_rate,3.7005,max,4.01,5.17,Green,5.4681,-1.7676
+Synchrony,20210930,nco_rate,2.2261,max,4.01,5.17,Green,4.6764,-2.4503
+Synchrony,20211231,nco_rate,2.4229,max,4.01,5.17,Green,3.2581,-0.8352
+Synchrony,20220331,nco_rate,2.7125,max,4.01,5.17,Green,3.6706,-0.9581
+Synchrony,20220630,nco_rate,2.8038,max,4.01,5.17,Green,3.7005,-0.8967
+Synchrony,20220930,nco_rate,3.0444,max,4.01,5.17,Green,2.2261,0.8183
+Synchrony,20221231,nco_rate,3.4982,max,4.01,5.17,Green,2.4229,1.0753
+Synchrony,20230331,nco_rate,4.4377,max,4.01,5.17,Amber,2.7125,1.7252
+Synchrony,20230630,nco_rate,4.7766,max,4.01,5.17,Amber,2.8038,1.9728
+Synchrony,20230930,nco_rate,4.6846,max,4.01,5.17,Amber,3.0444,1.6402
+Synchrony,20231231,nco_rate,5.6694,max,4.01,5.17,Red,3.4982,2.1712
+Synchrony,20240331,nco_rate,6.3105,max,4.01,5.17,Red,4.4377,1.8728
+Synchrony,20240630,nco_rate,6.4881,max,4.01,5.17,Red,4.7766,1.7115
+Synchrony,20240930,nco_rate,6.1943,max,4.01,5.17,Red,4.6846,1.5097
+Synchrony,20241231,nco_rate,6.4795,max,4.01,5.17,Red,5.6694,0.8101
+Synchrony,20250331,nco_rate,6.3099,max,4.01,5.17,Red,6.3105,-0.0006
+Synchrony,20250630,nco_rate,5.7648,max,4.01,5.17,Red,6.4881,-0.7233
+Synchrony,20250930,nco_rate,5.2572,max,4.01,5.17,Red,6.1943,-0.9371
+Synchrony,20251231,nco_rate,5.409,max,4.01,5.17,Red,6.4795,-1.0705
+Synchrony,20260331,nco_rate,5.3009,max,4.01,5.17,Red,6.3099,-1.009
+Synchrony,20260630,nco_rate,5.3671,max,4.01,5.17,Red,5.7648,-0.3977
+Synchrony,20260930,nco_rate,4.8525,max,4.01,5.17,Amber,5.2572,-0.4047
+Synchrony,20190930,serious_delinquency,2.3418,max,1.46,2.01,Red,,
+Synchrony,20191231,serious_delinquency,2.3106,max,1.46,2.01,Red,,
+Synchrony,20200331,serious_delinquency,2.2455,max,1.46,2.01,Red,,
+Synchrony,20200630,serious_delinquency,1.8967,max,1.46,2.01,Amber,,
+Synchrony,20200930,serious_delinquency,1.3291,max,1.46,2.01,Green,2.3418,-1.0127
+Synchrony,20201231,serious_delinquency,1.5004,max,1.46,2.01,Amber,2.3106,-0.8102
+Synchrony,20210331,serious_delinquency,1.6357,max,1.46,2.01,Amber,2.2455,-0.6098
+Synchrony,20210630,serious_delinquency,1.0659,max,1.46,2.01,Green,1.8967,-0.8308
+Synchrony,20210930,serious_delinquency,1.072,max,1.46,2.01,Green,1.3291,-0.2571
+Synchrony,20211231,serious_delinquency,1.1738,max,1.46,2.01,Green,1.5004,-0.3266
+Synchrony,20220331,serious_delinquency,1.3107,max,1.46,2.01,Green,1.6357,-0.325
+Synchrony,20220630,serious_delinquency,1.2835,max,1.46,2.01,Green,1.0659,0.2176
+Synchrony,20220930,serious_delinquency,1.5203,max,1.46,2.01,Amber,1.072,0.4483
+Synchrony,20221231,serious_delinquency,1.7844,max,1.46,2.01,Amber,1.1738,0.6106
+Synchrony,20230331,serious_delinquency,1.9725,max,1.46,2.01,Amber,1.3107,0.6618
+Synchrony,20230630,serious_delinquency,1.8659,max,1.46,2.01,Amber,1.2835,0.5824
+Synchrony,20230930,serious_delinquency,2.1818,max,1.46,2.01,Red,1.5203,0.6615
+Synchrony,20231231,serious_delinquency,2.4228,max,1.46,2.01,Red,1.7844,0.6384
+Synchrony,20240331,serious_delinquency,2.6008,max,1.46,2.01,Red,1.9725,0.6283
+Synchrony,20240630,serious_delinquency,2.3609,max,1.46,2.01,Red,1.8659,0.495
+Synchrony,20240930,serious_delinquency,2.5008,max,1.46,2.01,Red,2.1818,0.319
+Synchrony,20241231,serious_delinquency,2.5662,max,1.46,2.01,Red,2.4228,0.1434
+Synchrony,20250331,serious_delinquency,2.457,max,1.46,2.01,Red,2.6008,-0.1438
+Synchrony,20250630,serious_delinquency,2.2073,max,1.46,2.01,Red,2.3609,-0.1536
+Synchrony,20250930,serious_delinquency,2.2685,max,1.46,2.01,Red,2.5008,-0.2323
+Synchrony,20251231,serious_delinquency,2.3083,max,1.46,2.01,Red,2.5662,-0.2579
+Synchrony,20260331,serious_delinquency,2.4094,max,1.46,2.01,Red,2.457,-0.0476
+Synchrony,20260630,serious_delinquency,2.137,max,1.46,2.01,Red,2.2073,-0.0703
+Synchrony,20260930,serious_delinquency,2.1949,max,1.46,2.01,Red,2.2685,-0.0736
+Synchrony,20190930,total_capital,15.8948,min,12.5,10.0,Green,,
+Synchrony,20191231,total_capital,15.6357,min,12.5,10.0,Green,,
+Synchrony,20200331,total_capital,16.4416,min,12.5,10.0,Green,,
+Synchrony,20200630,total_capital,17.3787,min,12.5,10.0,Green,,
+Synchrony,20200930,total_capital,17.9316,min,12.5,10.0,Green,15.8948,2.0368
+Synchrony,20201231,total_capital,17.7956,min,12.5,10.0,Green,15.6357,2.1599
+Synchrony,20210331,total_capital,19.8617,min,12.5,10.0,Green,16.4416,3.4201
+Synchrony,20210630,total_capital,20.568,min,12.5,10.0,Green,17.3787,3.1893
+Synchrony,20210930,total_capital,19.9449,min,12.5,10.0,Green,17.9316,2.0133
+Synchrony,20211231,total_capital,18.2565,min,12.5,10.0,Green,17.7956,0.4609
+Synchrony,20220331,total_capital,18.0217,min,12.5,10.0,Green,19.8617,-1.84
+Synchrony,20220630,total_capital,17.9645,min,12.5,10.0,Green,20.568,-2.6035
+Synchrony,20220930,total_capital,16.9001,min,12.5,10.0,Green,19.9449,-3.0448
+Synchrony,20221231,total_capital,15.5764,min,12.5,10.0,Green,18.2565,-2.6801
+Synchrony,20230331,total_capital,15.2344,min,12.5,10.0,Green,18.0217,-2.7873
+Synchrony,20230630,total_capital,15.7008,min,12.5,10.0,Green,17.9645,-2.2637
+Synchrony,20230930,total_capital,15.5784,min,12.5,10.0,Green,16.9001,-1.3217
+Synchrony,20231231,total_capital,15.2836,min,12.5,10.0,Green,15.5764,-0.2928
+Synchrony,20240331,total_capital,15.0697,min,12.5,10.0,Green,15.2344,-0.1647
+Synchrony,20240630,total_capital,15.2945,min,12.5,10.0,Green,15.7008,-0.4063
+Synchrony,20240930,total_capital,15.8771,min,12.5,10.0,Green,15.5784,0.2987
+Synchrony,20241231,total_capital,15.8449,min,12.5,10.0,Green,15.2836,0.5613
+Synchrony,20250331,total_capital,16.1594,min,12.5,10.0,Green,15.0697,1.0897
+Synchrony,20250630,total_capital,16.4235,min,12.5,10.0,Green,15.2945,1.129
+Synchrony,20250930,total_capital,16.4599,min,12.5,10.0,Green,15.8771,0.5828
+Synchrony,20251231,total_capital,15.8135,min,12.5,10.0,Green,15.8449,-0.0314
+Synchrony,20260331,total_capital,16.3519,min,12.5,10.0,Green,16.1594,0.1925
+Synchrony,20260630,total_capital,16.4624,min,12.5,10.0,Green,16.4235,0.0389
+Synchrony,20260930,total_capital,16.3782,min,12.5,10.0,Green,16.4599,-0.0817
+U.S. Bank,20190930,cet1,10.49,min,9.0,6.5,Green,,
+U.S. Bank,20191231,cet1,10.2,min,9.0,6.5,Green,,
+U.S. Bank,20200331,cet1,10.4,min,9.0,6.5,Green,,
+U.S. Bank,20200630,cet1,10.79,min,9.0,6.5,Green,,
+U.S. Bank,20200930,cet1,11.17,min,9.0,6.5,Green,10.49,0.68
+U.S. Bank,20201231,cet1,11.4,min,9.0,6.5,Green,10.2,1.2
+U.S. Bank,20210331,cet1,11.44,min,9.0,6.5,Green,10.4,1.04
+U.S. Bank,20210630,cet1,11.45,min,9.0,6.5,Green,10.79,0.66
+U.S. Bank,20210930,cet1,11.47,min,9.0,6.5,Green,11.17,0.3
+U.S. Bank,20211231,cet1,10.9,min,9.0,6.5,Green,11.4,-0.5
+U.S. Bank,20220331,cet1,10.38,min,9.0,6.5,Green,11.44,-1.06
+U.S. Bank,20220630,cet1,10.24,min,9.0,6.5,Green,11.45,-1.21
+U.S. Bank,20220930,cet1,10.18,min,9.0,6.5,Green,11.47,-1.29
+U.S. Bank,20221231,cet1,10.69,min,9.0,6.5,Green,10.9,-0.21
+U.S. Bank,20230331,cet1,10.76,min,9.0,6.5,Green,10.38,0.38
+U.S. Bank,20230630,cet1,12.36,min,9.0,6.5,Green,10.24,2.12
+U.S. Bank,20230930,cet1,12.75,min,9.0,6.5,Green,10.18,2.57
+U.S. Bank,20231231,cet1,13.05,min,9.0,6.5,Green,10.69,2.36
+U.S. Bank,20240331,cet1,13.11,min,9.0,6.5,Green,10.76,2.35
+U.S. Bank,20240630,cet1,13.38,min,9.0,6.5,Green,12.36,1.02
+U.S. Bank,20240930,cet1,13.55,min,9.0,6.5,Green,12.75,0.8
+U.S. Bank,20241231,cet1,13.5,min,9.0,6.5,Green,13.05,0.45
+U.S. Bank,20250331,cet1,13.53,min,9.0,6.5,Green,13.11,0.42
+U.S. Bank,20250630,cet1,13.34,min,9.0,6.5,Green,13.38,-0.04
+U.S. Bank,20250930,cet1,13.38,min,9.0,6.5,Green,13.55,-0.17
+U.S. Bank,20251231,cet1,13.02,min,9.0,6.5,Green,13.5,-0.48
+U.S. Bank,20260331,cet1,12.88,min,9.0,6.5,Green,13.53,-0.65
+U.S. Bank,20260630,cet1,12.91,min,9.0,6.5,Green,13.34,-0.43
+U.S. Bank,20260930,cet1,12.79,min,9.0,6.5,Green,13.38,-0.59
+U.S. Bank,20190930,early_delinquency,1.321,max,1.37,2.08,Green,,
+U.S. Bank,20191231,early_delinquency,1.2959,max,1.37,2.08,Green,,
+U.S. Bank,20200331,early_delinquency,1.2859,max,1.37,2.08,Green,,
+U.S. Bank,20200630,early_delinquency,1.0802,max,1.37,2.08,Green,,
+U.S. Bank,20200930,early_delinquency,0.943,max,1.37,2.08,Green,1.321,-0.378
+U.S. Bank,20201231,early_delinquency,1.0327,max,1.37,2.08,Green,1.2959,-0.2632
+U.S. Bank,20210331,early_delinquency,0.8979,max,1.37,2.08,Green,1.2859,-0.388
+U.S. Bank,20210630,early_delinquency,0.7204,max,1.37,2.08,Green,1.0802,-0.3598
+U.S. Bank,20210930,early_delinquency,0.8251,max,1.37,2.08,Green,0.943,-0.1179
+U.S. Bank,20211231,early_delinquency,0.8183,max,1.37,2.08,Green,1.0327,-0.2144
+U.S. Bank,20220331,early_delinquency,0.8347,max,1.37,2.08,Green,0.8979,-0.0632
+U.S. Bank,20220630,early_delinquency,0.8077,max,1.37,2.08,Green,0.7204,0.0873
+U.S. Bank,20220930,early_delinquency,0.9663,max,1.37,2.08,Green,0.8251,0.1412
+U.S. Bank,20221231,early_delinquency,1.0688,max,1.37,2.08,Green,0.8183,0.2505
+U.S. Bank,20230331,early_delinquency,1.091,max,1.37,2.08,Green,0.8347,0.2563
+U.S. Bank,20230630,early_delinquency,1.1513,max,1.37,2.08,Green,0.8077,0.3436
+U.S. Bank,20230930,early_delinquency,1.3477,max,1.37,2.08,Green,0.9663,0.3814
+U.S. Bank,20231231,early_delinquency,1.4157,max,1.37,2.08,Amber,1.0688,0.3469
+U.S. Bank,20240331,early_delinquency,1.3925,max,1.37,2.08,Amber,1.091,0.3015
+U.S. Bank,20240630,early_delinquency,1.3371,max,1.37,2.08,Green,1.1513,0.1858
+U.S. Bank,20240930,early_delinquency,1.4519,max,1.37,2.08,Amber,1.3477,0.1042
+U.S. Bank,20241231,early_delinquency,1.3957,max,1.37,2.08,Amber,1.4157,-0.02
+U.S. Bank,20250331,early_delinquency,1.3084,max,1.37,2.08,Green,1.3925,-0.0841
+U.S. Bank,20250630,early_delinquency,1.2354,max,1.37,2.08,Green,1.3371,-0.1017
+U.S. Bank,20250930,early_delinquency,1.3368,max,1.37,2.08,Green,1.4519,-0.1151
+U.S. Bank,20251231,early_delinquency,1.3013,max,1.37,2.08,Green,1.3957,-0.0944
+U.S. Bank,20260331,early_delinquency,1.2444,max,1.37,2.08,Green,1.3084,-0.064
+U.S. Bank,20260630,early_delinquency,1.1304,max,1.37,2.08,Green,1.2354,-0.105
+U.S. Bank,20260930,early_delinquency,1.2495,max,1.37,2.08,Green,1.3368,-0.0873
+U.S. Bank,20190930,leverage,8.6907,min,6.0,5.0,Green,,
+U.S. Bank,20191231,leverage,8.3903,min,6.0,5.0,Green,,
+U.S. Bank,20200331,leverage,8.8103,min,6.0,5.0,Green,,
+U.S. Bank,20200630,leverage,8.1791,min,6.0,5.0,Green,,
+U.S. Bank,20200930,leverage,8.5244,min,6.0,5.0,Green,8.6907,-0.1663
+U.S. Bank,20201231,leverage,8.4218,min,6.0,5.0,Green,8.3903,0.0315
+U.S. Bank,20210331,leverage,8.4628,min,6.0,5.0,Green,8.8103,-0.3475
+U.S. Bank,20210630,leverage,8.5079,min,6.0,5.0,Green,8.1791,0.3288
+U.S. Bank,20210930,leverage,8.5823,min,6.0,5.0,Green,8.5244,0.0579
+U.S. Bank,20211231,leverage,8.1882,min,6.0,5.0,Green,8.4218,-0.2336
+U.S. Bank,20220331,leverage,7.8438,min,6.0,5.0,Green,8.4628,-0.619
+U.S. Bank,20220630,leverage,7.8671,min,6.0,5.0,Green,8.5079,-0.6408
+U.S. Bank,20220930,leverage,7.9904,min,6.0,5.0,Green,8.5823,-0.5919
+U.S. Bank,20221231,leverage,8.0527,min,6.0,5.0,Green,8.1882,-0.1355
+U.S. Bank,20230331,leverage,8.21,min,6.0,5.0,Green,7.8438,0.3662
+U.S. Bank,20230630,leverage,8.8289,min,6.0,5.0,Green,7.8671,0.9618
+U.S. Bank,20230930,leverage,9.0251,min,6.0,5.0,Green,7.9904,1.0347
+U.S. Bank,20231231,leverage,9.2343,min,6.0,5.0,Green,8.0527,1.1816
+U.S. Bank,20240331,leverage,9.2535,min,6.0,5.0,Green,8.21,1.0435
+U.S. Bank,20240630,leverage,9.1956,min,6.0,5.0,Green,8.8289,0.3667
+U.S. Bank,20240930,leverage,9.3362,min,6.0,5.0,Green,9.0251,0.3111
+U.S. Bank,20241231,leverage,9.28,min,6.0,5.0,Green,9.2343,0.0457
+U.S. Bank,20250331,leverage,9.3301,min,6.0,5.0,Green,9.2535,0.0766
+U.S. Bank,20250630,leverage,9.3454,min,6.0,5.0,Green,9.1956,0.1498
+U.S. Bank,20250930,leverage,9.3424,min,6.0,5.0,Green,9.3362,0.0062
+U.S. Bank,20251231,leverage,9.3779,min,6.0,5.0,Green,9.28,0.0979
+U.S. Bank,20260331,leverage,9.4022,min,6.0,5.0,Green,9.3301,0.0721
+U.S. Bank,20260630,leverage,9.4858,min,6.0,5.0,Green,9.3454,0.1404
+U.S. Bank,20260930,leverage,9.571,min,6.0,5.0,Green,9.3424,0.2286
+U.S. Bank,20190930,nco_rate,3.5551,max,4.01,5.17,Green,,
+U.S. Bank,20191231,nco_rate,3.7913,max,4.01,5.17,Green,,
+U.S. Bank,20200331,nco_rate,3.9304,max,4.01,5.17,Green,,
+U.S. Bank,20200630,nco_rate,4.1655,max,4.01,5.17,Amber,,
+U.S. Bank,20200930,nco_rate,3.7295,max,4.01,5.17,Green,3.5551,0.1744
+U.S. Bank,20201231,nco_rate,2.982,max,4.01,5.17,Green,3.7913,-0.8093
+U.S. Bank,20210331,nco_rate,2.656,max,4.01,5.17,Green,3.9304,-1.2744
+U.S. Bank,20210630,nco_rate,2.7856,max,4.01,5.17,Green,4.1655,-1.3799
+U.S. Bank,20210930,nco_rate,2.0229,max,4.01,5.17,Green,3.7295,-1.7066
+U.S. Bank,20211231,nco_rate,1.9047,max,4.01,5.17,Green,2.982,-1.0773
+U.S. Bank,20220331,nco_rate,1.923,max,4.01,5.17,Green,2.656,-0.733
+U.S. Bank,20220630,nco_rate,1.9582,max,4.01,5.17,Green,2.7856,-0.8274
+U.S. Bank,20220930,nco_rate,1.9401,max,4.01,5.17,Green,2.0229,-0.0828
+U.S. Bank,20221231,nco_rate,2.2087,max,4.01,5.17,Green,1.9047,0.304
+U.S. Bank,20230331,nco_rate,2.6709,max,4.01,5.17,Green,1.923,0.7479
+U.S. Bank,20230630,nco_rate,3.0742,max,4.01,5.17,Green,1.9582,1.116
+U.S. Bank,20230930,nco_rate,3.2674,max,4.01,5.17,Green,1.9401,1.3273
+U.S. Bank,20231231,nco_rate,3.6585,max,4.01,5.17,Green,2.2087,1.4498
+U.S. Bank,20240331,nco_rate,4.1704,max,4.01,5.17,Amber,2.6709,1.4995
+U.S. Bank,20240630,nco_rate,4.4463,max,4.01,5.17,Amber,3.0742,1.3721
+U.S. Bank,20240930,nco_rate,4.1258,max,4.01,5.17,Amber,3.2674,0.8584
+U.S. Bank,20241231,nco_rate,4.2324,max,4.01,5.17,Amber,3.6585,0.5739
+U.S. Bank,20250331,nco_rate,4.3454,max,4.01,5.17,Amber,4.1704,0.175
+U.S. Bank,20250630,nco_rate,4.2743,max,4.01,5.17,Amber,4.4463,-0.172
+U.S. Bank,20250930,nco_rate,3.7532,max,4.01,5.17,Green,4.1258,-0.3726
+U.S. Bank,20251231,nco_rate,3.7851,max,4.01,5.17,Green,4.2324,-0.4473
+U.S. Bank,20260331,nco_rate,3.7955,max,4.01,5.17,Green,4.3454,-0.5499
+U.S. Bank,20260630,nco_rate,3.7182,max,4.01,5.17,Green,4.2743,-0.5561
+U.S. Bank,20260930,nco_rate,3.2969,max,4.01,5.17,Green,3.7532,-0.4563
+U.S. Bank,20190930,serious_delinquency,1.1645,max,1.46,2.01,Green,,
+U.S. Bank,20191231,serious_delinquency,1.2357,max,1.46,2.01,Green,,
+U.S. Bank,20200331,serious_delinquency,1.291,max,1.46,2.01,Green,,
+U.S. Bank,20200630,serious_delinquency,1.2181,max,1.46,2.01,Green,,
+U.S. Bank,20200930,serious_delinquency,0.9093,max,1.46,2.01,Green,1.1645,-0.2552
+U.S. Bank,20201231,serious_delinquency,0.8803,max,1.46,2.01,Green,1.2357,-0.3554
+U.S. Bank,20210331,serious_delinquency,0.9472,max,1.46,2.01,Green,1.291,-0.3438
+U.S. Bank,20210630,serious_delinquency,0.7021,max,1.46,2.01,Green,1.2181,-0.516
+U.S. Bank,20210930,serious_delinquency,0.6626,max,1.46,2.01,Green,0.9093,-0.2467
+U.S. Bank,20211231,serious_delinquency,0.6992,max,1.46,2.01,Green,0.8803,-0.1811
+U.S. Bank,20220331,serious_delinquency,0.714,max,1.46,2.01,Green,0.9472,-0.2332
+U.S. Bank,20220630,serious_delinquency,0.6655,max,1.46,2.01,Green,0.7021,-0.0366
+U.S. Bank,20220930,serious_delinquency,0.7357,max,1.46,2.01,Green,0.6626,0.0731
+U.S. Bank,20221231,serious_delinquency,0.8723,max,1.46,2.01,Green,0.6992,0.1731
+U.S. Bank,20230331,serious_delinquency,0.9978,max,1.46,2.01,Green,0.714,0.2838
+U.S. Bank,20230630,serious_delinquency,1.0176,max,1.46,2.01,Green,0.6655,0.3521
+U.S. Bank,20230930,serious_delinquency,1.1648,max,1.46,2.01,Green,0.7357,0.4291
+U.S. Bank,20231231,serious_delinquency,1.3056,max,1.46,2.01,Green,0.8723,0.4333
+U.S. Bank,20240331,serious_delinquency,1.4151,max,1.46,2.01,Green,0.9978,0.4173
+U.S. Bank,20240630,serious_delinquency,1.3012,max,1.46,2.01,Green,1.0176,0.2836
+U.S. Bank,20240930,serious_delinquency,1.3511,max,1.46,2.01,Green,1.1648,0.1863
+U.S. Bank,20241231,serious_delinquency,1.4206,max,1.46,2.01,Green,1.3056,0.115
+U.S. Bank,20250331,serious_delinquency,1.3988,max,1.46,2.01,Green,1.4151,-0.0163
+U.S. Bank,20250630,serious_delinquency,1.2373,max,1.46,2.01,Green,1.3012,-0.0639
+U.S. Bank,20250930,serious_delinquency,1.2542,max,1.46,2.01,Green,1.3511,-0.0969
+U.S. Bank,20251231,serious_delinquency,1.2551,max,1.46,2.01,Green,1.4206,-0.1655
+U.S. Bank,20260331,serious_delinquency,1.2658,max,1.46,2.01,Green,1.3988,-0.133
+U.S. Bank,20260630,serious_delinquency,1.1114,max,1.46,2.01,Green,1.2373,-0.1259
+U.S. Bank,20260930,serious_delinquency,1.1158,max,1.46,2.01,Green,1.2542,-0.1384
+U.S. Bank,20190930,total_capital,12.5484,min,12.5,10.0,Green,,
+U.S. Bank,20191231,total_capital,12.2521,min,12.5,10.0,Amber,,
+U.S. Bank,20200331,total_capital,12.637,min,12.5,10.0,Green,,
+U.S. Bank,20200630,total_capital,13.0521,min,12.5,10.0,Green,,
+U.S. Bank,20200930,total_capital,13.4375,min,12.5,10.0,Green,12.5484,0.8891
+U.S. Bank,20201231,total_capital,13.6728,min,12.5,10.0,Green,12.2521,1.4207
+U.S. Bank,20210331,total_capital,13.6692,min,12.5,10.0,Green,12.637,1.0322
+U.S. Bank,20210630,total_capital,13.6694,min,12.5,10.0,Green,13.0521,0.6173
+U.S. Bank,20210930,total_capital,13.5998,min,12.5,10.0,Green,13.4375,0.1623
+U.S. Bank,20211231,total_capital,12.8639,min,12.5,10.0,Green,13.6728,-0.8089
+U.S. Bank,20220331,total_capital,12.4195,min,12.5,10.0,Amber,13.6692,-1.2497
+U.S. Bank,20220630,total_capital,12.248,min,12.5,10.0,Amber,13.6694,-1.4214
+U.S. Bank,20220930,total_capital,12.1672,min,12.5,10.0,Amber,13.5998,-1.4326
+U.S. Bank,20221231,total_capital,12.9901,min,12.5,10.0,Green,12.8639,0.1262
+U.S. Bank,20230331,total_capital,13.1614,min,12.5,10.0,Green,12.4195,0.7419
+U.S. Bank,20230630,total_capital,14.6838,min,12.5,10.0,Green,12.248,2.4358
+U.S. Bank,20230930,total_capital,15.1022,min,12.5,10.0,Green,12.1672,2.935
+U.S. Bank,20231231,total_capital,15.4358,min,12.5,10.0,Green,12.9901,2.4457
+U.S. Bank,20240331,total_capital,15.4967,min,12.5,10.0,Green,13.1614,2.3353
+U.S. Bank,20240630,total_capital,15.7832,min,12.5,10.0,Green,14.6838,1.0994
+U.S. Bank,20240930,total_capital,15.8346,min,12.5,10.0,Green,15.1022,0.7324
+U.S. Bank,20241231,total_capital,15.7742,min,12.5,10.0,Green,15.4358,0.3384
+U.S. Bank,20250331,total_capital,15.8096,min,12.5,10.0,Green,15.4967,0.3129
+U.S. Bank,20250630,total_capital,15.5884,min,12.5,10.0,Green,15.7832,-0.1948
+U.S. Bank,20250930,total_capital,15.5102,min,12.5,10.0,Green,15.8346,-0.3244
+U.S. Bank,20251231,total_capital,15.1197,min,12.5,10.0,Green,15.7742,-0.6545
+U.S. Bank,20260331,total_capital,14.9646,min,12.5,10.0,Green,15.8096,-0.845
+U.S. Bank,20260630,total_capital,14.9361,min,12.5,10.0,Green,15.5884,-0.6523
+U.S. Bank,20260930,total_capital,14.7034,min,12.5,10.0,Green,15.5102,-0.8068
+Wells Fargo,20190930,cet1,12.64,min,9.0,6.5,Green,,
+Wells Fargo,20191231,cet1,12.59,min,9.0,6.5,Green,,
+Wells Fargo,20200331,cet1,12.6,min,9.0,6.5,Green,,
+Wells Fargo,20200630,cet1,13.35,min,9.0,6.5,Green,,
+Wells Fargo,20200930,cet1,13.69,min,9.0,6.5,Green,12.64,1.05
+Wells Fargo,20201231,cet1,13.83,min,9.0,6.5,Green,12.59,1.24
+Wells Fargo,20210331,cet1,13.95,min,9.0,6.5,Green,12.6,1.35
+Wells Fargo,20210630,cet1,13.89,min,9.0,6.5,Green,13.35,0.54
+Wells Fargo,20210930,cet1,13.43,min,9.0,6.5,Green,13.69,-0.26
+Wells Fargo,20211231,cet1,13.12,min,9.0,6.5,Green,13.83,-0.71
+Wells Fargo,20220331,cet1,12.29,min,9.0,6.5,Green,13.95,-1.66
+Wells Fargo,20220630,cet1,11.87,min,9.0,6.5,Green,13.89,-2.02
+Wells Fargo,20220930,cet1,11.71,min,9.0,6.5,Green,13.43,-1.72
+Wells Fargo,20221231,cet1,11.95,min,9.0,6.5,Green,13.12,-1.17
+Wells Fargo,20230331,cet1,12.24,min,9.0,6.5,Green,12.29,-0.05
+Wells Fargo,20230630,cet1,12.33,min,9.0,6.5,Green,11.87,0.46
+Wells Fargo,20230930,cet1,12.35,min,9.0,6.5,Green,11.71,0.64
+Wells Fargo,20231231,cet1,12.49,min,9.0,6.5,Green,11.95,0.54
+Wells Fargo,20240331,cet1,12.67,min,9.0,6.5,Green,12.24,0.43
+Wells Fargo,20240630,cet1,12.93,min,9.0,6.5,Green,12.33,0.6
+Wells Fargo,20240930,cet1,13.27,min,9.0,6.5,Green,12.35,0.92
+Wells Fargo,20241231,cet1,13.08,min,9.0,6.5,Green,12.49,0.59
+Wells Fargo,20250331,cet1,13.17,min,9.0,6.5,Green,12.67,0.5
+Wells Fargo,20250630,cet1,13.25,min,9.0,6.5,Green,12.93,0.32
+Wells Fargo,20250930,cet1,13.13,min,9.0,6.5,Green,13.27,-0.14
+Wells Fargo,20251231,cet1,12.81,min,9.0,6.5,Green,13.08,-0.27
+Wells Fargo,20260331,cet1,12.58,min,9.0,6.5,Green,13.17,-0.59
+Wells Fargo,20260630,cet1,12.06,min,9.0,6.5,Green,13.25,-1.19
+Wells Fargo,20260930,cet1,11.66,min,9.0,6.5,Green,13.13,-1.47
+Wells Fargo,20190930,early_delinquency,1.2768,max,1.37,2.08,Green,,
+Wells Fargo,20191231,early_delinquency,1.2971,max,1.37,2.08,Green,,
+Wells Fargo,20200331,early_delinquency,1.2337,max,1.37,2.08,Green,,
+Wells Fargo,20200630,early_delinquency,0.9412,max,1.37,2.08,Green,,
+Wells Fargo,20200930,early_delinquency,0.9383,max,1.37,2.08,Green,1.2768,-0.3385
+Wells Fargo,20201231,early_delinquency,1.1783,max,1.37,2.08,Green,1.2971,-0.1188
+Wells Fargo,20210331,early_delinquency,0.8614,max,1.37,2.08,Green,1.2337,-0.3723
+Wells Fargo,20210630,early_delinquency,0.687,max,1.37,2.08,Green,0.9412,-0.2542
+Wells Fargo,20210930,early_delinquency,0.7487,max,1.37,2.08,Green,0.9383,-0.1896
+Wells Fargo,20211231,early_delinquency,0.7958,max,1.37,2.08,Green,1.1783,-0.3825
+Wells Fargo,20220331,early_delinquency,0.7919,max,1.37,2.08,Green,0.8614,-0.0695
+Wells Fargo,20220630,early_delinquency,0.8005,max,1.37,2.08,Green,0.687,0.1135
+Wells Fargo,20220930,early_delinquency,0.9436,max,1.37,2.08,Green,0.7487,0.1949
+Wells Fargo,20221231,early_delinquency,1.0455,max,1.37,2.08,Green,0.7958,0.2497
+Wells Fargo,20230331,early_delinquency,1.0619,max,1.37,2.08,Green,0.7919,0.27
+Wells Fargo,20230630,early_delinquency,1.1673,max,1.37,2.08,Green,0.8005,0.3668
+Wells Fargo,20230930,early_delinquency,1.2798,max,1.37,2.08,Green,0.9436,0.3362
+Wells Fargo,20231231,early_delinquency,1.3667,max,1.37,2.08,Green,1.0455,0.3212
+Wells Fargo,20240331,early_delinquency,1.334,max,1.37,2.08,Green,1.0619,0.2721
+Wells Fargo,20240630,early_delinquency,1.2889,max,1.37,2.08,Green,1.1673,0.1216
+Wells Fargo,20240930,early_delinquency,1.3897,max,1.37,2.08,Amber,1.2798,0.1099
+Wells Fargo,20241231,early_delinquency,1.3547,max,1.37,2.08,Green,1.3667,-0.012
+Wells Fargo,20250331,early_delinquency,1.313,max,1.37,2.08,Green,1.334,-0.021
+Wells Fargo,20250630,early_delinquency,1.2763,max,1.37,2.08,Green,1.2889,-0.0126
+Wells Fargo,20250930,early_delinquency,1.3036,max,1.37,2.08,Green,1.3897,-0.0861
+Wells Fargo,20251231,early_delinquency,1.3151,max,1.37,2.08,Green,1.3547,-0.0396
+Wells Fargo,20260331,early_delinquency,1.278,max,1.37,2.08,Green,1.313,-0.035
+Wells Fargo,20260630,early_delinquency,1.2176,max,1.37,2.08,Green,1.2763,-0.0587
+Wells Fargo,20260930,early_delinquency,1.3213,max,1.37,2.08,Green,1.3036,0.0177
+Wells Fargo,20190930,leverage,8.675,min,6.0,5.0,Green,,
+Wells Fargo,20191231,leverage,8.5593,min,6.0,5.0,Green,,
+Wells Fargo,20200331,leverage,8.621,min,6.0,5.0,Green,,
+Wells Fargo,20200630,leverage,8.4419,min,6.0,5.0,Green,,
+Wells Fargo,20200930,leverage,8.4677,min,6.0,5.0,Green,8.675,-0.2073
+Wells Fargo,20201231,leverage,8.6532,min,6.0,5.0,Green,8.5593,0.0939
+Wells Fargo,20210331,leverage,8.6379,min,6.0,5.0,Green,8.621,0.0169
+Wells Fargo,20210630,leverage,8.6247,min,6.0,5.0,Green,8.4419,0.1828
+Wells Fargo,20210930,leverage,8.5334,min,6.0,5.0,Green,8.4677,0.0657
+Wells Fargo,20211231,leverage,8.4913,min,6.0,5.0,Green,8.6532,-0.1619
+Wells Fargo,20220331,leverage,8.2883,min,6.0,5.0,Green,8.6379,-0.3496
+Wells Fargo,20220630,leverage,8.1917,min,6.0,5.0,Green,8.6247,-0.433
+Wells Fargo,20220930,leverage,8.1249,min,6.0,5.0,Green,8.5334,-0.4085
+Wells Fargo,20221231,leverage,8.3448,min,6.0,5.0,Green,8.4913,-0.1465
+Wells Fargo,20230331,leverage,8.5163,min,6.0,5.0,Green,8.2883,0.228
+Wells Fargo,20230630,leverage,8.6179,min,6.0,5.0,Green,8.1917,0.4262
+Wells Fargo,20230930,leverage,8.5203,min,6.0,5.0,Green,8.1249,0.3954
+Wells Fargo,20231231,leverage,8.4478,min,6.0,5.0,Green,8.3448,0.103
+Wells Fargo,20240331,leverage,8.4646,min,6.0,5.0,Green,8.5163,-0.0517
+Wells Fargo,20240630,leverage,8.676,min,6.0,5.0,Green,8.6179,0.0581
+Wells Fargo,20240930,leverage,8.8951,min,6.0,5.0,Green,8.5203,0.3748
+Wells Fargo,20241231,leverage,8.7219,min,6.0,5.0,Green,8.4478,0.2741
+Wells Fargo,20250331,leverage,8.8426,min,6.0,5.0,Green,8.4646,0.378
+Wells Fargo,20250630,leverage,8.9346,min,6.0,5.0,Green,8.676,0.2586
+Wells Fargo,20250930,leverage,8.7038,min,6.0,5.0,Green,8.8951,-0.1913
+Wells Fargo,20251231,leverage,8.6915,min,6.0,5.0,Green,8.7219,-0.0304
+Wells Fargo,20260331,leverage,8.4004,min,6.0,5.0,Green,8.8426,-0.4422
+Wells Fargo,20260630,leverage,8.0181,min,6.0,5.0,Green,8.9346,-0.9165
+Wells Fargo,20260930,leverage,7.6497,min,6.0,5.0,Green,8.7038,-1.0541
+Wells Fargo,20190930,nco_rate,3.2429,max,4.01,5.17,Green,,
+Wells Fargo,20191231,nco_rate,3.4721,max,4.01,5.17,Green,,
+Wells Fargo,20200331,nco_rate,3.7892,max,4.01,5.17,Green,,
+Wells Fargo,20200630,nco_rate,3.496,max,4.01,5.17,Green,,
+Wells Fargo,20200930,nco_rate,2.743,max,4.01,5.17,Green,3.2429,-0.4999
+Wells Fargo,20201231,nco_rate,2.0802,max,4.01,5.17,Green,3.4721,-1.3919
+Wells Fargo,20210331,nco_rate,2.6625,max,4.01,5.17,Green,3.7892,-1.1267
+Wells Fargo,20210630,nco_rate,2.9719,max,4.01,5.17,Green,3.496,-0.5241
+Wells Fargo,20210930,nco_rate,1.7578,max,4.01,5.17,Green,2.743,-0.9852
+Wells Fargo,20211231,nco_rate,1.6212,max,4.01,5.17,Green,2.0802,-0.459
+Wells Fargo,20220331,nco_rate,1.8264,max,4.01,5.17,Green,2.6625,-0.8361
+Wells Fargo,20220630,nco_rate,1.9935,max,4.01,5.17,Green,2.9719,-0.9784
+Wells Fargo,20220930,nco_rate,1.9061,max,4.01,5.17,Green,1.7578,0.1483
+Wells Fargo,20221231,nco_rate,2.4396,max,4.01,5.17,Green,1.6212,0.8184
+Wells Fargo,20230331,nco_rate,2.9894,max,4.01,5.17,Green,1.8264,1.163
+Wells Fargo,20230630,nco_rate,3.3889,max,4.01,5.17,Green,1.9935,1.3954
+Wells Fargo,20230930,nco_rate,3.4438,max,4.01,5.17,Green,1.9061,1.5377
+Wells Fargo,20231231,nco_rate,4.0428,max,4.01,5.17,Amber,2.4396,1.6032
+Wells Fargo,20240331,nco_rate,4.3545,max,4.01,5.17,Amber,2.9894,1.3651
+Wells Fargo,20240630,nco_rate,4.8489,max,4.01,5.17,Amber,3.3889,1.46
+Wells Fargo,20240930,nco_rate,4.383,max,4.01,5.17,Amber,3.4438,0.9392
+Wells Fargo,20241231,nco_rate,4.5094,max,4.01,5.17,Amber,4.0428,0.4666
+Wells Fargo,20250331,nco_rate,4.6928,max,4.01,5.17,Amber,4.3545,0.3383
+Wells Fargo,20250630,nco_rate,4.5122,max,4.01,5.17,Amber,4.8489,-0.3367
+Wells Fargo,20250930,nco_rate,4.0672,max,4.01,5.17,Amber,4.383,-0.3158
+Wells Fargo,20251231,nco_rate,4.0091,max,4.01,5.17,Green,4.5094,-0.5003
+Wells Fargo,20260331,nco_rate,4.1501,max,4.01,5.17,Amber,4.6928,-0.5427
+Wells Fargo,20260630,nco_rate,4.129,max,4.01,5.17,Amber,4.5122,-0.3832
+Wells Fargo,20260930,nco_rate,3.78,max,4.01,5.17,Green,4.0672,-0.2872
+Wells Fargo,20190930,serious_delinquency,1.239,max,1.46,2.01,Green,,
+Wells Fargo,20191231,serious_delinquency,1.3313,max,1.46,2.01,Green,,
+Wells Fargo,20200331,serious_delinquency,1.3685,max,1.46,2.01,Green,,
+Wells Fargo,20200630,serious_delinquency,1.1605,max,1.46,2.01,Green,,
+Wells Fargo,20200930,serious_delinquency,0.8245,max,1.46,2.01,Green,1.239,-0.4145
+Wells Fargo,20201231,serious_delinquency,0.9955,max,1.46,2.01,Green,1.3313,-0.3358
+Wells Fargo,20210331,serious_delinquency,1.1505,max,1.46,2.01,Green,1.3685,-0.218
+Wells Fargo,20210630,serious_delinquency,0.7786,max,1.46,2.01,Green,1.1605,-0.3819
+Wells Fargo,20210930,serious_delinquency,0.66,max,1.46,2.01,Green,0.8245,-0.1645
+Wells Fargo,20211231,serious_delinquency,0.6996,max,1.46,2.01,Green,0.9955,-0.2959
+Wells Fargo,20220331,serious_delinquency,0.7609,max,1.46,2.01,Green,1.1505,-0.3896
+Wells Fargo,20220630,serious_delinquency,0.7132,max,1.46,2.01,Green,0.7786,-0.0654
+Wells Fargo,20220930,serious_delinquency,0.8242,max,1.46,2.01,Green,0.66,0.1642
+Wells Fargo,20221231,serious_delinquency,0.9829,max,1.46,2.01,Green,0.6996,0.2833
+Wells Fargo,20230331,serious_delinquency,1.1165,max,1.46,2.01,Green,0.7609,0.3556
+Wells Fargo,20230630,serious_delinquency,1.1128,max,1.46,2.01,Green,0.7132,0.3996
+Wells Fargo,20230930,serious_delinquency,1.2999,max,1.46,2.01,Green,0.8242,0.4757
+Wells Fargo,20231231,serious_delinquency,1.4327,max,1.46,2.01,Green,0.9829,0.4498
+Wells Fargo,20240331,serious_delinquency,1.5746,max,1.46,2.01,Amber,1.1165,0.4581
+Wells Fargo,20240630,serious_delinquency,1.4064,max,1.46,2.01,Green,1.1128,0.2936
+Wells Fargo,20240930,serious_delinquency,1.4261,max,1.46,2.01,Green,1.2999,0.1262
+Wells Fargo,20241231,serious_delinquency,1.5068,max,1.46,2.01,Amber,1.4327,0.0741
+Wells Fargo,20250331,serious_delinquency,1.4614,max,1.46,2.01,Amber,1.5746,-0.1132
+Wells Fargo,20250630,serious_delinquency,1.3215,max,1.46,2.01,Green,1.4064,-0.0849
+Wells Fargo,20250930,serious_delinquency,1.3404,max,1.46,2.01,Green,1.4261,-0.0857
+Wells Fargo,20251231,serious_delinquency,1.3671,max,1.46,2.01,Green,1.5068,-0.1397
+Wells Fargo,20260331,serious_delinquency,1.4194,max,1.46,2.01,Green,1.4614,-0.042
+Wells Fargo,20260630,serious_delinquency,1.2981,max,1.46,2.01,Green,1.3215,-0.0234
+Wells Fargo,20260930,serious_delinquency,1.3128,max,1.46,2.01,Green,1.3404,-0.0276
+Wells Fargo,20190930,total_capital,14.3332,min,12.5,10.0,Green,,
+Wells Fargo,20191231,total_capital,14.4047,min,12.5,10.0,Green,,
+Wells Fargo,20200331,total_capital,14.4998,min,12.5,10.0,Green,,
+Wells Fargo,20200630,total_capital,15.4838,min,12.5,10.0,Green,,
+Wells Fargo,20200930,total_capital,15.7763,min,12.5,10.0,Green,14.3332,1.4431
+Wells Fargo,20201231,total_capital,16.0021,min,12.5,10.0,Green,14.4047,1.5974
+Wells Fargo,20210331,total_capital,16.1291,min,12.5,10.0,Green,14.4998,1.6293
+Wells Fargo,20210630,total_capital,16.0534,min,12.5,10.0,Green,15.4838,0.5696
+Wells Fargo,20210930,total_capital,15.5385,min,12.5,10.0,Green,15.7763,-0.2378
+Wells Fargo,20211231,total_capital,15.2081,min,12.5,10.0,Green,16.0021,-0.794
+Wells Fargo,20220331,total_capital,14.2158,min,12.5,10.0,Green,16.1291,-1.9133
+Wells Fargo,20220630,total_capital,13.7887,min,12.5,10.0,Green,16.0534,-2.2647
+Wells Fargo,20220930,total_capital,13.6536,min,12.5,10.0,Green,15.5385,-1.8849
+Wells Fargo,20221231,total_capital,13.9204,min,12.5,10.0,Green,15.2081,-1.2877
+Wells Fargo,20230331,total_capital,14.2757,min,12.5,10.0,Green,14.2158,0.0599
+Wells Fargo,20230630,total_capital,14.394,min,12.5,10.0,Green,13.7887,0.6053
+Wells Fargo,20230930,total_capital,14.4128,min,12.5,10.0,Green,13.6536,0.7592
+Wells Fargo,20231231,total_capital,14.5599,min,12.5,10.0,Green,13.9204,0.6395
+Wells Fargo,20240331,total_capital,14.7395,min,12.5,10.0,Green,14.2757,0.4638
+Wells Fargo,20240630,total_capital,15.0052,min,12.5,10.0,Green,14.394,0.6112
+Wells Fargo,20240930,total_capital,15.3406,min,12.5,10.0,Green,14.4128,0.9278
+Wells Fargo,20241231,total_capital,15.086,min,12.5,10.0,Green,14.5599,0.5261
+Wells Fargo,20250331,total_capital,15.1619,min,12.5,10.0,Green,14.7395,0.4224
+Wells Fargo,20250630,total_capital,14.7569,min,12.5,10.0,Green,15.0052,-0.2483
+Wells Fargo,20250930,total_capital,14.6255,min,12.5,10.0,Green,15.3406,-0.7151
+Wells Fargo,20251231,total_capital,14.3065,min,12.5,10.0,Green,15.086,-0.7795
+Wells Fargo,20260331,total_capital,14.055,min,12.5,10.0,Green,15.1619,-1.1069
+Wells Fargo,20260630,total_capital,13.5032,min,12.5,10.0,Green,14.7569,-1.2537
+Wells Fargo,20260930,total_capital,13.1051,min,12.5,10.0,Green,14.6255,-1.5204

@@ -1,0 +1,8 @@
+dimension,check,rule,exceptions
+Completeness,completeness,"Every charter filed every quarter it should have, with no blank fields.",0
+Completeness,duplicates,One filing per charter per quarter.,0
+Accuracy,valid_range,"No negative balances, capital ratios from 0 to 100, card loans within total loans.",0
+Accuracy,ytd_reconciles,The change in year-to-date charge-offs equals the quarterly figure.,3
+Accuracy,zero_charge_offs,A card book above $1bn should show some charge-offs.,4
+Accuracy,big_movement,Card loans should not move more than 25% in one quarter.,9
+Timeliness,currency,No quarter that ended more than 75 days before the FDIC build is missing.,0
