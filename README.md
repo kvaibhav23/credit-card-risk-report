@@ -15,11 +15,11 @@ A quarterly risk report built from public FDIC filings. It answers two questions
 For the full report, download [`output/report.html`](output/report.html) and open it in a browser.
 
 ## What the data controls caught
-Seven controls run on 338 filings before any reporting. They raised 16 exceptions: 15 explained, and one $87K difference logged as immaterial with no cause found.
+Seven controls run on 338 filings before any reporting. They raised 16 exceptions. All 16 have been traced to a cause.
 
 | Finding | Effect if missed |
 |---|---|
-| Capital One's Q4 2022 charge-offs did not reconcile by $1.77bn. The gap exactly equals what Capital One Bank (USA) had reported before it merged in. | Capital One's rate would read 5.70% instead of 2.95% |
+| Capital One's Q4 2022 charge-offs did not reconcile by $1.77bn. The gap exactly equals what Capital One Bank (USA) had reported before it merged in. | Capital One's rate would read 5.70% instead of 3.37% (2.95% in this report, which also includes Discover) |
 | Discover merged into Capital One in Q2 2025. | 5.32% instead of 4.24% |
 | Goldman Sachs reports zero card charge-offs in 2026, because its Apple Card book is held for sale. | It would look like the safest card lender |
 | The FDIC's ready-made charge-off ratio divides by total assets, not card loans. | American Express would read 1.08% instead of 2.03% |
