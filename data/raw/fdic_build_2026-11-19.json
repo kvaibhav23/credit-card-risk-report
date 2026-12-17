@@ -1,0 +1,6779 @@
+{
+ "data": [
+  {
+   "data": {
+    "ASSET": 92028000,
+    "CERT": 27314,
+    "ID": "27314_20190630",
+    "LNCRCD": 74482000,
+    "LNLSGR": 77727000,
+    "NACRCD": 20000,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 2375000,
+    "NTCRCDQ": 1187000,
+    "P3CRCD": 1774000,
+    "P9CRCD": 1613000,
+    "RBC1AAJ": 12.308956815354541,
+    "RBCRWAJ": 15.78961113577603,
+    "RBCT1CER": 14.47,
+    "REPDTE": "20190630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 120127530,
+    "CERT": 27471,
+    "ID": "27471_20190630",
+    "LNCRCD": 65401421,
+    "LNLSGR": 95799814,
+    "NACRCD": 252867,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 896343,
+    "NTCRCDQ": 448958,
+    "P3CRCD": 400203,
+    "P9CRCD": 301158,
+    "RBC1AAJ": 9.720969961920582,
+    "RBCRWAJ": 13.937349101481272,
+    "RBCT1CER": 11.85,
+    "REPDTE": "20190630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 200100000,
+    "CERT": 33124,
+    "ID": "33124_20190630",
+    "LNCRCD": 15000,
+    "LNLSGR": 77738000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 0,
+    "NTCRCDQ": 0,
+    "P3CRCD": 0,
+    "P9CRCD": 0,
+    "RBC1AAJ": 14.401458889983845,
+    "RBCRWAJ": 13.316827983983915,
+    "RBCT1CER": 11.26,
+    "REPDTE": "20190630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 120091157,
+    "CERT": 33954,
+    "ID": "33954_20190630",
+    "LNCRCD": 90320158,
+    "LNLSGR": 99312436,
+    "NACRCD": 22681,
+    "NAME": "CAPITAL ONE BANK USA NA",
+    "NTCRCD": 2332989,
+    "NTCRCDQ": 1148021,
+    "P3CRCD": 1728320,
+    "P9CRCD": 1464617,
+    "RBC1AAJ": 13.97950007618452,
+    "RBCRWAJ": 17.5677374695447,
+    "RBCT1CER": 15.53,
+    "REPDTE": "20190630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1792891000,
+    "CERT": 3510,
+    "ID": "3510_20190630",
+    "LNCRCD": 93989000,
+    "LNLSGR": 953537000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 1507000,
+    "NTCRCDQ": 763000,
+    "P3CRCD": 898000,
+    "P9CRCD": 941000,
+    "RBC1AAJ": 8.970052665422363,
+    "RBCRWAJ": 13.665446998534431,
+    "RBCT1CER": 12.68,
+    "REPDTE": "20190630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1699842000,
+    "CERT": 3511,
+    "ID": "3511_20190630",
+    "LNCRCD": 38820000,
+    "LNLSGR": 929288000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 702000,
+    "NTCRCDQ": 351000,
+    "P3CRCD": 446000,
+    "P9CRCD": 449000,
+    "RBC1AAJ": 8.852297953950286,
+    "RBCRWAJ": 14.554953780545485,
+    "RBCT1CER": 12.8,
+    "REPDTE": "20190630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 311287930,
+    "CERT": 4297,
+    "ID": "4297_20190630",
+    "LNCRCD": 12645820,
+    "LNLSGR": 147626297,
+    "NACRCD": 0,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 225079,
+    "NTCRCDQ": 107066,
+    "P3CRCD": 253209,
+    "P9CRCD": 223912,
+    "RBC1AAJ": 9.415539610994129,
+    "RBCRWAJ": 15.020403767802346,
+    "RBCT1CER": 13.87,
+    "REPDTE": "20190630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 109012811,
+    "CERT": 5649,
+    "ID": "5649_20190630",
+    "LNCRCD": 72228036,
+    "LNLSGR": 90219067,
+    "NACRCD": 245721,
+    "NAME": "DISCOVER BANK",
+    "NTCRCD": 1237331,
+    "NTCRCDQ": 621807,
+    "P3CRCD": 754618,
+    "P9CRCD": 770716,
+    "RBC1AAJ": 10.145886389508627,
+    "RBCRWAJ": 14.385814832789675,
+    "RBCT1CER": 12.02,
+    "REPDTE": "20190630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 35351000,
+    "CERT": 57203,
+    "ID": "57203_20190630",
+    "LNCRCD": 26019000,
+    "LNLSGR": 26769000,
+    "NACRCD": 37000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 532000,
+    "NTCRCDQ": 269000,
+    "P3CRCD": 286000,
+    "P9CRCD": 321000,
+    "RBC1AAJ": 14.032742074457023,
+    "RBCRWAJ": 18.777593317295334,
+    "RBCT1CER": 14.71,
+    "REPDTE": "20190630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2354812000,
+    "CERT": 628,
+    "ID": "628_20190630",
+    "LNCRCD": 142090000,
+    "LNLSGR": 958193000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 2259000,
+    "NTCRCDQ": 1143904,
+    "P3CRCD": 1210000,
+    "P9CRCD": 1251000,
+    "RBC1AAJ": 9.35928092207122,
+    "RBCRWAJ": 16.19834951952193,
+    "RBCT1CER": 14.99,
+    "REPDTE": "20190630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 473138169,
+    "CERT": 6548,
+    "ID": "6548_20190630",
+    "LNCRCD": 23426036,
+    "LNLSGR": 295769013,
+    "NACRCD": 2,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 452237,
+    "NTCRCDQ": 227058,
+    "P3CRCD": 287746,
+    "P9CRCD": 267226,
+    "RBC1AAJ": 8.725492002848613,
+    "RBCRWAJ": 12.379957209539027,
+    "RBCT1CER": 10.37,
+    "REPDTE": "20190630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1459623000,
+    "CERT": 7213,
+    "ID": "7213_20190630",
+    "LNCRCD": 151966000,
+    "LNLSGR": 654573000,
+    "NACRCD": 57000,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 2853000,
+    "NTCRCDQ": 1430000,
+    "P3CRCD": 1704000,
+    "P9CRCD": 1783000,
+    "RBC1AAJ": 9.307735630187114,
+    "RBCRWAJ": 15.009761376829477,
+    "RBCT1CER": 12.56,
+    "REPDTE": "20190630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 91937000,
+    "CERT": 27314,
+    "ID": "27314_20190930",
+    "LNCRCD": 76267000,
+    "LNLSGR": 79585000,
+    "NACRCD": 14000,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 3463000,
+    "NTCRCDQ": 1088000,
+    "P3CRCD": 1988000,
+    "P9CRCD": 1772000,
+    "RBC1AAJ": 12.730985649756391,
+    "RBCRWAJ": 15.894763599389933,
+    "RBCT1CER": 14.58,
+    "REPDTE": "20190930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 120171324,
+    "CERT": 27471,
+    "ID": "27471_20190930",
+    "LNCRCD": 65635856,
+    "LNLSGR": 96140535,
+    "NACRCD": 278907,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 1321463,
+    "NTCRCDQ": 425120,
+    "P3CRCD": 454210,
+    "P9CRCD": 325199,
+    "RBC1AAJ": 10.126733194299609,
+    "RBCRWAJ": 14.530672260260062,
+    "RBCT1CER": 12.46,
+    "REPDTE": "20190930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 211831000,
+    "CERT": 33124,
+    "ID": "33124_20190930",
+    "LNCRCD": 736000,
+    "LNLSGR": 80010000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 0,
+    "NTCRCDQ": 0,
+    "P3CRCD": 0,
+    "P9CRCD": 0,
+    "RBC1AAJ": 13.702516681553092,
+    "RBCRWAJ": 13.287516255192013,
+    "RBCT1CER": 11.23,
+    "REPDTE": "20190930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 120248178,
+    "CERT": 33954,
+    "ID": "33954_20190930",
+    "LNCRCD": 92122426,
+    "LNLSGR": 101005359,
+    "NACRCD": 22648,
+    "NAME": "CAPITAL ONE BANK USA NA",
+    "NTCRCD": 3338603,
+    "NTCRCDQ": 1005614,
+    "P3CRCD": 1870368,
+    "P9CRCD": 1677871,
+    "RBC1AAJ": 14.192054996185252,
+    "RBCRWAJ": 17.817918729066154,
+    "RBCT1CER": 15.79,
+    "REPDTE": "20190930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1812976000,
+    "CERT": 3510,
+    "ID": "3510_20190930",
+    "LNCRCD": 94946000,
+    "LNLSGR": 968579000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 2223000,
+    "NTCRCDQ": 716000,
+    "P3CRCD": 977000,
+    "P9CRCD": 960000,
+    "RBC1AAJ": 8.846861344134837,
+    "RBCRWAJ": 13.506641810710834,
+    "RBCT1CER": 12.53,
+    "REPDTE": "20190930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1708548000,
+    "CERT": 3511,
+    "ID": "3511_20190930",
+    "LNCRCD": 39629000,
+    "LNLSGR": 938694000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 1020000,
+    "NTCRCDQ": 318000,
+    "P3CRCD": 506000,
+    "P9CRCD": 491000,
+    "RBC1AAJ": 8.675033651474633,
+    "RBCRWAJ": 14.333157869550654,
+    "RBCT1CER": 12.64,
+    "REPDTE": "20190930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 318177499,
+    "CERT": 4297,
+    "ID": "4297_20190930",
+    "LNCRCD": 12495584,
+    "LNLSGR": 150243468,
+    "NACRCD": 0,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 305191,
+    "NTCRCDQ": 80112,
+    "P3CRCD": 265270,
+    "P9CRCD": 245461,
+    "RBC1AAJ": 9.417546868054929,
+    "RBCRWAJ": 15.175455718724093,
+    "RBCT1CER": 14.04,
+    "REPDTE": "20190930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 109168576,
+    "CERT": 5649,
+    "ID": "5649_20190930",
+    "LNCRCD": 73798695,
+    "LNLSGR": 92482277,
+    "NACRCD": 268544,
+    "NAME": "DISCOVER BANK",
+    "NTCRCD": 1848423,
+    "NTCRCDQ": 611092,
+    "P3CRCD": 853662,
+    "P9CRCD": 807620,
+    "RBC1AAJ": 10.231736906657327,
+    "RBCRWAJ": 14.215364495167629,
+    "RBCT1CER": 11.88,
+    "REPDTE": "20190930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 34445000,
+    "CERT": 57203,
+    "ID": "57203_20190930",
+    "LNCRCD": 25830000,
+    "LNLSGR": 26535000,
+    "NACRCD": 37000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 780000,
+    "NTCRCDQ": 248000,
+    "P3CRCD": 316000,
+    "P9CRCD": 323000,
+    "RBC1AAJ": 14.048890953431656,
+    "RBCRWAJ": 19.484838144425648,
+    "RBCT1CER": 15.37,
+    "REPDTE": "20190930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2367127000,
+    "CERT": 628,
+    "ID": "628_20190930",
+    "LNCRCD": 143620000,
+    "LNLSGR": 948881000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 3329000,
+    "NTCRCDQ": 1070000,
+    "P3CRCD": 1366000,
+    "P9CRCD": 1327000,
+    "RBC1AAJ": 8.776045383950649,
+    "RBCRWAJ": 15.42823755949711,
+    "RBCT1CER": 14.2,
+    "REPDTE": "20190930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 477393605,
+    "CERT": 6548,
+    "ID": "6548_20190930",
+    "LNCRCD": 23889840,
+    "LNLSGR": 299090078,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 662501,
+    "NTCRCDQ": 210264,
+    "P3CRCD": 315577,
+    "P9CRCD": 278203,
+    "RBC1AAJ": 8.690746530387834,
+    "RBCRWAJ": 12.54837144483588,
+    "RBCT1CER": 10.49,
+    "REPDTE": "20190930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1472915000,
+    "CERT": 7213,
+    "ID": "7213_20190930",
+    "LNCRCD": 152978000,
+    "LNLSGR": 659787000,
+    "NACRCD": 58000,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 4224000,
+    "NTCRCDQ": 1371000,
+    "P3CRCD": 1900000,
+    "P9CRCD": 1862000,
+    "RBC1AAJ": 9.108610454252311,
+    "RBCRWAJ": 14.86659348002482,
+    "RBCT1CER": 12.42,
+    "REPDTE": "20190930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 91281000,
+    "CERT": 27314,
+    "ID": "27314_20191231",
+    "LNCRCD": 73790000,
+    "LNLSGR": 77032000,
+    "NACRCD": 10000,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 4445000,
+    "NTCRCDQ": 982000,
+    "P3CRCD": 1766000,
+    "P9CRCD": 1695000,
+    "RBC1AAJ": 11.8842411497434,
+    "RBCRWAJ": 15.635747853711045,
+    "RBCT1CER": 14.32,
+    "REPDTE": "20191231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 121931159,
+    "CERT": 27471,
+    "ID": "27471_20191231",
+    "LNCRCD": 68944488,
+    "LNLSGR": 99670900,
+    "NACRCD": 293636,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 1794724,
+    "NTCRCDQ": 473261,
+    "P3CRCD": 463547,
+    "P9CRCD": 356585,
+    "RBC1AAJ": 11.141021182150453,
+    "RBCRWAJ": 15.407512488302883,
+    "RBCT1CER": 13.36,
+    "REPDTE": "20191231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 228836000,
+    "CERT": 33124,
+    "ID": "33124_20191231",
+    "LNCRCD": 1858000,
+    "LNLSGR": 84376000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 0,
+    "NTCRCDQ": 0,
+    "P3CRCD": 35000,
+    "P9CRCD": 4000,
+    "RBC1AAJ": 13.20336329160897,
+    "RBCRWAJ": 13.3321399684011,
+    "RBCT1CER": 11.28,
+    "REPDTE": "20191231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 124626681,
+    "CERT": 33954,
+    "ID": "33954_20191231",
+    "LNCRCD": 96756106,
+    "LNLSGR": 105618685,
+    "NACRCD": 24616,
+    "NAME": "CAPITAL ONE BANK USA NA",
+    "NTCRCD": 4501557,
+    "NTCRCDQ": 1162954,
+    "P3CRCD": 1921381,
+    "P9CRCD": 1887627,
+    "RBC1AAJ": 14.827631083081357,
+    "RBCRWAJ": 18.099233323902467,
+    "RBCT1CER": 16.1,
+    "REPDTE": "20191231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1852983000,
+    "CERT": 3510,
+    "ID": "3510_20191231",
+    "LNCRCD": 97607000,
+    "LNLSGR": 978767000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 2948000,
+    "NTCRCDQ": 725000,
+    "P3CRCD": 994000,
+    "P9CRCD": 1042000,
+    "RBC1AAJ": 8.686849052331993,
+    "RBCRWAJ": 13.422712247387855,
+    "RBCT1CER": 12.46,
+    "REPDTE": "20191231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1712919000,
+    "CERT": 3511,
+    "ID": "3511_20191231",
+    "LNCRCD": 41013000,
+    "LNLSGR": 943719000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 1370000,
+    "NTCRCDQ": 350000,
+    "P3CRCD": 532000,
+    "P9CRCD": 546000,
+    "RBC1AAJ": 8.559287701961367,
+    "RBCRWAJ": 14.404698359165923,
+    "RBCT1CER": 12.59,
+    "REPDTE": "20191231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 328999040,
+    "CERT": 4297,
+    "ID": "4297_20191231",
+    "LNCRCD": 22363885,
+    "LNLSGR": 161192877,
+    "NACRCD": 0,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 397124,
+    "NTCRCDQ": 91933,
+    "P3CRCD": 585587,
+    "P9CRCD": 544037,
+    "RBC1AAJ": 9.235614108774632,
+    "RBCRWAJ": 14.481610823986896,
+    "RBCT1CER": 13.35,
+    "REPDTE": "20191231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 112384202,
+    "CERT": 5649,
+    "ID": "5649_20191231",
+    "LNCRCD": 77009986,
+    "LNLSGR": 95895593,
+    "NACRCD": 236754,
+    "NAME": "DISCOVER BANK",
+    "NTCRCD": 2490932,
+    "NTCRCDQ": 642509,
+    "P3CRCD": 918855,
+    "P9CRCD": 938607,
+    "RBC1AAJ": 10.104571634251402,
+    "RBCRWAJ": 13.828868227414896,
+    "RBCT1CER": 11.53,
+    "REPDTE": "20191231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 33871000,
+    "CERT": 57203,
+    "ID": "57203_20191231",
+    "LNCRCD": 26509000,
+    "LNLSGR": 27148000,
+    "NACRCD": 40000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 1025000,
+    "NTCRCDQ": 245000,
+    "P3CRCD": 324000,
+    "P9CRCD": 358000,
+    "RBC1AAJ": 14.583519195884259,
+    "RBCRWAJ": 19.531942499414868,
+    "RBCT1CER": 15.45,
+    "REPDTE": "20191231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2338048000,
+    "CERT": 628,
+    "ID": "628_20191231",
+    "LNCRCD": 152675000,
+    "LNLSGR": 963138000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 4456000,
+    "NTCRCDQ": 1127000,
+    "P3CRCD": 1407000,
+    "P9CRCD": 1468000,
+    "RBC1AAJ": 8.789334044918231,
+    "RBCRWAJ": 15.393539359863176,
+    "RBCT1CER": 14.19,
+    "REPDTE": "20191231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 486004220,
+    "CERT": 6548,
+    "ID": "6548_20191231",
+    "LNCRCD": 24789293,
+    "LNLSGR": 301680054,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 893196,
+    "NTCRCDQ": 230695,
+    "P3CRCD": 321241,
+    "P9CRCD": 306319,
+    "RBC1AAJ": 8.390313304532572,
+    "RBCRWAJ": 12.252149504910193,
+    "RBCT1CER": 10.2,
+    "REPDTE": "20191231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1453998000,
+    "CERT": 7213,
+    "ID": "7213_20191231",
+    "LNCRCD": 161971000,
+    "LNLSGR": 666929000,
+    "NACRCD": 62000,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 5641000,
+    "NTCRCDQ": 1417000,
+    "P3CRCD": 1911000,
+    "P9CRCD": 2070000,
+    "RBC1AAJ": 9.100480894381345,
+    "RBCRWAJ": 15.24476961690552,
+    "RBCT1CER": 12.67,
+    "REPDTE": "20191231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 85811000,
+    "CERT": 27314,
+    "ID": "27314_20200331",
+    "LNCRCD": 70497000,
+    "LNLSGR": 73069000,
+    "NACRCD": 10000,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 997000,
+    "NTCRCDQ": 997000,
+    "P3CRCD": 1564000,
+    "P9CRCD": 1573000,
+    "RBC1AAJ": 12.198778206081919,
+    "RBCRWAJ": 16.44162698800564,
+    "RBCT1CER": 15.11,
+    "REPDTE": "20200331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 130004248,
+    "CERT": 27471,
+    "ID": "27471_20200331",
+    "LNCRCD": 66004456,
+    "LNLSGR": 97313617,
+    "NACRCD": 276456,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 502298,
+    "NTCRCDQ": 502298,
+    "P3CRCD": 460149,
+    "P9CRCD": 353465,
+    "RBC1AAJ": 11.5130110293424,
+    "RBCRWAJ": 16.806929722650864,
+    "RBCT1CER": 14.72,
+    "REPDTE": "20200331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 254668000,
+    "CERT": 33124,
+    "ID": "33124_20200331",
+    "LNCRCD": 2081000,
+    "LNLSGR": 105466000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 4000,
+    "NTCRCDQ": 4000,
+    "P3CRCD": 35000,
+    "P9CRCD": 39000,
+    "RBC1AAJ": 12.24656079866012,
+    "RBCRWAJ": 13.004503803936519,
+    "RBCT1CER": 10.91,
+    "REPDTE": "20200331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 116771620,
+    "CERT": 33954,
+    "ID": "33954_20200331",
+    "LNCRCD": 89152918,
+    "LNLSGR": 98023122,
+    "NACRCD": 23557,
+    "NAME": "CAPITAL ONE BANK USA NA",
+    "NTCRCD": 1252421,
+    "NTCRCDQ": 1252421,
+    "P3CRCD": 1711556,
+    "P9CRCD": 1950816,
+    "RBC1AAJ": 14.16264065606201,
+    "RBCRWAJ": 19.125670952718025,
+    "RBCT1CER": 17.28,
+    "REPDTE": "20200331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2031940000,
+    "CERT": 3510,
+    "ID": "3510_20200331",
+    "LNCRCD": 91890000,
+    "LNLSGR": 1045286000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 770000,
+    "NTCRCDQ": 770000,
+    "P3CRCD": 909000,
+    "P9CRCD": 991000,
+    "RBC1AAJ": 8.520001179862858,
+    "RBCRWAJ": 13.03508861804899,
+    "RBCT1CER": 11.88,
+    "REPDTE": "20200331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1763696000,
+    "CERT": 3511,
+    "ID": "3511_20200331",
+    "LNCRCD": 38582000,
+    "LNLSGR": 982888000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 377000,
+    "NTCRCDQ": 377000,
+    "P3CRCD": 476000,
+    "P9CRCD": 528000,
+    "RBC1AAJ": 8.621002975983528,
+    "RBCRWAJ": 14.499757924746115,
+    "RBCT1CER": 12.6,
+    "REPDTE": "20200331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 339215513,
+    "CERT": 4297,
+    "ID": "4297_20200331",
+    "LNCRCD": 19422920,
+    "LNLSGR": 166629249,
+    "NACRCD": 0,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 115260,
+    "NTCRCDQ": 115260,
+    "P3CRCD": 455930,
+    "P9CRCD": 555925,
+    "RBC1AAJ": 8.78915392154673,
+    "RBCRWAJ": 14.254190360426279,
+    "RBCT1CER": 13,
+    "REPDTE": "20200331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 111140060,
+    "CERT": 5649,
+    "ID": "5649_20200331",
+    "LNCRCD": 73638137,
+    "LNLSGR": 92967462,
+    "NACRCD": 235482,
+    "NAME": "DISCOVER BANK",
+    "NTCRCD": 681901,
+    "NTCRCDQ": 681901,
+    "P3CRCD": 836539,
+    "P9CRCD": 938217,
+    "RBC1AAJ": 9.685016510016622,
+    "RBCRWAJ": 13.953445130320711,
+    "RBCT1CER": 11.69,
+    "REPDTE": "20200331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 33430000,
+    "CERT": 57203,
+    "ID": "57203_20200331",
+    "LNCRCD": 24247000,
+    "LNLSGR": 24811000,
+    "NACRCD": 39000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 261000,
+    "NTCRCDQ": 261000,
+    "P3CRCD": 295000,
+    "P9CRCD": 344000,
+    "RBC1AAJ": 15.09542042268383,
+    "RBCRWAJ": 21.1439242052971,
+    "RBCT1CER": 16.96,
+    "REPDTE": "20200331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2692415000,
+    "CERT": 628,
+    "ID": "628_20200331",
+    "LNCRCD": 137506000,
+    "LNLSGR": 1019110000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 1190000,
+    "NTCRCDQ": 1190000,
+    "P3CRCD": 1289000,
+    "P9CRCD": 1417000,
+    "RBC1AAJ": 8.389938189628317,
+    "RBCRWAJ": 14.594667923674443,
+    "RBCT1CER": 13.4,
+    "REPDTE": "20200331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 533129091,
+    "CERT": 6548,
+    "ID": "6548_20200331",
+    "LNCRCD": 22780842,
+    "LNLSGR": 322927672,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 233715,
+    "NTCRCDQ": 233715,
+    "P3CRCD": 292929,
+    "P9CRCD": 294093,
+    "RBC1AAJ": 8.810289964628346,
+    "RBCRWAJ": 12.636967637900783,
+    "RBCT1CER": 10.4,
+    "REPDTE": "20200331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1632713000,
+    "CERT": 7213,
+    "ID": "7213_20200331",
+    "LNCRCD": 147951000,
+    "LNLSGR": 695053000,
+    "NACRCD": 58000,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 1502000,
+    "NTCRCDQ": 1502000,
+    "P3CRCD": 1793000,
+    "P9CRCD": 1976000,
+    "RBC1AAJ": 9.061620260730093,
+    "RBCRWAJ": 14.93096645297139,
+    "RBCT1CER": 12.62,
+    "REPDTE": "20200331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 85264000,
+    "CERT": 27314,
+    "ID": "27314_20200630",
+    "LNCRCD": 66590000,
+    "LNLSGR": 69488000,
+    "NACRCD": 8000,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 1934000,
+    "NTCRCDQ": 937000,
+    "P3CRCD": 927000,
+    "P9CRCD": 1255000,
+    "RBC1AAJ": 12.420546297886961,
+    "RBCRWAJ": 17.37870251245878,
+    "RBCT1CER": 16.04,
+    "REPDTE": "20200630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 138633244,
+    "CERT": 27471,
+    "ID": "27471_20200630",
+    "LNCRCD": 59533848,
+    "LNLSGR": 86151185,
+    "NACRCD": 246531,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 972246,
+    "NTCRCDQ": 469948,
+    "P3CRCD": 359495,
+    "P9CRCD": 294894,
+    "RBC1AAJ": 11.294716522142236,
+    "RBCRWAJ": 20.202612881097963,
+    "RBCT1CER": 17.99,
+    "REPDTE": "20200630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 282583000,
+    "CERT": 33124,
+    "ID": "33124_20200630",
+    "LNCRCD": 2282000,
+    "LNLSGR": 94859000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 31000,
+    "NTCRCDQ": 27000,
+    "P3CRCD": 22000,
+    "P9CRCD": 31000,
+    "RBC1AAJ": 10.656519974075367,
+    "RBCRWAJ": 13.556135860917736,
+    "RBCT1CER": 11.2,
+    "REPDTE": "20200630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 110699480,
+    "CERT": 33954,
+    "ID": "33954_20200630",
+    "LNCRCD": 81709264,
+    "LNLSGR": 89524118,
+    "NACRCD": 22722,
+    "NAME": "CAPITAL ONE BANK USA NA",
+    "NTCRCD": 2298622,
+    "NTCRCDQ": 1046201,
+    "P3CRCD": 1115906,
+    "P9CRCD": 1435959,
+    "RBC1AAJ": 15.261049854827474,
+    "RBCRWAJ": 21.10394252447149,
+    "RBCT1CER": 19.17,
+    "REPDTE": "20200630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2161656000,
+    "CERT": 3510,
+    "ID": "3510_20200630",
+    "LNCRCD": 84244000,
+    "LNLSGR": 997973000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 1434000,
+    "NTCRCDQ": 664000,
+    "P3CRCD": 638000,
+    "P9CRCD": 782000,
+    "RBC1AAJ": 7.608074291414138,
+    "RBCRWAJ": 14.051473690945654,
+    "RBCT1CER": 12.68,
+    "REPDTE": "20200630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1799940000,
+    "CERT": 3511,
+    "ID": "3511_20200630",
+    "LNCRCD": 36018000,
+    "LNLSGR": 933384000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 703000,
+    "NTCRCDQ": 326000,
+    "P3CRCD": 339000,
+    "P9CRCD": 418000,
+    "RBC1AAJ": 8.441932365825068,
+    "RBCRWAJ": 15.483823167297233,
+    "RBCT1CER": 13.35,
+    "REPDTE": "20200630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 363709337,
+    "CERT": 4297,
+    "ID": "4297_20200630",
+    "LNCRCD": 17448312,
+    "LNLSGR": 163405040,
+    "NACRCD": 0,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 219533,
+    "NTCRCDQ": 104273,
+    "P3CRCD": 301580,
+    "P9CRCD": 396579,
+    "RBC1AAJ": 7.281797026697549,
+    "RBCRWAJ": 13.069778226431469,
+    "RBCT1CER": 11.81,
+    "REPDTE": "20200630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 112234107,
+    "CERT": 5649,
+    "ID": "5649_20200630",
+    "LNCRCD": 70036799,
+    "LNLSGR": 88928668,
+    "NACRCD": 220499,
+    "NAME": "DISCOVER BANK",
+    "NTCRCD": 1367917,
+    "NTCRCDQ": 686016,
+    "P3CRCD": 605962,
+    "P9CRCD": 779384,
+    "RBC1AAJ": 9.520347702041795,
+    "RBCRWAJ": 14.543332069093,
+    "RBCT1CER": 12.21,
+    "REPDTE": "20200630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 32925000,
+    "CERT": 57203,
+    "ID": "57203_20200630",
+    "LNCRCD": 21595000,
+    "LNLSGR": 22078000,
+    "NACRCD": 34000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 532000,
+    "NTCRCDQ": 271000,
+    "P3CRCD": 205000,
+    "P9CRCD": 297000,
+    "RBC1AAJ": 14.436296975252064,
+    "RBCRWAJ": 22.307194028126403,
+    "RBCT1CER": 18.2,
+    "REPDTE": "20200630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2822025000,
+    "CERT": 628,
+    "ID": "628_20200630",
+    "LNCRCD": 126876000,
+    "LNLSGR": 979171000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 2252000,
+    "NTCRCDQ": 1062000,
+    "P3CRCD": 950000,
+    "P9CRCD": 1183000,
+    "RBC1AAJ": 7.873298736903946,
+    "RBCRWAJ": 16.086772240478894,
+    "RBCT1CER": 14.88,
+    "REPDTE": "20200630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 536291346,
+    "CERT": 6548,
+    "ID": "6548_20200630",
+    "LNCRCD": 21257036,
+    "LNLSGR": 318512784,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 463015,
+    "NTCRCDQ": 229300,
+    "P3CRCD": 229625,
+    "P9CRCD": 258936,
+    "RBC1AAJ": 8.179099329283458,
+    "RBCRWAJ": 13.05205967019614,
+    "RBCT1CER": 10.79,
+    "REPDTE": "20200630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1633727000,
+    "CERT": 7213,
+    "ID": "7213_20200630",
+    "LNCRCD": 138523000,
+    "LNLSGR": 658514000,
+    "NACRCD": 63000,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 2979000,
+    "NTCRCDQ": 1477000,
+    "P3CRCD": 1357000,
+    "P9CRCD": 1739000,
+    "RBC1AAJ": 8.488138216516333,
+    "RBCRWAJ": 15.55785815427442,
+    "RBCT1CER": 13.58,
+    "REPDTE": "20200630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 85130000,
+    "CERT": 27314,
+    "ID": "27314_20200930",
+    "LNCRCD": 67188000,
+    "LNLSGR": 70501000,
+    "NACRCD": 7000,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 2716000,
+    "NTCRCDQ": 782000,
+    "P3CRCD": 1008000,
+    "P9CRCD": 886000,
+    "RBC1AAJ": 13.037580328095002,
+    "RBCRWAJ": 17.931579178306592,
+    "RBCT1CER": 16.59,
+    "REPDTE": "20200930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 134472935,
+    "CERT": 27471,
+    "ID": "27471_20200930",
+    "LNCRCD": 59841010,
+    "LNLSGR": 86292440,
+    "NACRCD": 192697,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 1361067,
+    "NTCRCDQ": 388821,
+    "P3CRCD": 236175,
+    "P9CRCD": 220528,
+    "RBC1AAJ": 10.091097042139719,
+    "RBCRWAJ": 18.284943030018642,
+    "RBCT1CER": 16.08,
+    "REPDTE": "20200930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 277943000,
+    "CERT": 33124,
+    "ID": "33124_20200930",
+    "LNCRCD": 2908000,
+    "LNLSGR": 88748000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 53000,
+    "NTCRCDQ": 22000,
+    "P3CRCD": 27000,
+    "P9CRCD": 24000,
+    "RBC1AAJ": 10.56395948070336,
+    "RBCRWAJ": 14.844725771255064,
+    "RBCT1CER": 12.32,
+    "REPDTE": "20200930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 111674466,
+    "CERT": 33954,
+    "ID": "33954_20200930",
+    "LNCRCD": 80720826,
+    "LNLSGR": 88569180,
+    "NACRCD": 20548,
+    "NAME": "CAPITAL ONE BANK USA NA",
+    "NTCRCD": 3104787,
+    "NTCRCDQ": 806165,
+    "P3CRCD": 1048434,
+    "P9CRCD": 1050035,
+    "RBC1AAJ": 16.186758975093625,
+    "RBCRWAJ": 22.278558151586484,
+    "RBCT1CER": 20.33,
+    "REPDTE": "20200930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2157008000,
+    "CERT": 3510,
+    "ID": "3510_20200930",
+    "LNCRCD": 79834000,
+    "LNLSGR": 953077000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 1943000,
+    "NTCRCDQ": 509000,
+    "P3CRCD": 725000,
+    "P9CRCD": 545000,
+    "RBC1AAJ": 7.652404381410759,
+    "RBCRWAJ": 14.578695543515288,
+    "RBCT1CER": 13.2,
+    "REPDTE": "20200930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1750196000,
+    "CERT": 3511,
+    "ID": "3511_20200930",
+    "LNCRCD": 36021000,
+    "LNLSGR": 912573000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 950000,
+    "NTCRCDQ": 247000,
+    "P3CRCD": 338000,
+    "P9CRCD": 297000,
+    "RBC1AAJ": 8.467684515039371,
+    "RBCRWAJ": 15.776321645527917,
+    "RBCT1CER": 13.69,
+    "REPDTE": "20200930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 360261172,
+    "CERT": 4297,
+    "ID": "4297_20200930",
+    "LNCRCD": 16845779,
+    "LNLSGR": 163793418,
+    "NACRCD": 0,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 300179,
+    "NTCRCDQ": 80646,
+    "P3CRCD": 263280,
+    "P9CRCD": 273572,
+    "RBC1AAJ": 7.366018278849775,
+    "RBCRWAJ": 13.359241663407161,
+    "RBCT1CER": 12.1,
+    "REPDTE": "20200930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 122784439,
+    "CERT": 5649,
+    "ID": "5649_20200930",
+    "LNCRCD": 69494838,
+    "LNLSGR": 88660983,
+    "NACRCD": 195545,
+    "NAME": "DISCOVER BANK",
+    "NTCRCD": 1969359,
+    "NTCRCDQ": 601442,
+    "P3CRCD": 607964,
+    "P9CRCD": 601895,
+    "RBC1AAJ": 10.168467665112697,
+    "RBCRWAJ": 15.155445050849083,
+    "RBCT1CER": 12.85,
+    "REPDTE": "20200930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 31016000,
+    "CERT": 57203,
+    "ID": "57203_20200930",
+    "LNCRCD": 20519000,
+    "LNLSGR": 20949000,
+    "NACRCD": 29000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 746000,
+    "NTCRCDQ": 214000,
+    "P3CRCD": 247000,
+    "P9CRCD": 217000,
+    "RBC1AAJ": 15.075057919959375,
+    "RBCRWAJ": 23.77633497279474,
+    "RBCT1CER": 19.49,
+    "REPDTE": "20200930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2870383000,
+    "CERT": 628,
+    "ID": "628_20200930",
+    "LNCRCD": 125694000,
+    "LNLSGR": 994999000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 3165000,
+    "NTCRCDQ": 913000,
+    "P3CRCD": 1080000,
+    "P9CRCD": 847000,
+    "RBC1AAJ": 7.9075990066987885,
+    "RBCRWAJ": 16.822397411392114,
+    "RBCT1CER": 15.62,
+    "REPDTE": "20200930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 530496718,
+    "CERT": 6548,
+    "ID": "6548_20200930",
+    "LNCRCD": 21897729,
+    "LNLSGR": 314603317,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 664199,
+    "NTCRCDQ": 201184,
+    "P3CRCD": 206505,
+    "P9CRCD": 199114,
+    "RBC1AAJ": 8.524428005370508,
+    "RBCRWAJ": 13.43747781340809,
+    "RBCT1CER": 11.17,
+    "REPDTE": "20200930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1637193000,
+    "CERT": 7213,
+    "ID": "7213_20200930",
+    "LNCRCD": 136102000,
+    "LNLSGR": 639857000,
+    "NACRCD": 69000,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 4207000,
+    "NTCRCDQ": 1228000,
+    "P3CRCD": 1276000,
+    "P9CRCD": 1307000,
+    "RBC1AAJ": 8.58623726408748,
+    "RBCRWAJ": 15.462673072481383,
+    "RBCT1CER": 13.56,
+    "REPDTE": "20200930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 85303000,
+    "CERT": 27314,
+    "ID": "27314_20201231",
+    "LNCRCD": 70314000,
+    "LNLSGR": 73723000,
+    "NACRCD": 5000,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 3276000,
+    "NTCRCDQ": 560000,
+    "P3CRCD": 1233000,
+    "P9CRCD": 1050000,
+    "RBC1AAJ": 13.570198599471933,
+    "RBCRWAJ": 17.795595645758514,
+    "RBCT1CER": 16.46,
+    "REPDTE": "20201231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 132754617,
+    "CERT": 27471,
+    "ID": "27471_20201231",
+    "LNCRCD": 63143190,
+    "LNLSGR": 89399367,
+    "NACRCD": 153837,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 1659704,
+    "NTCRCDQ": 298637,
+    "P3CRCD": 233224,
+    "P9CRCD": 170720,
+    "RBC1AAJ": 10.91864252609215,
+    "RBCRWAJ": 18.320199593446134,
+    "RBCT1CER": 16.15,
+    "REPDTE": "20201231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 271652000,
+    "CERT": 33124,
+    "ID": "33124_20201231",
+    "LNCRCD": 4270000,
+    "LNLSGR": 93550000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 72000,
+    "NTCRCDQ": 19000,
+    "P3CRCD": 46000,
+    "P9CRCD": 31000,
+    "RBC1AAJ": 10.799347586386679,
+    "RBCRWAJ": 13.377843099453312,
+    "RBCT1CER": 11.1,
+    "REPDTE": "20201231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 108388248,
+    "CERT": 33954,
+    "ID": "33954_20201231",
+    "LNCRCD": 83020226,
+    "LNLSGR": 90670766,
+    "NACRCD": 20681,
+    "NAME": "CAPITAL ONE BANK USA NA",
+    "NTCRCD": 3694424,
+    "NTCRCDQ": 589637,
+    "P3CRCD": 1280096,
+    "P9CRCD": 1119414,
+    "RBC1AAJ": 18.341979532420616,
+    "RBCRWAJ": 23.44246496389991,
+    "RBCT1CER": 21.52,
+    "REPDTE": "20201231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2258832000,
+    "CERT": 3510,
+    "ID": "3510_20201231",
+    "LNCRCD": 78708000,
+    "LNLSGR": 929573000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 2349000,
+    "NTCRCDQ": 406000,
+    "P3CRCD": 785000,
+    "P9CRCD": 903000,
+    "RBC1AAJ": 7.679985740562222,
+    "RBCRWAJ": 14.854509834755147,
+    "RBCT1CER": 13.48,
+    "REPDTE": "20201231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1767808000,
+    "CERT": 3511,
+    "ID": "3511_20201231",
+    "LNCRCD": 36664000,
+    "LNLSGR": 890245000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 1139000,
+    "NTCRCDQ": 189000,
+    "P3CRCD": 432000,
+    "P9CRCD": 365000,
+    "RBC1AAJ": 8.65319124170367,
+    "RBCRWAJ": 16.002131099669104,
+    "RBCT1CER": 13.83,
+    "REPDTE": "20201231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 363521558,
+    "CERT": 4297,
+    "ID": "4297_20201231",
+    "LNCRCD": 18103977,
+    "LNLSGR": 164359804,
+    "NACRCD": 0,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 346744,
+    "NTCRCDQ": 46565,
+    "P3CRCD": 282764,
+    "P9CRCD": 275081,
+    "RBC1AAJ": 7.648502996419464,
+    "RBCRWAJ": 13.674619554206604,
+    "RBCT1CER": 12.42,
+    "REPDTE": "20201231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 111335503,
+    "CERT": 5649,
+    "ID": "5649_20201231",
+    "LNCRCD": 71315140,
+    "LNLSGR": 90449417,
+    "NACRCD": 208317,
+    "NAME": "DISCOVER BANK",
+    "NTCRCD": 2431045,
+    "NTCRCDQ": 461686,
+    "P3CRCD": 667661,
+    "P9CRCD": 685327,
+    "RBC1AAJ": 10.54640748136723,
+    "RBCRWAJ": 16.08715624536165,
+    "RBCT1CER": 13.77,
+    "REPDTE": "20201231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 29961000,
+    "CERT": 57203,
+    "ID": "57203_20201231",
+    "LNCRCD": 20532000,
+    "LNLSGR": 20909000,
+    "NACRCD": 31000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 906000,
+    "NTCRCDQ": 160000,
+    "P3CRCD": 217000,
+    "P9CRCD": 276000,
+    "RBC1AAJ": 16.042976416192662,
+    "RBCRWAJ": 23.95175062796621,
+    "RBCT1CER": 19.68,
+    "REPDTE": "20201231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 3025285000,
+    "CERT": 628,
+    "ID": "628_20201231",
+    "LNCRCD": 129662000,
+    "LNLSGR": 1023733000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 3832000,
+    "NTCRCDQ": 667000,
+    "P3CRCD": 963000,
+    "P9CRCD": 1161000,
+    "RBC1AAJ": 7.8860109383443,
+    "RBCRWAJ": 16.891531047951975,
+    "RBCT1CER": 15.7,
+    "REPDTE": "20201231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 544774160,
+    "CERT": 6548,
+    "ID": "6548_20201231",
+    "LNCRCD": 22345562,
+    "LNLSGR": 306467872,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 829115,
+    "NTCRCDQ": 164916,
+    "P3CRCD": 230756,
+    "P9CRCD": 196705,
+    "RBC1AAJ": 8.421827667039706,
+    "RBCRWAJ": 13.67283113090628,
+    "RBCT1CER": 11.4,
+    "REPDTE": "20201231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1646864000,
+    "CERT": 7213,
+    "ID": "7213_20201231",
+    "LNCRCD": 142198000,
+    "LNLSGR": 649342000,
+    "NACRCD": 83000,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 5165000,
+    "NTCRCDQ": 958000,
+    "P3CRCD": 1422000,
+    "P9CRCD": 1564000,
+    "RBC1AAJ": 8.695433101094412,
+    "RBCRWAJ": 15.418658631785116,
+    "RBCT1CER": 13.55,
+    "REPDTE": "20201231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 85431000,
+    "CERT": 27314,
+    "ID": "27314_20210331",
+    "LNCRCD": 65904000,
+    "LNLSGR": 69532000,
+    "NACRCD": 0,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 625000,
+    "NTCRCDQ": 625000,
+    "P3CRCD": 890000,
+    "P9CRCD": 1078000,
+    "RBC1AAJ": 14.52877340727808,
+    "RBCRWAJ": 19.861712680022222,
+    "RBCT1CER": 18.52,
+    "REPDTE": "20210331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 137270115,
+    "CERT": 27471,
+    "ID": "27471_20210331",
+    "LNCRCD": 59365087,
+    "LNLSGR": 86059303,
+    "NACRCD": 135847,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 198645,
+    "NTCRCDQ": 198645,
+    "P3CRCD": 185676,
+    "P9CRCD": 152712,
+    "RBC1AAJ": 9.985524207410021,
+    "RBCRWAJ": 17.770943458369413,
+    "RBCT1CER": 15.59,
+    "REPDTE": "20210331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 288623000,
+    "CERT": 33124,
+    "ID": "33124_20210331",
+    "LNCRCD": 4376000,
+    "LNLSGR": 99034000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 26000,
+    "NTCRCDQ": 26000,
+    "P3CRCD": 36000,
+    "P9CRCD": 43000,
+    "RBC1AAJ": 10.985044928717336,
+    "RBCRWAJ": 12.575482926751583,
+    "RBCT1CER": 10.51,
+    "REPDTE": "20210331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 105969092,
+    "CERT": 33954,
+    "ID": "33954_20210331",
+    "LNCRCD": 77200610,
+    "LNLSGR": 85060270,
+    "NACRCD": 13617,
+    "NAME": "CAPITAL ONE BANK USA NA",
+    "NTCRCD": 551986,
+    "NTCRCDQ": 551986,
+    "P3CRCD": 882712,
+    "P9CRCD": 1111292,
+    "RBC1AAJ": 19.817534518764134,
+    "RBCRWAJ": 25.57433663451055,
+    "RBCT1CER": 23.94,
+    "REPDTE": "20210331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2316773000,
+    "CERT": 3510,
+    "ID": "3510_20210331",
+    "LNCRCD": 72786000,
+    "LNLSGR": 899564000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 634000,
+    "NTCRCDQ": 634000,
+    "P3CRCD": 562000,
+    "P9CRCD": 755000,
+    "RBC1AAJ": 7.637926934157162,
+    "RBCRWAJ": 14.790933021684062,
+    "RBCT1CER": 13.55,
+    "REPDTE": "20210331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1773157000,
+    "CERT": 3511,
+    "ID": "3511_20210331",
+    "LNCRCD": 34246000,
+    "LNLSGR": 857822000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 236000,
+    "NTCRCDQ": 236000,
+    "P3CRCD": 295000,
+    "P9CRCD": 394000,
+    "RBC1AAJ": 8.637857105004251,
+    "RBCRWAJ": 16.129127484741034,
+    "RBCT1CER": 13.95,
+    "REPDTE": "20210331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 369908480,
+    "CERT": 4297,
+    "ID": "4297_20210331",
+    "LNCRCD": 15710958,
+    "LNLSGR": 161673488,
+    "NACRCD": 0,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 47738,
+    "NTCRCDQ": 47738,
+    "P3CRCD": 206923,
+    "P9CRCD": 258394,
+    "RBC1AAJ": 7.983291174531826,
+    "RBCRWAJ": 14.310663857274431,
+    "RBCT1CER": 13.06,
+    "REPDTE": "20210331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 112295827,
+    "CERT": 5649,
+    "ID": "5649_20210331",
+    "LNCRCD": 67144718,
+    "LNLSGR": 86347318,
+    "NACRCD": 215970,
+    "NAME": "DISCOVER BANK",
+    "NTCRCD": 473069,
+    "NTCRCDQ": 473069,
+    "P3CRCD": 490065,
+    "P9CRCD": 624588,
+    "RBC1AAJ": 11.741107679158363,
+    "RBCRWAJ": 17.785919102216152,
+    "RBCT1CER": 15.55,
+    "REPDTE": "20210331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 29380000,
+    "CERT": 57203,
+    "ID": "57203_20210331",
+    "LNCRCD": 18906000,
+    "LNLSGR": 19232000,
+    "NACRCD": 34000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 206000,
+    "NTCRCDQ": 206000,
+    "P3CRCD": 163000,
+    "P9CRCD": 219000,
+    "RBC1AAJ": 16.277804231004694,
+    "RBCRWAJ": 25.75788449974812,
+    "RBCT1CER": 21.23,
+    "REPDTE": "20210331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 3207521000,
+    "CERT": 628,
+    "ID": "628_20210331",
+    "LNCRCD": 117726000,
+    "LNLSGR": 1027119000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 852000,
+    "NTCRCDQ": 852000,
+    "P3CRCD": 694000,
+    "P9CRCD": 937000,
+    "RBC1AAJ": 7.769428698686543,
+    "RBCRWAJ": 17.316078082747026,
+    "RBCT1CER": 16.13,
+    "REPDTE": "20210331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 542566283,
+    "CERT": 6548,
+    "ID": "6548_20210331",
+    "LNCRCD": 20872672,
+    "LNLSGR": 303418579,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 143486,
+    "NTCRCDQ": 143486,
+    "P3CRCD": 187406,
+    "P9CRCD": 197704,
+    "RBC1AAJ": 8.462766705312932,
+    "RBCRWAJ": 13.669182126640978,
+    "RBCT1CER": 11.44,
+    "REPDTE": "20210331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1667037000,
+    "CERT": 7213,
+    "ID": "7213_20210331",
+    "LNCRCD": 131884000,
+    "LNLSGR": 638515000,
+    "NACRCD": 72000,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 1075000,
+    "NTCRCDQ": 1075000,
+    "P3CRCD": 1130000,
+    "P9CRCD": 1356000,
+    "RBC1AAJ": 9.000352165819791,
+    "RBCRWAJ": 15.432821101978341,
+    "RBCT1CER": 13.48,
+    "REPDTE": "20210331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 81927000,
+    "CERT": 27314,
+    "ID": "27314_20210630",
+    "LNCRCD": 67268000,
+    "LNLSGR": 71203000,
+    "NACRCD": 0,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 1241000,
+    "NTCRCDQ": 616000,
+    "P3CRCD": 776000,
+    "P9CRCD": 717000,
+    "RBC1AAJ": 16.001041025883687,
+    "RBCRWAJ": 20.56799528899029,
+    "RBCT1CER": 19.24,
+    "REPDTE": "20210630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 126565746,
+    "CERT": 27471,
+    "ID": "27471_20210630",
+    "LNCRCD": 64401864,
+    "LNLSGR": 93487476,
+    "NACRCD": 96636,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 354616,
+    "NTCRCDQ": 155971,
+    "P3CRCD": 160391,
+    "P9CRCD": 118928,
+    "RBC1AAJ": 10.243503954212569,
+    "RBCRWAJ": 16.166193095394892,
+    "RBCT1CER": 14.07,
+    "REPDTE": "20210630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 351163000,
+    "CERT": 33124,
+    "ID": "33124_20210630",
+    "LNCRCD": 5210000,
+    "LNLSGR": 105787000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 61000,
+    "NTCRCDQ": 35000,
+    "P3CRCD": 49000,
+    "P9CRCD": 36000,
+    "RBC1AAJ": 10.648001437462225,
+    "RBCRWAJ": 12.740511227935214,
+    "RBCT1CER": 10.72,
+    "REPDTE": "20210630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 107235113,
+    "CERT": 33954,
+    "ID": "33954_20210630",
+    "LNCRCD": 81196478,
+    "LNLSGR": 89512283,
+    "NACRCD": 11533,
+    "NAME": "CAPITAL ONE BANK USA NA",
+    "NTCRCD": 1046332,
+    "NTCRCDQ": 494346,
+    "P3CRCD": 833418,
+    "P9CRCD": 777343,
+    "RBC1AAJ": 18.03726341009419,
+    "RBCRWAJ": 21.815437647919854,
+    "RBCT1CER": 20.21,
+    "REPDTE": "20210630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2350294000,
+    "CERT": 3510,
+    "ID": "3510_20210630",
+    "LNCRCD": 75599000,
+    "LNLSGR": 917685000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 1122000,
+    "NTCRCDQ": 488000,
+    "P3CRCD": 443000,
+    "P9CRCD": 533000,
+    "RBC1AAJ": 7.51380592213689,
+    "RBCRWAJ": 14.50692091930345,
+    "RBCT1CER": 13.43,
+    "REPDTE": "20210630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1776718000,
+    "CERT": 3511,
+    "ID": "3511_20210630",
+    "LNCRCD": 34936000,
+    "LNLSGR": 837566000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 493000,
+    "NTCRCDQ": 257000,
+    "P3CRCD": 240000,
+    "P9CRCD": 272000,
+    "RBC1AAJ": 8.624667916527555,
+    "RBCRWAJ": 16.053394401821652,
+    "RBCT1CER": 13.89,
+    "REPDTE": "20210630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 369046976,
+    "CERT": 4297,
+    "ID": "4297_20210630",
+    "LNCRCD": 15667911,
+    "LNLSGR": 167313624,
+    "NACRCD": 0,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 91838,
+    "NTCRCDQ": 44100,
+    "P3CRCD": 181328,
+    "P9CRCD": 187110,
+    "RBC1AAJ": 7.863016091206197,
+    "RBCRWAJ": 13.827476356336366,
+    "RBCT1CER": 12.58,
+    "REPDTE": "20210630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 108936256,
+    "CERT": 5649,
+    "ID": "5649_20210630",
+    "LNCRCD": 68719798,
+    "LNLSGR": 87674002,
+    "NACRCD": 188365,
+    "NAME": "DISCOVER BANK",
+    "NTCRCD": 884117,
+    "NTCRCDQ": 411048,
+    "P3CRCD": 417496,
+    "P9CRCD": 460116,
+    "RBC1AAJ": 12.150052247825323,
+    "RBCRWAJ": 17.838584669998195,
+    "RBCT1CER": 15.62,
+    "REPDTE": "20210630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 28773000,
+    "CERT": 57203,
+    "ID": "57203_20210630",
+    "LNCRCD": 19719000,
+    "LNLSGR": 20024000,
+    "NACRCD": 26000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 356000,
+    "NTCRCDQ": 150000,
+    "P3CRCD": 130000,
+    "P9CRCD": 167000,
+    "RBC1AAJ": 15.68432278706008,
+    "RBCRWAJ": 22.743772405558673,
+    "RBCT1CER": 18.38,
+    "REPDTE": "20210630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 3190100000,
+    "CERT": 628,
+    "ID": "628_20210630",
+    "LNCRCD": 126126000,
+    "LNLSGR": 1049714000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 1510000,
+    "NTCRCDQ": 658000,
+    "P3CRCD": 594000,
+    "P9CRCD": 673000,
+    "RBC1AAJ": 7.877685773665716,
+    "RBCRWAJ": 17.702776928216874,
+    "RBCT1CER": 16.53,
+    "REPDTE": "20210630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 547852681,
+    "CERT": 6548,
+    "ID": "6548_20210630",
+    "LNCRCD": 21816436,
+    "LNLSGR": 302767745,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 292127,
+    "NTCRCDQ": 148641,
+    "P3CRCD": 157156,
+    "P9CRCD": 153169,
+    "RBC1AAJ": 8.507922340103615,
+    "RBCRWAJ": 13.669371410764382,
+    "RBCT1CER": 11.45,
+    "REPDTE": "20210630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1678473000,
+    "CERT": 7213,
+    "ID": "7213_20210630",
+    "LNCRCD": 135184000,
+    "LNLSGR": 654568000,
+    "NACRCD": 85000,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 1960000,
+    "NTCRCDQ": 885000,
+    "P3CRCD": 912000,
+    "P9CRCD": 1065000,
+    "RBC1AAJ": 8.943079173688274,
+    "RBCRWAJ": 15.492702778891832,
+    "RBCT1CER": 13.31,
+    "REPDTE": "20210630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 82323000,
+    "CERT": 27314,
+    "ID": "27314_20210930",
+    "LNCRCD": 68937000,
+    "LNLSGR": 73028000,
+    "NACRCD": 0,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 1620000,
+    "NTCRCDQ": 379000,
+    "P3CRCD": 953000,
+    "P9CRCD": 739000,
+    "RBC1AAJ": 16.053231027454743,
+    "RBCRWAJ": 19.94486649178978,
+    "RBCT1CER": 18.62,
+    "REPDTE": "20210930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 122450592,
+    "CERT": 27471,
+    "ID": "27471_20210930",
+    "LNCRCD": 64986731,
+    "LNLSGR": 95295121,
+    "NACRCD": 89584,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 457913,
+    "NTCRCDQ": 103297,
+    "P3CRCD": 205020,
+    "P9CRCD": 130546,
+    "RBC1AAJ": 10.438817921800773,
+    "RBCRWAJ": 15.599818717082423,
+    "RBCT1CER": 13.52,
+    "REPDTE": "20210930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 387383000,
+    "CERT": 33124,
+    "ID": "33124_20210930",
+    "LNCRCD": 6251000,
+    "LNLSGR": 121606000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 91000,
+    "NTCRCDQ": 30000,
+    "P3CRCD": 65000,
+    "P9CRCD": 52000,
+    "RBC1AAJ": 10.900490389854593,
+    "RBCRWAJ": 13.77142497779259,
+    "RBCT1CER": 11.94,
+    "REPDTE": "20210930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 111298798,
+    "CERT": 33954,
+    "ID": "33954_20210930",
+    "LNCRCD": 84469499,
+    "LNLSGR": 93045375,
+    "NACRCD": 9037,
+    "NAME": "CAPITAL ONE BANK USA NA",
+    "NTCRCD": 1362543,
+    "NTCRCDQ": 316211,
+    "P3CRCD": 1072070,
+    "P9CRCD": 858766,
+    "RBC1AAJ": 16.111959975607483,
+    "RBCRWAJ": 19.924206228361108,
+    "RBCT1CER": 18.33,
+    "REPDTE": "20210930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2400819000,
+    "CERT": 3510,
+    "ID": "3510_20210930",
+    "LNCRCD": 76955000,
+    "LNLSGR": 924467000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 1443000,
+    "NTCRCDQ": 321000,
+    "P3CRCD": 485000,
+    "P9CRCD": 450000,
+    "RBC1AAJ": 7.457691734717227,
+    "RBCRWAJ": 14.4874108260374,
+    "RBCT1CER": 13.49,
+    "REPDTE": "20210930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1786611000,
+    "CERT": 3511,
+    "ID": "3511_20210930",
+    "LNCRCD": 36061000,
+    "LNLSGR": 843177000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 649000,
+    "NTCRCDQ": 156000,
+    "P3CRCD": 270000,
+    "P9CRCD": 238000,
+    "RBC1AAJ": 8.533423418658467,
+    "RBCRWAJ": 15.538463790360927,
+    "RBCT1CER": 13.43,
+    "REPDTE": "20210930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 372048692,
+    "CERT": 4297,
+    "ID": "4297_20210930",
+    "LNCRCD": 16190012,
+    "LNLSGR": 175350974,
+    "NACRCD": 0,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 121369,
+    "NTCRCDQ": 29531,
+    "P3CRCD": 233734,
+    "P9CRCD": 197079,
+    "RBC1AAJ": 7.593655126469015,
+    "RBCRWAJ": 12.941011259414953,
+    "RBCT1CER": 11.7,
+    "REPDTE": "20210930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 106584930,
+    "CERT": 5649,
+    "ID": "5649_20210930",
+    "LNCRCD": 70155310,
+    "LNLSGR": 89542565,
+    "NACRCD": 200602,
+    "NAME": "DISCOVER BANK",
+    "NTCRCD": 1171325,
+    "NTCRCDQ": 287208,
+    "P3CRCD": 511059,
+    "P9CRCD": 428935,
+    "RBC1AAJ": 12.805580831114282,
+    "RBCRWAJ": 17.706275350061283,
+    "RBCT1CER": 15.51,
+    "REPDTE": "20210930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 28748000,
+    "CERT": 57203,
+    "ID": "57203_20210930",
+    "LNCRCD": 20882000,
+    "LNLSGR": 21153000,
+    "NACRCD": 25000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 468000,
+    "NTCRCDQ": 112000,
+    "P3CRCD": 148000,
+    "P9CRCD": 150000,
+    "RBC1AAJ": 16.509109348400884,
+    "RBCRWAJ": 22.293164239242447,
+    "RBCT1CER": 18.09,
+    "REPDTE": "20210930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 3290398000,
+    "CERT": 628,
+    "ID": "628_20210930",
+    "LNCRCD": 127167000,
+    "LNLSGR": 1051174000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 1934000,
+    "NTCRCDQ": 424000,
+    "P3CRCD": 660000,
+    "P9CRCD": 624000,
+    "RBC1AAJ": 8.06658686766583,
+    "RBCRWAJ": 17.684867002795396,
+    "RBCT1CER": 16.64,
+    "REPDTE": "20210930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 556810647,
+    "CERT": 6548,
+    "ID": "6548_20210930",
+    "LNCRCD": 22136667,
+    "LNLSGR": 303798316,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 403267,
+    "NTCRCDQ": 111140,
+    "P3CRCD": 182653,
+    "P9CRCD": 146678,
+    "RBC1AAJ": 8.582302955632496,
+    "RBCRWAJ": 13.599844334712783,
+    "RBCT1CER": 11.47,
+    "REPDTE": "20210930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1703923000,
+    "CERT": 7213,
+    "ID": "7213_20210930",
+    "LNCRCD": 135216000,
+    "LNLSGR": 651507000,
+    "NACRCD": 79000,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 2621000,
+    "NTCRCDQ": 661000,
+    "P3CRCD": 976000,
+    "P9CRCD": 911000,
+    "RBC1AAJ": 8.888212844616703,
+    "RBCRWAJ": 15.570090002504475,
+    "RBCT1CER": 13.32,
+    "REPDTE": "20210930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 86064000,
+    "CERT": 27314,
+    "ID": "27314_20211231",
+    "LNCRCD": 74035000,
+    "LNLSGR": 78138000,
+    "NACRCD": 0,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 2053000,
+    "NTCRCDQ": 433000,
+    "P3CRCD": 1065000,
+    "P9CRCD": 869000,
+    "RBC1AAJ": 15.137726214873737,
+    "RBCRWAJ": 18.256516297545847,
+    "RBCT1CER": 16.94,
+    "REPDTE": "20211231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 126330139,
+    "CERT": 27471,
+    "ID": "27471_20211231",
+    "LNCRCD": 74526770,
+    "LNLSGR": 108468520,
+    "NACRCD": 97554,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 580913,
+    "NTCRCDQ": 123000,
+    "P3CRCD": 230709,
+    "P9CRCD": 155956,
+    "RBC1AAJ": 10.524289523837101,
+    "RBCRWAJ": 13.74766874508326,
+    "RBCT1CER": 11.77,
+    "REPDTE": "20211231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 434075000,
+    "CERT": 33124,
+    "ID": "33124_20211231",
+    "LNCRCD": 8212000,
+    "LNLSGR": 140740000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 135000,
+    "NTCRCDQ": 44000,
+    "P3CRCD": 86000,
+    "P9CRCD": 71000,
+    "RBC1AAJ": 10.380998635716884,
+    "RBCRWAJ": 15.462136058176535,
+    "RBCT1CER": 13.43,
+    "REPDTE": "20211231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 120283298,
+    "CERT": 33954,
+    "ID": "33954_20211231",
+    "LNCRCD": 91967041,
+    "LNLSGR": 100817040,
+    "NACRCD": 9591,
+    "NAME": "CAPITAL ONE BANK USA NA",
+    "NTCRCD": 1696847,
+    "NTCRCDQ": 334304,
+    "P3CRCD": 1258185,
+    "P9CRCD": 1111449,
+    "RBC1AAJ": 14.898380476754369,
+    "RBCRWAJ": 18.026894243045742,
+    "RBCT1CER": 16.46,
+    "REPDTE": "20211231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2519525000,
+    "CERT": 3510,
+    "ID": "3510_20211231",
+    "LNCRCD": 81524000,
+    "LNLSGR": 979795000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 1723000,
+    "NTCRCDQ": 280000,
+    "P3CRCD": 511000,
+    "P9CRCD": 488000,
+    "RBC1AAJ": 7.561137066166474,
+    "RBCRWAJ": 14.40717144617606,
+    "RBCT1CER": 13.5,
+    "REPDTE": "20211231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1779504000,
+    "CERT": 3511,
+    "ID": "3511_20211231",
+    "LNCRCD": 38453000,
+    "LNLSGR": 871096000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 800000,
+    "NTCRCDQ": 151000,
+    "P3CRCD": 306000,
+    "P9CRCD": 269000,
+    "RBC1AAJ": 8.491315506184606,
+    "RBCRWAJ": 15.208133667475657,
+    "RBCT1CER": 13.12,
+    "REPDTE": "20211231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 381299804,
+    "CERT": 4297,
+    "ID": "4297_20211231",
+    "LNCRCD": 18294779,
+    "LNLSGR": 183117074,
+    "NACRCD": 0,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 155321,
+    "NTCRCDQ": 33952,
+    "P3CRCD": 272585,
+    "P9CRCD": 252579,
+    "RBC1AAJ": 7.373248175289115,
+    "RBCRWAJ": 12.246202132363731,
+    "RBCT1CER": 11.1,
+    "REPDTE": "20211231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 108342526,
+    "CERT": 5649,
+    "ID": "5649_20211231",
+    "LNCRCD": 74206084,
+    "LNLSGR": 93682837,
+    "NACRCD": 193411,
+    "NAME": "DISCOVER BANK",
+    "NTCRCD": 1442927,
+    "NTCRCDQ": 271602,
+    "P3CRCD": 608110,
+    "P9CRCD": 525750,
+    "RBC1AAJ": 12.767481870674866,
+    "RBCRWAJ": 16.85692197198884,
+    "RBCT1CER": 14.72,
+    "REPDTE": "20211231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 29416000,
+    "CERT": 57203,
+    "ID": "57203_20211231",
+    "LNCRCD": 21908000,
+    "LNLSGR": 22160000,
+    "NACRCD": 25000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 581000,
+    "NTCRCDQ": 113000,
+    "P3CRCD": 167000,
+    "P9CRCD": 167000,
+    "RBC1AAJ": 16.39466401759739,
+    "RBCRWAJ": 21.297319474256337,
+    "RBCT1CER": 17.28,
+    "REPDTE": "20211231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 3306982000,
+    "CERT": 628,
+    "ID": "628_20211231",
+    "LNCRCD": 137952000,
+    "LNLSGR": 1085106000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 2352000,
+    "NTCRCDQ": 418000,
+    "P3CRCD": 738000,
+    "P9CRCD": 691000,
+    "RBC1AAJ": 8.003478339093082,
+    "RBCRWAJ": 17.811382386330997,
+    "RBCT1CER": 16.87,
+    "REPDTE": "20211231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 564154604,
+    "CERT": 6548,
+    "ID": "6548_20211231",
+    "LNCRCD": 23551371,
+    "LNLSGR": 319802805,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 512046,
+    "NTCRCDQ": 108779,
+    "P3CRCD": 192714,
+    "P9CRCD": 164680,
+    "RBC1AAJ": 8.18819151356081,
+    "RBCRWAJ": 12.863912235826746,
+    "RBCT1CER": 10.9,
+    "REPDTE": "20211231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1669227000,
+    "CERT": 7213,
+    "ID": "7213_20211231",
+    "LNCRCD": 144413000,
+    "LNLSGR": 656466000,
+    "NACRCD": 75000,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 3186000,
+    "NTCRCDQ": 565000,
+    "P3CRCD": 1018000,
+    "P9CRCD": 985000,
+    "RBC1AAJ": 8.762577855981728,
+    "RBCRWAJ": 16.386738120154746,
+    "RBCT1CER": 13.92,
+    "REPDTE": "20211231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 86123000,
+    "CERT": 27314,
+    "ID": "27314_20220331",
+    "LNCRCD": 72253000,
+    "LNLSGR": 76565000,
+    "NACRCD": 0,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 496000,
+    "NTCRCDQ": 496000,
+    "P3CRCD": 1060000,
+    "P9CRCD": 947000,
+    "RBC1AAJ": 14.568601340802644,
+    "RBCRWAJ": 18.021667563234324,
+    "RBCT1CER": 16.69,
+    "REPDTE": "20220331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 132189503,
+    "CERT": 27471,
+    "ID": "27471_20220331",
+    "LNCRCD": 72349724,
+    "LNLSGR": 108034095,
+    "NACRCD": 95772,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 159489,
+    "NTCRCDQ": 159489,
+    "P3CRCD": 254174,
+    "P9CRCD": 183227,
+    "RBC1AAJ": 10.886085998793327,
+    "RBCRWAJ": 14.602478650182857,
+    "RBCT1CER": 12.63,
+    "REPDTE": "20220331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 474643000,
+    "CERT": 33124,
+    "ID": "33124_20220331",
+    "LNCRCD": 10472000,
+    "LNLSGR": 146431000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 61000,
+    "NTCRCDQ": 61000,
+    "P3CRCD": 137000,
+    "P9CRCD": 106000,
+    "RBC1AAJ": 9.423738595751294,
+    "RBCRWAJ": 15.62533686357808,
+    "RBCT1CER": 13.41,
+    "REPDTE": "20220331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 121879884,
+    "CERT": 33954,
+    "ID": "33954_20220331",
+    "LNCRCD": 89020972,
+    "LNLSGR": 98712200,
+    "NACRCD": 8470,
+    "NAME": "CAPITAL ONE BANK USA NA",
+    "NTCRCD": 541445,
+    "NTCRCDQ": 541445,
+    "P3CRCD": 1244535,
+    "P9CRCD": 1208278,
+    "RBC1AAJ": 15.190767068676802,
+    "RBCRWAJ": 18.74583882530309,
+    "RBCT1CER": 17.44,
+    "REPDTE": "20220331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2513619000,
+    "CERT": 3510,
+    "ID": "3510_20220331",
+    "LNCRCD": 80944000,
+    "LNLSGR": 993049000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 297000,
+    "NTCRCDQ": 297000,
+    "P3CRCD": 521000,
+    "P9CRCD": 502000,
+    "RBC1AAJ": 7.3752077407658,
+    "RBCRWAJ": 13.977578286217874,
+    "RBCT1CER": 13.06,
+    "REPDTE": "20220331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1764272000,
+    "CERT": 3511,
+    "ID": "3511_20220331",
+    "LNCRCD": 38639000,
+    "LNLSGR": 883935000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 176000,
+    "NTCRCDQ": 176000,
+    "P3CRCD": 306000,
+    "P9CRCD": 294000,
+    "RBC1AAJ": 8.288335251662488,
+    "RBCRWAJ": 14.215769292276564,
+    "RBCT1CER": 12.29,
+    "REPDTE": "20220331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 385291041,
+    "CERT": 4297,
+    "ID": "4297_20220331",
+    "LNCRCD": 14950932,
+    "LNLSGR": 183615598,
+    "NACRCD": 0,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 45296,
+    "NTCRCDQ": 45296,
+    "P3CRCD": 276058,
+    "P9CRCD": 261091,
+    "RBC1AAJ": 7.471454864877393,
+    "RBCRWAJ": 12.453829962090177,
+    "RBCT1CER": 11.22,
+    "REPDTE": "20220331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 105657408,
+    "CERT": 5649,
+    "ID": "5649_20220331",
+    "LNCRCD": 73617753,
+    "LNLSGR": 93471001,
+    "NACRCD": 182497,
+    "NAME": "DISCOVER BANK",
+    "NTCRCD": 330347,
+    "NTCRCDQ": 330347,
+    "P3CRCD": 624201,
+    "P9CRCD": 590921,
+    "RBC1AAJ": 12.757196935452633,
+    "RBCRWAJ": 16.450851742590984,
+    "RBCT1CER": 14.43,
+    "REPDTE": "20220331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 29589000,
+    "CERT": 57203,
+    "ID": "57203_20220331",
+    "LNCRCD": 21627000,
+    "LNLSGR": 21943000,
+    "NACRCD": 27000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 116000,
+    "NTCRCDQ": 116000,
+    "P3CRCD": 161000,
+    "P9CRCD": 174000,
+    "RBC1AAJ": 15.999445426501682,
+    "RBCRWAJ": 21.45029179364504,
+    "RBCT1CER": 17.41,
+    "REPDTE": "20220331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 3476711000,
+    "CERT": 628,
+    "ID": "628_20220331",
+    "LNCRCD": 134717000,
+    "LNLSGR": 1081518000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 443000,
+    "NTCRCDQ": 443000,
+    "P3CRCD": 742000,
+    "P9CRCD": 738000,
+    "RBC1AAJ": 7.772857030091178,
+    "RBCRWAJ": 16.886683373524445,
+    "RBCT1CER": 15.89,
+    "REPDTE": "20220331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 577543938,
+    "CERT": 6548,
+    "ID": "6548_20220331",
+    "LNCRCD": 23170809,
+    "LNLSGR": 322255506,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 112309,
+    "NTCRCDQ": 112309,
+    "P3CRCD": 193410,
+    "P9CRCD": 165435,
+    "RBC1AAJ": 7.843755018271375,
+    "RBCRWAJ": 12.419470971961994,
+    "RBCT1CER": 10.38,
+    "REPDTE": "20220331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1718008000,
+    "CERT": 7213,
+    "ID": "7213_20220331",
+    "LNCRCD": 139597000,
+    "LNLSGR": 662862000,
+    "NACRCD": 68000,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 575000,
+    "NTCRCDQ": 575000,
+    "P3CRCD": 1090000,
+    "P9CRCD": 1004000,
+    "RBC1AAJ": 8.809215072761582,
+    "RBCRWAJ": 15.662313037178599,
+    "RBCT1CER": 13.6,
+    "REPDTE": "20220331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 87015000,
+    "CERT": 27314,
+    "ID": "27314_20220630",
+    "LNCRCD": 72693000,
+    "LNLSGR": 77298000,
+    "NACRCD": 0,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 1004000,
+    "NTCRCDQ": 508000,
+    "P3CRCD": 1140000,
+    "P9CRCD": 933000,
+    "RBC1AAJ": 14.413124737266664,
+    "RBCRWAJ": 17.964456517179176,
+    "RBCT1CER": 16.63,
+    "REPDTE": "20220630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 137922091,
+    "CERT": 27471,
+    "ID": "27471_20220630",
+    "LNCRCD": 77165209,
+    "LNLSGR": 115437078,
+    "NACRCD": 98254,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 349453,
+    "NTCRCDQ": 189964,
+    "P3CRCD": 265637,
+    "P9CRCD": 181100,
+    "RBC1AAJ": 10.28934244460402,
+    "RBCRWAJ": 13.585637516108884,
+    "RBCT1CER": 11.65,
+    "REPDTE": "20220630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 501906000,
+    "CERT": 33124,
+    "ID": "33124_20220630",
+    "LNCRCD": 11730000,
+    "LNLSGR": 157951000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 146000,
+    "NTCRCDQ": 85000,
+    "P3CRCD": 175000,
+    "P9CRCD": 147000,
+    "RBC1AAJ": 8.986550839918364,
+    "RBCRWAJ": 15.1515422803035,
+    "RBCT1CER": 12.92,
+    "REPDTE": "20220630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 126717894,
+    "CERT": 33954,
+    "ID": "33954_20220630",
+    "LNCRCD": 94761385,
+    "LNLSGR": 105141199,
+    "NACRCD": 7871,
+    "NAME": "CAPITAL ONE BANK USA NA",
+    "NTCRCD": 1150479,
+    "NTCRCDQ": 609034,
+    "P3CRCD": 1427349,
+    "P9CRCD": 1207685,
+    "RBC1AAJ": 15.848356899667051,
+    "RBCRWAJ": 18.973980742190815,
+    "RBCT1CER": 17.67,
+    "REPDTE": "20220630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2440022000,
+    "CERT": 3510,
+    "ID": "3510_20220630",
+    "LNCRCD": 85795000,
+    "LNLSGR": 1026131000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 621000,
+    "NTCRCDQ": 324000,
+    "P3CRCD": 525000,
+    "P9CRCD": 503000,
+    "RBC1AAJ": 7.621951346655807,
+    "RBCRWAJ": 14.011047963260534,
+    "RBCT1CER": 13.12,
+    "REPDTE": "20220630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1712535000,
+    "CERT": 3511,
+    "ID": "3511_20220630",
+    "LNCRCD": 41222000,
+    "LNLSGR": 910281000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 375000,
+    "NTCRCDQ": 199000,
+    "P3CRCD": 330000,
+    "P9CRCD": 294000,
+    "RBC1AAJ": 8.191730718508785,
+    "RBCRWAJ": 13.78872217969523,
+    "RBCT1CER": 11.87,
+    "REPDTE": "20220630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 388439751,
+    "CERT": 4297,
+    "ID": "4297_20220630",
+    "LNCRCD": 15416488,
+    "LNLSGR": 192817934,
+    "NACRCD": 0,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 89053,
+    "NTCRCDQ": 43757,
+    "P3CRCD": 293368,
+    "P9CRCD": 271620,
+    "RBC1AAJ": 7.519804228935797,
+    "RBCRWAJ": 12.322656835707967,
+    "RBCT1CER": 11.07,
+    "REPDTE": "20220630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 113025156,
+    "CERT": 5649,
+    "ID": "5649_20220630",
+    "LNCRCD": 79064075,
+    "LNLSGR": 99301030,
+    "NACRCD": 164539,
+    "NAME": "DISCOVER BANK",
+    "NTCRCD": 710398,
+    "NTCRCDQ": 380051,
+    "P3CRCD": 703523,
+    "P9CRCD": 612187,
+    "RBC1AAJ": 12.44201102450091,
+    "RBCRWAJ": 15.61477066273901,
+    "RBCT1CER": 13.63,
+    "REPDTE": "20220630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 34947000,
+    "CERT": 57203,
+    "ID": "57203_20220630",
+    "LNCRCD": 25975000,
+    "LNLSGR": 26305000,
+    "NACRCD": 23000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 241000,
+    "NTCRCDQ": 125000,
+    "P3CRCD": 179000,
+    "P9CRCD": 167000,
+    "RBC1AAJ": 14.958759908854585,
+    "RBCRWAJ": 18.32428136017292,
+    "RBCT1CER": 14.74,
+    "REPDTE": "20220630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 3380824000,
+    "CERT": 628,
+    "ID": "628_20220630",
+    "LNCRCD": 146478000,
+    "LNLSGR": 1110598000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 957000,
+    "NTCRCDQ": 514000,
+    "P3CRCD": 800000,
+    "P9CRCD": 754000,
+    "RBC1AAJ": 7.731860430048802,
+    "RBCRWAJ": 17.152780824037226,
+    "RBCT1CER": 16.12,
+    "REPDTE": "20220630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 582252757,
+    "CERT": 6548,
+    "ID": "6548_20220630",
+    "LNCRCD": 24726053,
+    "LNLSGR": 336312653,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 229551,
+    "NTCRCDQ": 117242,
+    "P3CRCD": 199721,
+    "P9CRCD": 164554,
+    "RBC1AAJ": 7.867098894999455,
+    "RBCRWAJ": 12.247998321581283,
+    "RBCT1CER": 10.24,
+    "REPDTE": "20220630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1720308000,
+    "CERT": 7213,
+    "ID": "7213_20220630",
+    "LNCRCD": 144519000,
+    "LNLSGR": 650365000,
+    "NACRCD": 57000,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 1203000,
+    "NTCRCDQ": 628000,
+    "P3CRCD": 1075000,
+    "P9CRCD": 1028000,
+    "RBC1AAJ": 8.868206009007515,
+    "RBCRWAJ": 15.769170257357096,
+    "RBCT1CER": 14.03,
+    "REPDTE": "20220630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 91750000,
+    "CERT": 27314,
+    "ID": "27314_20220930",
+    "LNCRCD": 76039000,
+    "LNLSGR": 80790000,
+    "NACRCD": 0,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 1570000,
+    "NTCRCDQ": 566000,
+    "P3CRCD": 1443000,
+    "P9CRCD": 1156000,
+    "RBC1AAJ": 13.584739706448243,
+    "RBCRWAJ": 16.90008113651597,
+    "RBCT1CER": 15.57,
+    "REPDTE": "20220930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 147428036,
+    "CERT": 27471,
+    "ID": "27471_20220930",
+    "LNCRCD": 79355278,
+    "LNLSGR": 119873518,
+    "NACRCD": 120249,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 545515,
+    "NTCRCDQ": 196062,
+    "P3CRCD": 356327,
+    "P9CRCD": 213311,
+    "RBC1AAJ": 9.505809850810884,
+    "RBCRWAJ": 13.122536781556837,
+    "RBCT1CER": 11.21,
+    "REPDTE": "20220930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 513905000,
+    "CERT": 33124,
+    "ID": "33124_20220930",
+    "LNCRCD": 13580000,
+    "LNLSGR": 159297000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 266000,
+    "NTCRCDQ": 120000,
+    "P3CRCD": 224000,
+    "P9CRCD": 195000,
+    "RBC1AAJ": 9.007456477530766,
+    "RBCRWAJ": 15.357615706105033,
+    "RBCT1CER": 13.13,
+    "REPDTE": "20220930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 127600243,
+    "CERT": 33954,
+    "ID": "33954_20220930",
+    "LNCRCD": 98973973,
+    "LNLSGR": 109796818,
+    "NACRCD": 8051,
+    "NAME": "CAPITAL ONE BANK USA NA",
+    "NTCRCD": 1767237,
+    "NTCRCDQ": 616758,
+    "P3CRCD": 1852198,
+    "P9CRCD": 1593894,
+    "RBC1AAJ": 16.157243076212023,
+    "RBCRWAJ": 19.259332814498908,
+    "RBCT1CER": 17.96,
+    "REPDTE": "20220930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2407902000,
+    "CERT": 3510,
+    "ID": "3510_20220930",
+    "LNCRCD": 88965000,
+    "LNLSGR": 1029059000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 948000,
+    "NTCRCDQ": 327000,
+    "P3CRCD": 668000,
+    "P9CRCD": 557000,
+    "RBC1AAJ": 7.77513041091452,
+    "RBCRWAJ": 14.394028609520321,
+    "RBCT1CER": 13.47,
+    "REPDTE": "20220930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1712442000,
+    "CERT": 3511,
+    "ID": "3511_20220930",
+    "LNCRCD": 43558000,
+    "LNLSGR": 911188000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 577000,
+    "NTCRCDQ": 202000,
+    "P3CRCD": 411000,
+    "P9CRCD": 359000,
+    "RBC1AAJ": 8.124857189585512,
+    "RBCRWAJ": 13.65360826128035,
+    "RBCT1CER": 11.71,
+    "REPDTE": "20220930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 391805186,
+    "CERT": 4297,
+    "ID": "4297_20220930",
+    "LNCRCD": 16790130,
+    "LNLSGR": 196575712,
+    "NACRCD": 0,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 140331,
+    "NTCRCDQ": 51278,
+    "P3CRCD": 384873,
+    "P9CRCD": 343047,
+    "RBC1AAJ": 7.341689113282433,
+    "RBCRWAJ": 12.318463625792155,
+    "RBCT1CER": 11.07,
+    "REPDTE": "20220930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 120287697,
+    "CERT": 5649,
+    "ID": "5649_20220930",
+    "LNCRCD": 83462160,
+    "LNLSGR": 104902477,
+    "NACRCD": 187636,
+    "NAME": "DISCOVER BANK",
+    "NTCRCD": 1104029,
+    "NTCRCDQ": 393631,
+    "P3CRCD": 927868,
+    "P9CRCD": 740041,
+    "RBC1AAJ": 11.407597216087035,
+    "RBCRWAJ": 14.681289733210578,
+    "RBCT1CER": 12.74,
+    "REPDTE": "20220930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 35757000,
+    "CERT": 57203,
+    "ID": "57203_20220930",
+    "LNCRCD": 26886000,
+    "LNLSGR": 27219000,
+    "NACRCD": 23000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 370000,
+    "NTCRCDQ": 129000,
+    "P3CRCD": 307000,
+    "P9CRCD": 215000,
+    "RBC1AAJ": 13.173875680320826,
+    "RBCRWAJ": 17.62558143447587,
+    "RBCT1CER": 14.11,
+    "REPDTE": "20220930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 3308575000,
+    "CERT": 628,
+    "ID": "628_20220930",
+    "LNCRCD": 150795000,
+    "LNLSGR": 1117068000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 1475000,
+    "NTCRCDQ": 518000,
+    "P3CRCD": 1016000,
+    "P9CRCD": 873000,
+    "RBC1AAJ": 7.9487232661928156,
+    "RBCRWAJ": 17.477219653253403,
+    "RBCT1CER": 16.38,
+    "REPDTE": "20220930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 591210893,
+    "CERT": 6548,
+    "ID": "6548_20220930",
+    "LNCRCD": 24538324,
+    "LNLSGR": 346355579,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 349023,
+    "NTCRCDQ": 119472,
+    "P3CRCD": 237123,
+    "P9CRCD": 180536,
+    "RBC1AAJ": 7.990356625630264,
+    "RBCRWAJ": 12.167156540964204,
+    "RBCT1CER": 10.18,
+    "REPDTE": "20220930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1711263000,
+    "CERT": 7213,
+    "ID": "7213_20220930",
+    "LNCRCD": 146148000,
+    "LNLSGR": 639057000,
+    "NACRCD": 25000,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 1882000,
+    "NTCRCDQ": 679087,
+    "P3CRCD": 1308000,
+    "P9CRCD": 1160000,
+    "RBC1AAJ": 8.856449641491494,
+    "RBCRWAJ": 15.703227483008114,
+    "RBCT1CER": 14.06,
+    "REPDTE": "20220930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 96300000,
+    "CERT": 27314,
+    "ID": "27314_20221231",
+    "LNCRCD": 82214000,
+    "LNLSGR": 87049000,
+    "NACRCD": 0,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 2262000,
+    "NTCRCDQ": 692000,
+    "P3CRCD": 1651000,
+    "P9CRCD": 1467000,
+    "RBC1AAJ": 12.848142011334735,
+    "RBCRWAJ": 15.576426045029246,
+    "RBCT1CER": 14.24,
+    "REPDTE": "20221231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 155378079,
+    "CERT": 27471,
+    "ID": "27471_20221231",
+    "LNCRCD": 86832122,
+    "LNLSGR": 128545452,
+    "NACRCD": 168592,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 813343,
+    "NTCRCDQ": 267828,
+    "P3CRCD": 410004,
+    "P9CRCD": 264997,
+    "RBC1AAJ": 9.693112521615197,
+    "RBCRWAJ": 13.16804592988405,
+    "RBCT1CER": 11.3,
+    "REPDTE": "20221231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 485553000,
+    "CERT": 33124,
+    "ID": "33124_20221231",
+    "LNCRCD": 15703000,
+    "LNLSGR": 162506000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 427000,
+    "NTCRCDQ": 161000,
+    "P3CRCD": 291000,
+    "P9CRCD": 264000,
+    "RBC1AAJ": 9.38574416759499,
+    "RBCRWAJ": 15.360789434926996,
+    "RBCT1CER": 13.11,
+    "REPDTE": "20221231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2418508000,
+    "CERT": 3510,
+    "ID": "3510_20221231",
+    "LNCRCD": 93420000,
+    "LNLSGR": 1042350000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 1335000,
+    "NTCRCDQ": 387000,
+    "P3CRCD": 788000,
+    "P9CRCD": 717000,
+    "RBC1AAJ": 7.6806276527025705,
+    "RBCRWAJ": 14.018525000090207,
+    "RBCT1CER": 13.07,
+    "REPDTE": "20221231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1717531000,
+    "CERT": 3511,
+    "ID": "3511_20221231",
+    "LNCRCD": 46293000,
+    "LNLSGR": 919148000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 851000,
+    "NTCRCDQ": 274000,
+    "P3CRCD": 484000,
+    "P9CRCD": 455000,
+    "RBC1AAJ": 8.34483900270618,
+    "RBCRWAJ": 13.920413002009752,
+    "RBCT1CER": 11.95,
+    "REPDTE": "20221231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 453313240,
+    "CERT": 4297,
+    "ID": "4297_20221231",
+    "LNCRCD": 126365021,
+    "LNLSGR": 312533192,
+    "NACRCD": 8573,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 2926715,
+    "NTCRCDQ": 1019147,
+    "P3CRCD": 2620031,
+    "P9CRCD": 2510864,
+    "RBC1AAJ": 10.52934471572185,
+    "RBCRWAJ": 14.355901239111239,
+    "RBCT1CER": 13.08,
+    "REPDTE": "20221231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 129592344,
+    "CERT": 5649,
+    "ID": "5649_20221231",
+    "LNCRCD": 89952398,
+    "LNLSGR": 112116834,
+    "NACRCD": 175252,
+    "NAME": "DISCOVER BANK",
+    "NTCRCD": 1619155,
+    "NTCRCDQ": 515126,
+    "P3CRCD": 1188953,
+    "P9CRCD": 1001643,
+    "RBC1AAJ": 10.256571011565347,
+    "RBCRWAJ": 14.091319070197173,
+    "RBCT1CER": 11.53,
+    "REPDTE": "20221231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 37462000,
+    "CERT": 57203,
+    "ID": "57203_20221231",
+    "LNCRCD": 28882000,
+    "LNLSGR": 29206000,
+    "NACRCD": 24000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 532000,
+    "NTCRCDQ": 162000,
+    "P3CRCD": 304000,
+    "P9CRCD": 335000,
+    "RBC1AAJ": 13.31762434703611,
+    "RBCRWAJ": 16.618416761745923,
+    "RBCT1CER": 13.28,
+    "REPDTE": "20221231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 3201942000,
+    "CERT": 628,
+    "ID": "628_20221231",
+    "LNCRCD": 164730000,
+    "LNLSGR": 1143954000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 2120000,
+    "NTCRCDQ": 645000,
+    "P3CRCD": 1269000,
+    "P9CRCD": 1138000,
+    "RBC1AAJ": 8.297824679560554,
+    "RBCRWAJ": 18.06011052693971,
+    "RBCT1CER": 16.89,
+    "REPDTE": "20221231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 585135605,
+    "CERT": 6548,
+    "ID": "6548_20221231",
+    "LNCRCD": 26069610,
+    "LNLSGR": 337060045,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 488748,
+    "NTCRCDQ": 139725,
+    "P3CRCD": 278641,
+    "P9CRCD": 227417,
+    "RBC1AAJ": 8.052658505842425,
+    "RBCRWAJ": 12.990144825303544,
+    "RBCT1CER": 10.69,
+    "REPDTE": "20221231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1764139000,
+    "CERT": 7213,
+    "ID": "7213_20221231",
+    "LNCRCD": 154652000,
+    "LNLSGR": 641460000,
+    "NACRCD": 2000,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 2694000,
+    "NTCRCDQ": 812000,
+    "P3CRCD": 1511000,
+    "P9CRCD": 1450000,
+    "RBC1AAJ": 8.725838881399447,
+    "RBCRWAJ": 16.291036471235746,
+    "RBCT1CER": 14.75,
+    "REPDTE": "20221231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 99374000,
+    "CERT": 27314,
+    "ID": "27314_20230331",
+    "LNCRCD": 81114000,
+    "LNLSGR": 86128000,
+    "NACRCD": 0,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 906000,
+    "NTCRCDQ": 906000,
+    "P3CRCD": 1605000,
+    "P9CRCD": 1600000,
+    "RBC1AAJ": 12.17991948174034,
+    "RBCRWAJ": 15.234359522960498,
+    "RBCT1CER": 13.89,
+    "REPDTE": "20230331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 165450140,
+    "CERT": 27471,
+    "ID": "27471_20230331",
+    "LNCRCD": 84973059,
+    "LNLSGR": 128877893,
+    "NACRCD": 186098,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 376424,
+    "NTCRCDQ": 376424,
+    "P3CRCD": 421007,
+    "P9CRCD": 306800,
+    "RBC1AAJ": 9.279619144722309,
+    "RBCRWAJ": 13.212179232500723,
+    "RBCT1CER": 11.34,
+    "REPDTE": "20230331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 490799000,
+    "CERT": 33124,
+    "ID": "33124_20230331",
+    "LNCRCD": 15444000,
+    "LNLSGR": 160939000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 208000,
+    "NTCRCDQ": 208000,
+    "P3CRCD": 292000,
+    "P9CRCD": 306000,
+    "RBC1AAJ": 9.776439756905367,
+    "RBCRWAJ": 15.29570411025643,
+    "RBCT1CER": 13.6,
+    "REPDTE": "20230331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2518290000,
+    "CERT": 3510,
+    "ID": "3510_20230331",
+    "LNCRCD": 92469000,
+    "LNLSGR": 1042905000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 500000,
+    "NTCRCDQ": 500000,
+    "P3CRCD": 846000,
+    "P9CRCD": 828000,
+    "RBC1AAJ": 7.8401010109125435,
+    "RBCRWAJ": 14.349735430690039,
+    "RBCT1CER": 13.35,
+    "REPDTE": "20230331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1687507000,
+    "CERT": 3511,
+    "ID": "3511_20230331",
+    "LNCRCD": 45766000,
+    "LNLSGR": 911931000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 344000,
+    "NTCRCDQ": 344000,
+    "P3CRCD": 486000,
+    "P9CRCD": 511000,
+    "RBC1AAJ": 8.516344298543897,
+    "RBCRWAJ": 14.275736927069381,
+    "RBCT1CER": 12.24,
+    "REPDTE": "20230331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 469431665,
+    "CERT": 4297,
+    "ID": "4297_20230331",
+    "LNCRCD": 125260681,
+    "LNLSGR": 309199480,
+    "NACRCD": 7474,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 1310275,
+    "NTCRCDQ": 1310275,
+    "P3CRCD": 2645157,
+    "P9CRCD": 2729964,
+    "RBC1AAJ": 10.099862876227176,
+    "RBCRWAJ": 14.201113783203938,
+    "RBCT1CER": 12.92,
+    "REPDTE": "20230331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 130915333,
+    "CERT": 5649,
+    "ID": "5649_20230331",
+    "LNCRCD": 89596544,
+    "LNLSGR": 112668824,
+    "NACRCD": 218015,
+    "NAME": "DISCOVER BANK",
+    "NTCRCD": 683109,
+    "NTCRCDQ": 683109,
+    "P3CRCD": 1198673,
+    "P9CRCD": 1152338,
+    "RBC1AAJ": 9.519624915947603,
+    "RBCRWAJ": 13.240297837238613,
+    "RBCT1CER": 10.77,
+    "REPDTE": "20230331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 37352000,
+    "CERT": 57203,
+    "ID": "57203_20230331",
+    "LNCRCD": 28232000,
+    "LNLSGR": 28576000,
+    "NACRCD": 30000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 218000,
+    "NTCRCDQ": 218000,
+    "P3CRCD": 307000,
+    "P9CRCD": 327000,
+    "RBC1AAJ": 12.997712931580832,
+    "RBCRWAJ": 17.09167619180187,
+    "RBCT1CER": 13.69,
+    "REPDTE": "20230331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 3267963000,
+    "CERT": 628,
+    "ID": "628_20230331",
+    "LNCRCD": 158151000,
+    "LNLSGR": 1138632000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 815000,
+    "NTCRCDQ": 815000,
+    "P3CRCD": 1337000,
+    "P9CRCD": 1339000,
+    "RBC1AAJ": 8.60037708431516,
+    "RBCRWAJ": 18.44286266329814,
+    "RBCT1CER": 17.26,
+    "REPDTE": "20230331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 590460458,
+    "CERT": 6548,
+    "ID": "6548_20230331",
+    "LNCRCD": 25272958,
+    "LNLSGR": 337725937,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 171411,
+    "NTCRCDQ": 171411,
+    "P3CRCD": 275735,
+    "P9CRCD": 252184,
+    "RBC1AAJ": 8.209978404639784,
+    "RBCRWAJ": 13.16143947571177,
+    "RBCT1CER": 10.76,
+    "REPDTE": "20230331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1717465000,
+    "CERT": 7213,
+    "ID": "7213_20230331",
+    "LNCRCD": 147977000,
+    "LNLSGR": 629919000,
+    "NACRCD": 1000,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 1024000,
+    "NTCRCDQ": 1024000,
+    "P3CRCD": 1533000,
+    "P9CRCD": 1626000,
+    "RBC1AAJ": 8.823890396628578,
+    "RBCRWAJ": 16.01131909114733,
+    "RBCT1CER": 14.54,
+    "REPDTE": "20230331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 100739000,
+    "CERT": 27314,
+    "ID": "27314_20230630",
+    "LNCRCD": 84358000,
+    "LNLSGR": 89859000,
+    "NACRCD": 0,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 1894000,
+    "NTCRCDQ": 988000,
+    "P3CRCD": 1798000,
+    "P9CRCD": 1574000,
+    "RBC1AAJ": 12.045083110774504,
+    "RBCRWAJ": 15.700832970742558,
+    "RBCT1CER": 13.52,
+    "REPDTE": "20230630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 172352351,
+    "CERT": 27471,
+    "ID": "27471_20230630",
+    "LNCRCD": 89036187,
+    "LNLSGR": 133944329,
+    "NACRCD": 234631,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 803383,
+    "NTCRCDQ": 426959,
+    "P3CRCD": 421705,
+    "P9CRCD": 279369,
+    "RBC1AAJ": 9.261037478957713,
+    "RBCRWAJ": 13.180502926579837,
+    "RBCT1CER": 11.44,
+    "REPDTE": "20230630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 517106000,
+    "CERT": 33124,
+    "ID": "33124_20230630",
+    "LNCRCD": 16747000,
+    "LNLSGR": 161329000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 452000,
+    "NTCRCDQ": 244000,
+    "P3CRCD": 367000,
+    "P9CRCD": 335000,
+    "RBC1AAJ": 9.702954898911354,
+    "RBCRWAJ": 14.779564038791296,
+    "RBCT1CER": 13.19,
+    "REPDTE": "20230630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2449804000,
+    "CERT": 3510,
+    "ID": "3510_20230630",
+    "LNCRCD": 97009000,
+    "LNLSGR": 1049145000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 1111000,
+    "NTCRCDQ": 611000,
+    "P3CRCD": 914000,
+    "P9CRCD": 897000,
+    "RBC1AAJ": 7.61531391100456,
+    "RBCRWAJ": 14.298286509399452,
+    "RBCT1CER": 13.29,
+    "REPDTE": "20230630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1667885000,
+    "CERT": 3511,
+    "ID": "3511_20230630",
+    "LNCRCD": 47717000,
+    "LNLSGR": 911415000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 740000,
+    "NTCRCDQ": 396000,
+    "P3CRCD": 557000,
+    "P9CRCD": 531000,
+    "RBC1AAJ": 8.617917395172391,
+    "RBCRWAJ": 14.393977970851225,
+    "RBCT1CER": 12.33,
+    "REPDTE": "20230630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 464953798,
+    "CERT": 4297,
+    "ID": "4297_20230630",
+    "LNCRCD": 130256605,
+    "LNLSGR": 312534444,
+    "NACRCD": 10138,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 2763370,
+    "NTCRCDQ": 1453095,
+    "P3CRCD": 2977109,
+    "P9CRCD": 2778685,
+    "RBC1AAJ": 10.169634580996807,
+    "RBCRWAJ": 14.277854489510114,
+    "RBCT1CER": 13,
+    "REPDTE": "20230630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 135865624,
+    "CERT": 5649,
+    "ID": "5649_20230630",
+    "LNCRCD": 93790713,
+    "LNLSGR": 117900684,
+    "NACRCD": 254705,
+    "NAME": "DISCOVER BANK",
+    "NTCRCD": 1523985,
+    "NTCRCDQ": 840876,
+    "P3CRCD": 1334087,
+    "P9CRCD": 1191017,
+    "RBC1AAJ": 9.573150717127007,
+    "RBCRWAJ": 13.181877256821986,
+    "RBCT1CER": 10.75,
+    "REPDTE": "20230630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 37106000,
+    "CERT": 57203,
+    "ID": "57203_20230630",
+    "LNCRCD": 29151000,
+    "LNLSGR": 29511000,
+    "NACRCD": 28000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 474000,
+    "NTCRCDQ": 256000,
+    "P3CRCD": 328000,
+    "P9CRCD": 351000,
+    "RBC1AAJ": 12.744539411206077,
+    "RBCRWAJ": 16.593996741731804,
+    "RBCT1CER": 13.25,
+    "REPDTE": "20230630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 3382195000,
+    "CERT": 628,
+    "ID": "628_20230630",
+    "LNCRCD": 167989000,
+    "LNLSGR": 1308352000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 1805000,
+    "NTCRCDQ": 990000,
+    "P3CRCD": 1446000,
+    "P9CRCD": 1421000,
+    "RBC1AAJ": 8.440013806952926,
+    "RBCRWAJ": 18.175139303629784,
+    "RBCT1CER": 17,
+    "REPDTE": "20230630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 669902786,
+    "CERT": 6548,
+    "ID": "6548_20230630",
+    "LNCRCD": 26625655,
+    "LNLSGR": 381788758,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 374067,
+    "NTCRCDQ": 199435,
+    "P3CRCD": 306545,
+    "P9CRCD": 270942,
+    "RBC1AAJ": 8.82888005540987,
+    "RBCRWAJ": 14.683764209697614,
+    "RBCT1CER": 12.36,
+    "REPDTE": "20230630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1705854000,
+    "CERT": 7213,
+    "ID": "7213_20230630",
+    "LNCRCD": 154992000,
+    "LNLSGR": 635208000,
+    "NACRCD": 1000,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 2191000,
+    "NTCRCDQ": 1167000,
+    "P3CRCD": 1723000,
+    "P9CRCD": 1735000,
+    "RBC1AAJ": 8.88838671576056,
+    "RBCRWAJ": 15.828612244732938,
+    "RBCT1CER": 14.36,
+    "REPDTE": "20230630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 105275000,
+    "CERT": 27314,
+    "ID": "27314_20230930",
+    "LNCRCD": 87267000,
+    "LNLSGR": 93062000,
+    "NACRCD": 0,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 2899000,
+    "NTCRCDQ": 1005000,
+    "P3CRCD": 2098000,
+    "P9CRCD": 1904000,
+    "RBC1AAJ": 12.08135368798193,
+    "RBCRWAJ": 15.578366180850109,
+    "RBCT1CER": 13.42,
+    "REPDTE": "20230930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 174797696,
+    "CERT": 27471,
+    "ID": "27471_20230930",
+    "LNCRCD": 90785302,
+    "LNLSGR": 137424804,
+    "NACRCD": 271159,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 1263353,
+    "NTCRCDQ": 459970,
+    "P3CRCD": 510685,
+    "P9CRCD": 319593,
+    "RBC1AAJ": 9.268721891623665,
+    "RBCRWAJ": 13.168223015640296,
+    "RBCT1CER": 11.44,
+    "REPDTE": "20230930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 538127000,
+    "CERT": 33124,
+    "ID": "33124_20230930",
+    "LNCRCD": 17741000,
+    "LNLSGR": 163630000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 720000,
+    "NTCRCDQ": 268000,
+    "P3CRCD": 422000,
+    "P9CRCD": 420000,
+    "RBC1AAJ": 10.201685302156742,
+    "RBCRWAJ": 15.563401324524209,
+    "RBCT1CER": 13.92,
+    "REPDTE": "20230930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2465234000,
+    "CERT": 3510,
+    "ID": "3510_20230930",
+    "LNCRCD": 99686000,
+    "LNLSGR": 1049284000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 1783000,
+    "NTCRCDQ": 672000,
+    "P3CRCD": 1081000,
+    "P9CRCD": 1016000,
+    "RBC1AAJ": 7.73123216290319,
+    "RBCRWAJ": 14.355410594374488,
+    "RBCT1CER": 13.32,
+    "REPDTE": "20230930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1704891000,
+    "CERT": 3511,
+    "ID": "3511_20230930",
+    "LNCRCD": 49851000,
+    "LNLSGR": 908793000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 1160000,
+    "NTCRCDQ": 420000,
+    "P3CRCD": 638000,
+    "P9CRCD": 648000,
+    "RBC1AAJ": 8.520301123040849,
+    "RBCRWAJ": 14.412808864436263,
+    "RBCT1CER": 12.35,
+    "REPDTE": "20230930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 468779830,
+    "CERT": 4297,
+    "ID": "4297_20230930",
+    "LNCRCD": 134321122,
+    "LNLSGR": 315522088,
+    "NACRCD": 8927,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 4272122,
+    "NTCRCDQ": 1508752,
+    "P3CRCD": 3414878,
+    "P9CRCD": 3361987,
+    "RBC1AAJ": 10.300283388494428,
+    "RBCRWAJ": 14.45020756022399,
+    "RBCT1CER": 13.17,
+    "REPDTE": "20230930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 141454600,
+    "CERT": 5649,
+    "ID": "5649_20230930",
+    "LNCRCD": 97226441,
+    "LNLSGR": 122672493,
+    "NACRCD": 225506,
+    "NAME": "DISCOVER BANK",
+    "NTCRCD": 2495974,
+    "NTCRCDQ": 971989,
+    "P3CRCD": 1731517,
+    "P9CRCD": 1458504,
+    "RBC1AAJ": 9.390601821669044,
+    "RBCRWAJ": 12.86728644539126,
+    "RBCT1CER": 10.56,
+    "REPDTE": "20230930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 38405000,
+    "CERT": 57203,
+    "ID": "57203_20230930",
+    "LNCRCD": 29856000,
+    "LNLSGR": 30212000,
+    "NACRCD": 30000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 736000,
+    "NTCRCDQ": 262000,
+    "P3CRCD": 391000,
+    "P9CRCD": 394000,
+    "RBC1AAJ": 13.420307180540034,
+    "RBCRWAJ": 17.557922898664895,
+    "RBCT1CER": 14.28,
+    "REPDTE": "20230930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 3385581000,
+    "CERT": 628,
+    "ID": "628_20230930",
+    "LNCRCD": 172175000,
+    "LNLSGR": 1318975000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 2878000,
+    "NTCRCDQ": 1073000,
+    "P3CRCD": 1733000,
+    "P9CRCD": 1632000,
+    "RBC1AAJ": 8.536603055603571,
+    "RBCRWAJ": 18.453470338218324,
+    "RBCT1CER": 17.26,
+    "REPDTE": "20230930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 657183636,
+    "CERT": 6548,
+    "ID": "6548_20230930",
+    "LNCRCD": 27080070,
+    "LNLSGR": 377570089,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 593416,
+    "NTCRCDQ": 219349,
+    "P3CRCD": 364954,
+    "P9CRCD": 315425,
+    "RBC1AAJ": 9.025114052315345,
+    "RBCRWAJ": 15.102225350139609,
+    "RBCT1CER": 12.75,
+    "REPDTE": "20230930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1657372000,
+    "CERT": 7213,
+    "ID": "7213_20230930",
+    "LNCRCD": 156526000,
+    "LNLSGR": 631834000,
+    "NACRCD": 0,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 3483000,
+    "NTCRCDQ": 1292000,
+    "P3CRCD": 2070000,
+    "P9CRCD": 2046000,
+    "RBC1AAJ": 9.165563692696853,
+    "RBCRWAJ": 16.154634732799884,
+    "RBCT1CER": 14.66,
+    "REPDTE": "20230930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 109577000,
+    "CERT": 27314,
+    "ID": "27314_20231231",
+    "LNCRCD": 92083000,
+    "LNLSGR": 98028000,
+    "NACRCD": 0,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 4170000,
+    "NTCRCDQ": 1271000,
+    "P3CRCD": 2313000,
+    "P9CRCD": 2231000,
+    "RBC1AAJ": 11.976270619083927,
+    "RBCRWAJ": 15.283554735559935,
+    "RBCT1CER": 13.17,
+    "REPDTE": "20231231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 180420931,
+    "CERT": 27471,
+    "ID": "27471_20231231",
+    "LNCRCD": 97692223,
+    "LNLSGR": 144694845,
+    "NACRCD": 343082,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 1818987,
+    "NTCRCDQ": 555634,
+    "P3CRCD": 587998,
+    "P9CRCD": 335688,
+    "RBC1AAJ": 9.548308745358499,
+    "RBCRWAJ": 13.294003901437062,
+    "RBCT1CER": 11.59,
+    "REPDTE": "20231231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 521102000,
+    "CERT": 33124,
+    "ID": "33124_20231231",
+    "LNCRCD": 19206000,
+    "LNLSGR": 170685000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 1052000,
+    "NTCRCDQ": 332000,
+    "P3CRCD": 460000,
+    "P9CRCD": 482000,
+    "RBC1AAJ": 10.272449794287416,
+    "RBCRWAJ": 15.782314518772097,
+    "RBCT1CER": 14.12,
+    "REPDTE": "20231231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2540116000,
+    "CERT": 3510,
+    "ID": "3510_20231231",
+    "LNCRCD": 102200000,
+    "LNLSGR": 1050030000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 2561000,
+    "NTCRCDQ": 778000,
+    "P3CRCD": 1195000,
+    "P9CRCD": 1224000,
+    "RBC1AAJ": 7.592315623689906,
+    "RBCRWAJ": 14.477871867837045,
+    "RBCT1CER": 13.45,
+    "REPDTE": "20231231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1733244000,
+    "CERT": 3511,
+    "ID": "3511_20231231",
+    "LNCRCD": 53047000,
+    "LNLSGR": 904289000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 1680000,
+    "NTCRCDQ": 520000,
+    "P3CRCD": 725000,
+    "P9CRCD": 760000,
+    "RBC1AAJ": 8.44775201982643,
+    "RBCRWAJ": 14.559885064653724,
+    "RBCT1CER": 12.49,
+    "REPDTE": "20231231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 475628639,
+    "CERT": 4297,
+    "ID": "4297_20231231",
+    "LNCRCD": 142382463,
+    "LNLSGR": 321325283,
+    "NACRCD": 9109,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 6159884,
+    "NTCRCDQ": 1887762,
+    "P3CRCD": 3711799,
+    "P9CRCD": 3865823,
+    "RBC1AAJ": 10.304200800886214,
+    "RBCRWAJ": 14.332798981580158,
+    "RBCT1CER": 13.05,
+    "REPDTE": "20231231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 149498941,
+    "CERT": 5649,
+    "ID": "5649_20231231",
+    "LNCRCD": 102110392,
+    "LNLSGR": 128412817,
+    "NACRCD": 196970,
+    "NAME": "DISCOVER BANK",
+    "NTCRCD": 3669814,
+    "NTCRCDQ": 1173840,
+    "P3CRCD": 1971791,
+    "P9CRCD": 1879734,
+    "RBC1AAJ": 9.22912318923959,
+    "RBCRWAJ": 12.645437129277159,
+    "RBCT1CER": 10.37,
+    "REPDTE": "20231231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 41575000,
+    "CERT": 57203,
+    "ID": "57203_20231231",
+    "LNCRCD": 31791000,
+    "LNLSGR": 32156000,
+    "NACRCD": 28000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 1038000,
+    "NTCRCDQ": 302000,
+    "P3CRCD": 436000,
+    "P9CRCD": 474000,
+    "RBC1AAJ": 13.039297864996795,
+    "RBCRWAJ": 16.95806372396735,
+    "RBCT1CER": 13.8,
+    "REPDTE": "20231231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 3395126000,
+    "CERT": 628,
+    "ID": "628_20231231",
+    "LNCRCD": 185793000,
+    "LNLSGR": 1331054000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 4116000,
+    "NTCRCDQ": 1238000,
+    "P3CRCD": 2011000,
+    "P9CRCD": 1945000,
+    "RBC1AAJ": 7.850341627914083,
+    "RBCRWAJ": 17.34553305615738,
+    "RBCT1CER": 16.16,
+    "REPDTE": "20231231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 650658504,
+    "CERT": 6548,
+    "ID": "6548_20231231",
+    "LNCRCD": 28711052,
+    "LNLSGR": 376036206,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 848555,
+    "NTCRCDQ": 255139,
+    "P3CRCD": 406471,
+    "P9CRCD": 374842,
+    "RBC1AAJ": 9.234316343096092,
+    "RBCRWAJ": 15.435755974529682,
+    "RBCT1CER": 13.05,
+    "REPDTE": "20231231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1684710000,
+    "CERT": 7213,
+    "ID": "7213_20231231",
+    "LNCRCD": 165500000,
+    "LNLSGR": 653551000,
+    "NACRCD": 0,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 5054000,
+    "NTCRCDQ": 1571000,
+    "P3CRCD": 2258000,
+    "P9CRCD": 2452000,
+    "RBC1AAJ": 8.954589828808077,
+    "RBCRWAJ": 15.201189031773342,
+    "RBCT1CER": 13.92,
+    "REPDTE": "20231231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 113551000,
+    "CERT": 27314,
+    "ID": "27314_20240331",
+    "LNCRCD": 89203000,
+    "LNLSGR": 97200000,
+    "NACRCD": 0,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 1430000,
+    "NTCRCDQ": 1430000,
+    "P3CRCD": 2130000,
+    "P9CRCD": 2320000,
+    "RBC1AAJ": 11.395701802440975,
+    "RBCRWAJ": 15.069741432707092,
+    "RBCT1CER": 12.95,
+    "REPDTE": "20240331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 189502555,
+    "CERT": 27471,
+    "ID": "27471_20240331",
+    "LNCRCD": 95783601,
+    "LNLSGR": 145108242,
+    "NACRCD": 389134,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 624213,
+    "NTCRCDQ": 624213,
+    "P3CRCD": 547975,
+    "P9CRCD": 348988,
+    "RBC1AAJ": 8.995325078631836,
+    "RBCRWAJ": 12.93673343165336,
+    "RBCT1CER": 11.23,
+    "REPDTE": "20240331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 549378000,
+    "CERT": 33124,
+    "ID": "33124_20240331",
+    "LNCRCD": 18634000,
+    "LNLSGR": 172141000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 353000,
+    "NTCRCDQ": 353000,
+    "P3CRCD": 390000,
+    "P9CRCD": 477000,
+    "RBC1AAJ": 10.209604399638694,
+    "RBCRWAJ": 16.756393516386435,
+    "RBCT1CER": 15.08,
+    "REPDTE": "20240331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2550363000,
+    "CERT": 3510,
+    "ID": "3510_20240331",
+    "LNCRCD": 98453000,
+    "LNLSGR": 1047500000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 899000,
+    "NTCRCDQ": 899000,
+    "P3CRCD": 1146000,
+    "P9CRCD": 1299000,
+    "RBC1AAJ": 7.606403364575319,
+    "RBCRWAJ": 14.569858055840667,
+    "RBCT1CER": 13.5,
+    "REPDTE": "20240331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1743283000,
+    "CERT": 3511,
+    "ID": "3511_20240331",
+    "LNCRCD": 52774000,
+    "LNLSGR": 889240000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 576000,
+    "NTCRCDQ": 576000,
+    "P3CRCD": 704000,
+    "P9CRCD": 831000,
+    "RBC1AAJ": 8.464626955193886,
+    "RBCRWAJ": 14.739486154398163,
+    "RBCT1CER": 12.67,
+    "REPDTE": "20240331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 478877080,
+    "CERT": 4297,
+    "ID": "4297_20240331",
+    "LNCRCD": 137623563,
+    "LNLSGR": 316784592,
+    "NACRCD": 8586,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 2112878,
+    "NTCRCDQ": 2112878,
+    "P3CRCD": 3355001,
+    "P9CRCD": 3841095,
+    "RBC1AAJ": 10.465336367104833,
+    "RBCRWAJ": 14.652254770935599,
+    "RBCT1CER": 13.37,
+    "REPDTE": "20240331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 150317141,
+    "CERT": 5649,
+    "ID": "5649_20240331",
+    "LNCRCD": 99323465,
+    "LNLSGR": 126556948,
+    "NACRCD": 202286,
+    "NAME": "DISCOVER BANK",
+    "NTCRCD": 1409710,
+    "NTCRCDQ": 1409710,
+    "P3CRCD": 1797963,
+    "P9CRCD": 1898462,
+    "RBC1AAJ": 9.145282228615134,
+    "RBCRWAJ": 12.809366440579458,
+    "RBCT1CER": 10.61,
+    "REPDTE": "20240331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 40409000,
+    "CERT": 57203,
+    "ID": "57203_20240331",
+    "LNCRCD": 30039000,
+    "LNLSGR": 30428000,
+    "NACRCD": 30000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 454000,
+    "NTCRCDQ": 454000,
+    "P3CRCD": 408000,
+    "P9CRCD": 499000,
+    "RBC1AAJ": 12.572872133696075,
+    "RBCRWAJ": 16.87803732641916,
+    "RBCT1CER": 13.68,
+    "REPDTE": "20240331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 3503360000,
+    "CERT": 628,
+    "ID": "628_20240331",
+    "LNCRCD": 179640000,
+    "LNLSGR": 1319159000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 1463000,
+    "NTCRCDQ": 1463000,
+    "P3CRCD": 1879000,
+    "P9CRCD": 2099000,
+    "RBC1AAJ": 7.948564431906706,
+    "RBCRWAJ": 17.206868975975553,
+    "RBCT1CER": 16.02,
+    "REPDTE": "20240331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 669425523,
+    "CERT": 6548,
+    "ID": "6548_20240331",
+    "LNCRCD": 27984201,
+    "LNLSGR": 376668209,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 295554,
+    "NTCRCDQ": 295554,
+    "P3CRCD": 389674,
+    "P9CRCD": 396006,
+    "RBC1AAJ": 9.253487789944469,
+    "RBCRWAJ": 15.49672137584561,
+    "RBCT1CER": 13.11,
+    "REPDTE": "20240331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1698856000,
+    "CERT": 7213,
+    "ID": "7213_20240331",
+    "LNCRCD": 159246000,
+    "LNLSGR": 638948000,
+    "NACRCD": 1000,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 1780000,
+    "NTCRCDQ": 1780000,
+    "P3CRCD": 2149000,
+    "P9CRCD": 2534000,
+    "RBC1AAJ": 8.9953841605139,
+    "RBCRWAJ": 15.352793524411723,
+    "RBCT1CER": 14.04,
+    "REPDTE": "20240331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 112875000,
+    "CERT": 27314,
+    "ID": "27314_20240630",
+    "LNCRCD": 89710000,
+    "LNLSGR": 97901000,
+    "NACRCD": 0,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 2881000,
+    "NTCRCDQ": 1451000,
+    "P3CRCD": 2104000,
+    "P9CRCD": 2118000,
+    "RBC1AAJ": 11.582412288918029,
+    "RBCRWAJ": 15.294494874776513,
+    "RBCT1CER": 13.17,
+    "REPDTE": "20240630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 192276019,
+    "CERT": 27471,
+    "ID": "27471_20240630",
+    "LNCRCD": 98567806,
+    "LNLSGR": 149464809,
+    "NACRCD": 372092,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 1281212,
+    "NTCRCDQ": 656999,
+    "P3CRCD": 522046,
+    "P9CRCD": 322859,
+    "RBC1AAJ": 9.141442690592513,
+    "RBCRWAJ": 12.979993853756971,
+    "RBCT1CER": 11.39,
+    "REPDTE": "20240630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 545184000,
+    "CERT": 33124,
+    "ID": "33124_20240630",
+    "LNCRCD": 19166000,
+    "LNLSGR": 174571000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 706000,
+    "NTCRCDQ": 353000,
+    "P3CRCD": 420000,
+    "P9CRCD": 421000,
+    "RBC1AAJ": 10.649728998525125,
+    "RBCRWAJ": 16.92910345768506,
+    "RBCT1CER": 15.81,
+    "REPDTE": "20240630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2550584000,
+    "CERT": 3510,
+    "ID": "3510_20240630",
+    "LNCRCD": 99450000,
+    "LNLSGR": 1054531000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 1854000,
+    "NTCRCDQ": 955000,
+    "P3CRCD": 1158000,
+    "P9CRCD": 1257000,
+    "RBC1AAJ": 7.628281291317716,
+    "RBCRWAJ": 14.587778455242617,
+    "RBCT1CER": 13.53,
+    "REPDTE": "20240630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1719839000,
+    "CERT": 3511,
+    "ID": "3511_20240630",
+    "LNCRCD": 54467000,
+    "LNLSGR": 886400000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 1226000,
+    "NTCRCDQ": 650000,
+    "P3CRCD": 702000,
+    "P9CRCD": 766000,
+    "RBC1AAJ": 8.67598801881123,
+    "RBCRWAJ": 15.005189318331224,
+    "RBCT1CER": 12.93,
+    "REPDTE": "20240630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 477304264,
+    "CERT": 4297,
+    "ID": "4297_20240630",
+    "LNCRCD": 140620059,
+    "LNLSGR": 318993799,
+    "NACRCD": 9964,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 4268957,
+    "NTCRCDQ": 2156079,
+    "P3CRCD": 3419699,
+    "P9CRCD": 3518353,
+    "RBC1AAJ": 10.551713450931516,
+    "RBCRWAJ": 14.822146939590693,
+    "RBCT1CER": 13.53,
+    "REPDTE": "20240630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 148675327,
+    "CERT": 5649,
+    "ID": "5649_20240630",
+    "LNCRCD": 99914670,
+    "LNLSGR": 127651668,
+    "NACRCD": 191193,
+    "NAME": "DISCOVER BANK",
+    "NTCRCD": 2781876,
+    "NTCRCDQ": 1372166,
+    "P3CRCD": 1795796,
+    "P9CRCD": 1793628,
+    "RBC1AAJ": 10.190127818830781,
+    "RBCRWAJ": 13.835187851517095,
+    "RBCT1CER": 11.65,
+    "REPDTE": "20240630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 40173000,
+    "CERT": 57203,
+    "ID": "57203_20240630",
+    "LNCRCD": 30725000,
+    "LNLSGR": 31141000,
+    "NACRCD": 34000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 816000,
+    "NTCRCDQ": 362000,
+    "P3CRCD": 397000,
+    "P9CRCD": 474000,
+    "RBC1AAJ": 13.37999696770607,
+    "RBCRWAJ": 16.841218574497315,
+    "RBCT1CER": 13.7,
+    "REPDTE": "20240630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 3510536000,
+    "CERT": 628,
+    "ID": "628_20240630",
+    "LNCRCD": 187590000,
+    "LNLSGR": 1333973000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 3038000,
+    "NTCRCDQ": 1575000,
+    "P3CRCD": 1843000,
+    "P9CRCD": 1980000,
+    "RBC1AAJ": 8.129207635556714,
+    "RBCRWAJ": 17.552812697708816,
+    "RBCT1CER": 16.37,
+    "REPDTE": "20240630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 664923875,
+    "CERT": 6548,
+    "ID": "6548_20240630",
+    "LNCRCD": 28714866,
+    "LNLSGR": 378714951,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 610677,
+    "NTCRCDQ": 315123,
+    "P3CRCD": 383944,
+    "P9CRCD": 373626,
+    "RBC1AAJ": 9.195585396600436,
+    "RBCRWAJ": 15.783248539311279,
+    "RBCT1CER": 13.38,
+    "REPDTE": "20240630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1678936000,
+    "CERT": 7213,
+    "ID": "7213_20240630",
+    "LNCRCD": 163386000,
+    "LNLSGR": 655017000,
+    "NACRCD": 1000,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 3614000,
+    "NTCRCDQ": 1834000,
+    "P3CRCD": 2076000,
+    "P9CRCD": 2419000,
+    "RBC1AAJ": 8.986084797804926,
+    "RBCRWAJ": 15.432420650063372,
+    "RBCT1CER": 14.11,
+    "REPDTE": "20240630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 111840000,
+    "CERT": 27314,
+    "ID": "27314_20240930",
+    "LNCRCD": 89811000,
+    "LNLSGR": 97996000,
+    "NACRCD": 0,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 4271000,
+    "NTCRCDQ": 1390000,
+    "P3CRCD": 2261000,
+    "P9CRCD": 2246000,
+    "RBC1AAJ": 12.083102096349737,
+    "RBCRWAJ": 15.877075186606323,
+    "RBCT1CER": 13.75,
+    "REPDTE": "20240930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 192153512,
+    "CERT": 27471,
+    "ID": "27471_20240930",
+    "LNCRCD": 99421836,
+    "LNLSGR": 151012429,
+    "NACRCD": 390306,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 1876073,
+    "NTCRCDQ": 594861,
+    "P3CRCD": 611549,
+    "P9CRCD": 345494,
+    "RBC1AAJ": 9.099378781380095,
+    "RBCRWAJ": 13.176193767815725,
+    "RBCT1CER": 11.59,
+    "REPDTE": "20240930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 566509000,
+    "CERT": 33124,
+    "ID": "33124_20240930",
+    "LNCRCD": 19749000,
+    "LNLSGR": 183383000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 1025000,
+    "NTCRCDQ": 319000,
+    "P3CRCD": 467000,
+    "P9CRCD": 484000,
+    "RBC1AAJ": 10.853513356039981,
+    "RBCRWAJ": 16.633840152195003,
+    "RBCT1CER": 15.54,
+    "REPDTE": "20240930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2565878000,
+    "CERT": 3510,
+    "ID": "3510_20240930",
+    "LNCRCD": 100841000,
+    "LNLSGR": 1077665000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 2783000,
+    "NTCRCDQ": 929000,
+    "P3CRCD": 1258000,
+    "P9CRCD": 1306000,
+    "RBC1AAJ": 7.635372775499409,
+    "RBCRWAJ": 14.452447519641842,
+    "RBCT1CER": 13.4,
+    "REPDTE": "20240930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1698675000,
+    "CERT": 3511,
+    "ID": "3511_20240930",
+    "LNCRCD": 55046000,
+    "LNLSGR": 877915000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 1826000,
+    "NTCRCDQ": 600000,
+    "P3CRCD": 765000,
+    "P9CRCD": 785000,
+    "RBC1AAJ": 8.895072860929856,
+    "RBCRWAJ": 15.340562258090385,
+    "RBCT1CER": 13.27,
+    "REPDTE": "20240930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 483857284,
+    "CERT": 4297,
+    "ID": "4297_20240930",
+    "LNCRCD": 143230817,
+    "LNLSGR": 320338455,
+    "NACRCD": 10537,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 6333318,
+    "NTCRCDQ": 2064361,
+    "P3CRCD": 3769781,
+    "P9CRCD": 3900388,
+    "RBC1AAJ": 10.914264548380705,
+    "RBCRWAJ": 15.580646739095204,
+    "RBCT1CER": 14.02,
+    "REPDTE": "20240930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 149329747,
+    "CERT": 5649,
+    "ID": "5649_20240930",
+    "LNCRCD": 100342337,
+    "LNLSGR": 126995899,
+    "NACRCD": 190891,
+    "NAME": "DISCOVER BANK",
+    "NTCRCD": 4113054,
+    "NTCRCDQ": 1331178,
+    "P3CRCD": 1904050,
+    "P9CRCD": 1843873,
+    "RBC1AAJ": 9.898687336148898,
+    "RBCRWAJ": 13.724242677413631,
+    "RBCT1CER": 11.59,
+    "REPDTE": "20240930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 41250000,
+    "CERT": 57203,
+    "ID": "57203_20240930",
+    "LNCRCD": 31045000,
+    "LNLSGR": 31497000,
+    "NACRCD": 34000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 1115000,
+    "NTCRCDQ": 299000,
+    "P3CRCD": 446000,
+    "P9CRCD": 477000,
+    "RBC1AAJ": 13.1443934685018,
+    "RBCRWAJ": 16.874007604544975,
+    "RBCT1CER": 13.74,
+    "REPDTE": "20240930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 3584105000,
+    "CERT": 628,
+    "ID": "628_20240930",
+    "LNCRCD": 190280000,
+    "LNLSGR": 1353071000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 4526000,
+    "NTCRCDQ": 1488000,
+    "P3CRCD": 2050000,
+    "P9CRCD": 2051000,
+    "RBC1AAJ": 8.037495347221183,
+    "RBCRWAJ": 17.359618386264916,
+    "RBCT1CER": 16.17,
+    "REPDTE": "20240930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 670008257,
+    "CERT": 6548,
+    "ID": "6548_20240930",
+    "LNCRCD": 29319601,
+    "LNLSGR": 377374836,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 909973,
+    "NTCRCDQ": 299296,
+    "P3CRCD": 425678,
+    "P9CRCD": 396126,
+    "RBC1AAJ": 9.33624932142833,
+    "RBCRWAJ": 15.834619987896392,
+    "RBCT1CER": 13.55,
+    "REPDTE": "20240930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1733111000,
+    "CERT": 7213,
+    "ID": "7213_20240930",
+    "LNCRCD": 163490000,
+    "LNLSGR": 660373000,
+    "NACRCD": 1000,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 5378000,
+    "NTCRCDQ": 1764000,
+    "P3CRCD": 2307000,
+    "P9CRCD": 2487000,
+    "RBC1AAJ": 9.043124547233791,
+    "RBCRWAJ": 15.217886143964426,
+    "RBCT1CER": 13.93,
+    "REPDTE": "20240930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 111939000,
+    "CERT": 27314,
+    "ID": "27314_20241231",
+    "LNCRCD": 92550000,
+    "LNLSGR": 100453000,
+    "NACRCD": 0,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 5748000,
+    "NTCRCDQ": 1477000,
+    "P3CRCD": 2176000,
+    "P9CRCD": 2375000,
+    "RBC1AAJ": 12.366424521457171,
+    "RBCRWAJ": 15.844874132946826,
+    "RBCT1CER": 13.74,
+    "REPDTE": "20241231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 193062339,
+    "CERT": 27471,
+    "ID": "27471_20241231",
+    "LNCRCD": 106679723,
+    "LNLSGR": 159199594,
+    "NACRCD": 463153,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 2498492,
+    "NTCRCDQ": 622419,
+    "P3CRCD": 582573,
+    "P9CRCD": 373002,
+    "RBC1AAJ": 9.581138037726607,
+    "RBCRWAJ": 13.173683538345053,
+    "RBCT1CER": 11.6,
+    "REPDTE": "20241231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 561177000,
+    "CERT": 33124,
+    "ID": "33124_20241231",
+    "LNCRCD": 21255000,
+    "LNLSGR": 189637000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 1358000,
+    "NTCRCDQ": 333000,
+    "P3CRCD": 442000,
+    "P9CRCD": 487000,
+    "RBC1AAJ": 10.967367739790705,
+    "RBCRWAJ": 17.117405719680676,
+    "RBCT1CER": 16.03,
+    "REPDTE": "20241231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2589060000,
+    "CERT": 3510,
+    "ID": "3510_20241231",
+    "LNCRCD": 103566000,
+    "LNLSGR": 1097653000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 3743000,
+    "NTCRCDQ": 960000,
+    "P3CRCD": 1237000,
+    "P9CRCD": 1401000,
+    "RBC1AAJ": 7.632592739216378,
+    "RBCRWAJ": 14.493359911234613,
+    "RBCT1CER": 13.46,
+    "REPDTE": "20241231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1705538000,
+    "CERT": 3511,
+    "ID": "3511_20241231",
+    "LNCRCD": 56542000,
+    "LNLSGR": 879490000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 2455000,
+    "NTCRCDQ": 629000,
+    "P3CRCD": 766000,
+    "P9CRCD": 852000,
+    "RBC1AAJ": 8.721898791936985,
+    "RBCRWAJ": 15.086020572669423,
+    "RBCT1CER": 13.08,
+    "REPDTE": "20241231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 487192523,
+    "CERT": 4297,
+    "ID": "4297_20241231",
+    "LNCRCD": 149391627,
+    "LNLSGR": 327977576,
+    "NACRCD": 10293,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 8638332,
+    "NTCRCDQ": 2305014,
+    "P3CRCD": 3744114,
+    "P9CRCD": 4157480,
+    "RBC1AAJ": 10.686369304025552,
+    "RBCRWAJ": 15.184590431395431,
+    "RBCT1CER": 13.63,
+    "REPDTE": "20241231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 145453245,
+    "CERT": 5649,
+    "ID": "5649_20241231",
+    "LNCRCD": 102649310,
+    "LNLSGR": 121121978,
+    "NACRCD": 194086,
+    "NAME": "DISCOVER BANK",
+    "NTCRCD": 5389532,
+    "NTCRCDQ": 1276478,
+    "P3CRCD": 1893350,
+    "P9CRCD": 1938528,
+    "RBC1AAJ": 9.886711098043923,
+    "RBCRWAJ": 14.19656078623291,
+    "RBCT1CER": 12.03,
+    "REPDTE": "20241231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 44672000,
+    "CERT": 57203,
+    "ID": "57203_20241231",
+    "LNCRCD": 32571000,
+    "LNLSGR": 33056000,
+    "NACRCD": 29000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 1446000,
+    "NTCRCDQ": 331000,
+    "P3CRCD": 445000,
+    "P9CRCD": 529000,
+    "RBC1AAJ": 12.953708265878323,
+    "RBCRWAJ": 16.56715864934525,
+    "RBCT1CER": 13.54,
+    "REPDTE": "20241231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 3459261000,
+    "CERT": 628,
+    "ID": "628_20241231",
+    "LNCRCD": 203572000,
+    "LNLSGR": 1359876000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 6075000,
+    "NTCRCDQ": 1549000,
+    "P3CRCD": 2041000,
+    "P9CRCD": 2254000,
+    "RBC1AAJ": 7.8978702098913205,
+    "RBCRWAJ": 17.22393762360773,
+    "RBCT1CER": 16.04,
+    "REPDTE": "20241231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 662906418,
+    "CERT": 6548,
+    "ID": "6548_20241231",
+    "LNCRCD": 30642030,
+    "LNLSGR": 382403951,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 1227199,
+    "NTCRCDQ": 317226,
+    "P3CRCD": 427663,
+    "P9CRCD": 435311,
+    "RBC1AAJ": 9.279983592848575,
+    "RBCRWAJ": 15.774218525813524,
+    "RBCT1CER": 13.5,
+    "REPDTE": "20241231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1696818000,
+    "CERT": 7213,
+    "ID": "7213_20241231",
+    "LNCRCD": 170749000,
+    "LNLSGR": 664338000,
+    "NACRCD": 1000,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 7179000,
+    "NTCRCDQ": 1801000,
+    "P3CRCD": 2286000,
+    "P9CRCD": 2677000,
+    "RBC1AAJ": 9.014187470167617,
+    "RBCRWAJ": 14.925450331730147,
+    "RBCT1CER": 13.83,
+    "REPDTE": "20241231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 114809000,
+    "CERT": 27314,
+    "ID": "27314_20250331",
+    "LNCRCD": 87992000,
+    "LNLSGR": 95691000,
+    "NACRCD": 0,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 1424000,
+    "NTCRCDQ": 1424000,
+    "P3CRCD": 2002000,
+    "P9CRCD": 2162000,
+    "RBC1AAJ": 12.049360325038451,
+    "RBCRWAJ": 16.159370459798048,
+    "RBCT1CER": 14.01,
+    "REPDTE": "20250331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 203447693,
+    "CERT": 27471,
+    "ID": "27471_20250331",
+    "LNCRCD": 102978032,
+    "LNLSGR": 157724377,
+    "NACRCD": 421079,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 691265,
+    "NTCRCDQ": 691265,
+    "P3CRCD": 591244,
+    "P9CRCD": 346166,
+    "RBC1AAJ": 9.488049197056267,
+    "RBCRWAJ": 13.42241429126681,
+    "RBCT1CER": 11.85,
+    "REPDTE": "20250331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 598460000,
+    "CERT": 33124,
+    "ID": "33124_20250331",
+    "LNCRCD": 20355000,
+    "LNLSGR": 200742000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 322000,
+    "NTCRCDQ": 322000,
+    "P3CRCD": 393000,
+    "P9CRCD": 437000,
+    "RBC1AAJ": 10.905419050824639,
+    "RBCRWAJ": 17.788075455282083,
+    "RBCT1CER": 16.67,
+    "REPDTE": "20250331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2615296000,
+    "CERT": 3510,
+    "ID": "3510_20250331",
+    "LNCRCD": 99731000,
+    "LNLSGR": 1108634000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 1001000,
+    "NTCRCDQ": 1001000,
+    "P3CRCD": 1163000,
+    "P9CRCD": 1334000,
+    "RBC1AAJ": 7.613947169716441,
+    "RBCRWAJ": 14.453657749541824,
+    "RBCT1CER": 13.36,
+    "REPDTE": "20250331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1711028000,
+    "CERT": 3511,
+    "ID": "3511_20250331",
+    "LNCRCD": 54607000,
+    "LNLSGR": 882016000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 652000,
+    "NTCRCDQ": 652000,
+    "P3CRCD": 717000,
+    "P9CRCD": 798000,
+    "RBC1AAJ": 8.842643274179919,
+    "RBCRWAJ": 15.161949570000377,
+    "RBCT1CER": 13.17,
+    "REPDTE": "20250331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 490573279,
+    "CERT": 4297,
+    "ID": "4297_20250331",
+    "LNCRCD": 143440421,
+    "LNLSGR": 324284817,
+    "NACRCD": 8916,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 2298913,
+    "NTCRCDQ": 2298913,
+    "P3CRCD": 3416395,
+    "P9CRCD": 3804186,
+    "RBC1AAJ": 10.816831099656005,
+    "RBCRWAJ": 15.49107830019725,
+    "RBCT1CER": 13.94,
+    "REPDTE": "20250331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 145412640,
+    "CERT": 5649,
+    "ID": "5649_20250331",
+    "LNCRCD": 98890692,
+    "LNLSGR": 117403617,
+    "NACRCD": 200755,
+    "NAME": "DISCOVER BANK",
+    "NTCRCD": 1348255,
+    "NTCRCDQ": 1348255,
+    "P3CRCD": 1696982,
+    "P9CRCD": 1808552,
+    "RBC1AAJ": 9.713221199306766,
+    "RBCRWAJ": 14.109006934232472,
+    "RBCT1CER": 11.91,
+    "REPDTE": "20250331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 45277000,
+    "CERT": 57203,
+    "ID": "57203_20250331",
+    "LNCRCD": 31422000,
+    "LNLSGR": 31943000,
+    "NACRCD": 39000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 326000,
+    "NTCRCDQ": 326000,
+    "P3CRCD": 414000,
+    "P9CRCD": 504000,
+    "RBC1AAJ": 12.562211162460008,
+    "RBCRWAJ": 17.377777247303246,
+    "RBCT1CER": 14.29,
+    "REPDTE": "20250331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 3643099000,
+    "CERT": 628,
+    "ID": "628_20250331",
+    "LNCRCD": 192897000,
+    "LNLSGR": 1367948000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 1653000,
+    "NTCRCDQ": 1653000,
+    "P3CRCD": 1968000,
+    "P9CRCD": 2189000,
+    "RBC1AAJ": 7.904954605414102,
+    "RBCRWAJ": 16.921548043987986,
+    "RBCT1CER": 15.75,
+    "REPDTE": "20250331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 659190767,
+    "CERT": 6548,
+    "ID": "6548_20250331",
+    "LNCRCD": 29222777,
+    "LNLSGR": 383565151,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 325167,
+    "NTCRCDQ": 325167,
+    "P3CRCD": 382357,
+    "P9CRCD": 408782,
+    "RBC1AAJ": 9.330091882766933,
+    "RBCRWAJ": 15.80956560883411,
+    "RBCT1CER": 13.53,
+    "REPDTE": "20250331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1760921000,
+    "CERT": 7213,
+    "ID": "7213_20250331",
+    "LNCRCD": 162425000,
+    "LNLSGR": 671897000,
+    "NACRCD": 1000,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 1879000,
+    "NTCRCDQ": 1879000,
+    "P3CRCD": 2167000,
+    "P9CRCD": 2522000,
+    "RBC1AAJ": 9.182840095077221,
+    "RBCRWAJ": 15.049619836632889,
+    "RBCT1CER": 13.97,
+    "REPDTE": "20250331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 113897000,
+    "CERT": 27314,
+    "ID": "27314_20250630",
+    "LNCRCD": 88389000,
+    "LNLSGR": 96130000,
+    "NACRCD": 0,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 2695000,
+    "NTCRCDQ": 1271000,
+    "P3CRCD": 1918000,
+    "P9CRCD": 1951000,
+    "RBC1AAJ": 12.29335817915613,
+    "RBCRWAJ": 16.423515727472964,
+    "RBCT1CER": 14.29,
+    "REPDTE": "20250630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 211720953,
+    "CERT": 27471,
+    "ID": "27471_20250630",
+    "LNCRCD": 105387758,
+    "LNLSGR": 160789959,
+    "NACRCD": 422784,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 1308397,
+    "NTCRCDQ": 617132,
+    "P3CRCD": 578955,
+    "P9CRCD": 339936,
+    "RBC1AAJ": 8.734742050458108,
+    "RBCRWAJ": 13.275881789616637,
+    "RBCT1CER": 11.08,
+    "REPDTE": "20250630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 625410000,
+    "CERT": 33124,
+    "ID": "33124_20250630",
+    "LNCRCD": 20770000,
+    "LNLSGR": 208201000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 611000,
+    "NTCRCDQ": 289000,
+    "P3CRCD": 427000,
+    "P9CRCD": 415000,
+    "RBC1AAJ": 10.328959841641684,
+    "RBCRWAJ": 17.376286626924337,
+    "RBCT1CER": 16.27,
+    "REPDTE": "20250630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2665555000,
+    "CERT": 3510,
+    "ID": "3510_20250630",
+    "LNCRCD": 101209000,
+    "LNLSGR": 1142921000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 1954000,
+    "NTCRCDQ": 953000,
+    "P3CRCD": 1132000,
+    "P9CRCD": 1257000,
+    "RBC1AAJ": 7.59468538061671,
+    "RBCRWAJ": 14.325852941613501,
+    "RBCT1CER": 13.25,
+    "REPDTE": "20250630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1746394000,
+    "CERT": 3511,
+    "ID": "3511_20250630",
+    "LNCRCD": 55318000,
+    "LNLSGR": 894622000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 1272000,
+    "NTCRCDQ": 620000,
+    "P3CRCD": 706000,
+    "P9CRCD": 731000,
+    "RBC1AAJ": 8.934574019338188,
+    "RBCRWAJ": 14.756901953484869,
+    "RBCT1CER": 13.25,
+    "REPDTE": "20250630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 648909392,
+    "CERT": 4297,
+    "ID": "4297_20250630",
+    "LNCRCD": 245827607,
+    "LNLSGR": 447567857,
+    "NACRCD": 11509,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 4889182,
+    "NTCRCDQ": 2590269,
+    "P3CRCD": 5025739,
+    "P9CRCD": 5086122,
+    "RBC1AAJ": 12.608939658381733,
+    "RBCRWAJ": 15.293452465690468,
+    "RBCT1CER": 13.59,
+    "REPDTE": "20250630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 44013000,
+    "CERT": 57203,
+    "ID": "57203_20250630",
+    "LNCRCD": 32293000,
+    "LNLSGR": 32861000,
+    "NACRCD": 41000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 621000,
+    "NTCRCDQ": 295000,
+    "P3CRCD": 396000,
+    "P9CRCD": 490000,
+    "RBC1AAJ": 13.212865098306626,
+    "RBCRWAJ": 18.004902802824482,
+    "RBCT1CER": 14.9,
+    "REPDTE": "20250630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 3788551000,
+    "CERT": 628,
+    "ID": "628_20250630",
+    "LNCRCD": 201630000,
+    "LNLSGR": 1427591000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 3255000,
+    "NTCRCDQ": 1602000,
+    "P3CRCD": 1949000,
+    "P9CRCD": 2082000,
+    "RBC1AAJ": 7.736640017451295,
+    "RBCRWAJ": 16.755723083798006,
+    "RBCT1CER": 15.57,
+    "REPDTE": "20250630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 671438131,
+    "CERT": 6548,
+    "ID": "6548_20250630",
+    "LNCRCD": 30022697,
+    "LNLSGR": 382530700,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 641707,
+    "NTCRCDQ": 316540,
+    "P3CRCD": 370896,
+    "P9CRCD": 371476,
+    "RBC1AAJ": 9.345382046532368,
+    "RBCRWAJ": 15.588391579031185,
+    "RBCT1CER": 13.34,
+    "REPDTE": "20250630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1833933000,
+    "CERT": 7213,
+    "ID": "7213_20250630",
+    "LNCRCD": 166786000,
+    "LNLSGR": 697713000,
+    "NACRCD": 1000,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 3657000,
+    "NTCRCDQ": 1778000,
+    "P3CRCD": 2075000,
+    "P9CRCD": 2355000,
+    "RBC1AAJ": 8.950219458504634,
+    "RBCRWAJ": 14.828818105540407,
+    "RBCT1CER": 13.76,
+    "REPDTE": "20250630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 110559000,
+    "CERT": 27314,
+    "ID": "27314_20250930",
+    "LNCRCD": 89045000,
+    "LNLSGR": 96673000,
+    "NACRCD": 0,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 3861000,
+    "NTCRCDQ": 1166000,
+    "P3CRCD": 2060000,
+    "P9CRCD": 2020000,
+    "RBC1AAJ": 12.574688160008666,
+    "RBCRWAJ": 16.45985596597803,
+    "RBCT1CER": 14.33,
+    "REPDTE": "20250930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 211134002,
+    "CERT": 27471,
+    "ID": "27471_20250930",
+    "LNCRCD": 106599260,
+    "LNLSGR": 163194424,
+    "NACRCD": 430627,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 1907127,
+    "NTCRCDQ": 598730,
+    "P3CRCD": 624209,
+    "P9CRCD": 428737,
+    "RBC1AAJ": 8.490017191764098,
+    "RBCRWAJ": 13.139003371498061,
+    "RBCT1CER": 10.96,
+    "REPDTE": "20250930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 644020000,
+    "CERT": 33124,
+    "ID": "33124_20250930",
+    "LNCRCD": 20017000,
+    "LNLSGR": 214154000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 886000,
+    "NTCRCDQ": 275000,
+    "P3CRCD": 427000,
+    "P9CRCD": 421000,
+    "RBC1AAJ": 9.952846702212364,
+    "RBCRWAJ": 16.965789382707513,
+    "RBCT1CER": 15.87,
+    "REPDTE": "20250930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2651090000,
+    "CERT": 3510,
+    "ID": "3510_20250930",
+    "LNCRCD": 102109000,
+    "LNLSGR": 1161439000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 2834000,
+    "NTCRCDQ": 880000,
+    "P3CRCD": 1205000,
+    "P9CRCD": 1259000,
+    "RBC1AAJ": 7.54319101889251,
+    "RBCRWAJ": 14.077830455989465,
+    "RBCT1CER": 13.03,
+    "REPDTE": "20250930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1767105000,
+    "CERT": 3511,
+    "ID": "3511_20250930",
+    "LNCRCD": 56996000,
+    "LNLSGR": 912348000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 1843000,
+    "NTCRCDQ": 571000,
+    "P3CRCD": 743000,
+    "P9CRCD": 764000,
+    "RBC1AAJ": 8.703833304341746,
+    "RBCRWAJ": 14.625458481887465,
+    "RBCT1CER": 13.13,
+    "REPDTE": "20250930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 652138082,
+    "CERT": 4297,
+    "ID": "4297_20250930",
+    "LNCRCD": 247168335,
+    "LNLSGR": 451777157,
+    "NACRCD": 12067,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 7807972,
+    "NTCRCDQ": 2918790,
+    "P3CRCD": 5577306,
+    "P9CRCD": 5390761,
+    "RBC1AAJ": 10.941778578181676,
+    "RBCRWAJ": 15.137749861171876,
+    "RBCT1CER": 13.46,
+    "REPDTE": "20250930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 46823000,
+    "CERT": 57203,
+    "ID": "57203_20250930",
+    "LNCRCD": 34104000,
+    "LNLSGR": 34864000,
+    "NACRCD": 43000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 903000,
+    "NTCRCDQ": 282000,
+    "P3CRCD": 465000,
+    "P9CRCD": 505000,
+    "RBC1AAJ": 12.875828468595005,
+    "RBCRWAJ": 17.3750502493573,
+    "RBCT1CER": 14.35,
+    "REPDTE": "20250930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 3813431000,
+    "CERT": 628,
+    "ID": "628_20250930",
+    "LNCRCD": 203624000,
+    "LNLSGR": 1458735000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 4777000,
+    "NTCRCDQ": 1522000,
+    "P3CRCD": 2150000,
+    "P9CRCD": 2143000,
+    "RBC1AAJ": 7.847771150229808,
+    "RBCRWAJ": 16.875288400776302,
+    "RBCT1CER": 15.69,
+    "REPDTE": "20250930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 679293260,
+    "CERT": 6548,
+    "ID": "6548_20250930",
+    "LNCRCD": 30593823,
+    "LNLSGR": 385007463,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 926093,
+    "NTCRCDQ": 284386,
+    "P3CRCD": 408987,
+    "P9CRCD": 383704,
+    "RBC1AAJ": 9.342429102934373,
+    "RBCRWAJ": 15.510173687673312,
+    "RBCT1CER": 13.38,
+    "REPDTE": "20250930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1844189000,
+    "CERT": 7213,
+    "ID": "7213_20250930",
+    "LNCRCD": 166887000,
+    "LNLSGR": 700731000,
+    "NACRCD": 1000,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 5316000,
+    "NTCRCDQ": 1659000,
+    "P3CRCD": 2235000,
+    "P9CRCD": 2358000,
+    "RBC1AAJ": 8.775399774393929,
+    "RBCRWAJ": 15.090026829037598,
+    "RBCT1CER": 14.01,
+    "REPDTE": "20250930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 112115000,
+    "CERT": 27314,
+    "ID": "27314_20251231",
+    "LNCRCD": 92579000,
+    "LNLSGR": 100040000,
+    "NACRCD": 0,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 5089000,
+    "NTCRCDQ": 1228000,
+    "P3CRCD": 2178000,
+    "P9CRCD": 2137000,
+    "RBC1AAJ": 12.44076795535059,
+    "RBCRWAJ": 15.813510287085675,
+    "RBCT1CER": 13.7,
+    "REPDTE": "20251231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 211275193,
+    "CERT": 27471,
+    "ID": "27471_20251231",
+    "LNCRCD": 114111899,
+    "LNLSGR": 171108997,
+    "NACRCD": 470749,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 2627615,
+    "NTCRCDQ": 720488,
+    "P3CRCD": 629770,
+    "P9CRCD": 367469,
+    "RBC1AAJ": 8.960355045527544,
+    "RBCRWAJ": 13.079518521745037,
+    "RBCT1CER": 10.94,
+    "REPDTE": "20251231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 644997000,
+    "CERT": 33124,
+    "ID": "33124_20251231",
+    "LNCRCD": 19738000,
+    "LNLSGR": 228046000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 1189000,
+    "NTCRCDQ": 303000,
+    "P3CRCD": 410000,
+    "P9CRCD": 414000,
+    "RBC1AAJ": 9.760032172414897,
+    "RBCRWAJ": 16.135589415221233,
+    "RBCT1CER": 15.63,
+    "REPDTE": "20251231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2636823000,
+    "CERT": 3510,
+    "ID": "3510_20251231",
+    "LNCRCD": 106027000,
+    "LNLSGR": 1180073000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 3716000,
+    "NTCRCDQ": 882000,
+    "P3CRCD": 1253000,
+    "P9CRCD": 1352000,
+    "RBC1AAJ": 7.3622190475345395,
+    "RBCRWAJ": 13.505008499450035,
+    "RBCT1CER": 12.47,
+    "REPDTE": "20251231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1822693000,
+    "CERT": 3511,
+    "ID": "3511_20251231",
+    "LNCRCD": 59540000,
+    "LNLSGR": 953077000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 2427000,
+    "NTCRCDQ": 584000,
+    "P3CRCD": 783000,
+    "P9CRCD": 814000,
+    "RBC1AAJ": 8.691538067875431,
+    "RBCRWAJ": 14.30654476149221,
+    "RBCT1CER": 12.81,
+    "REPDTE": "20251231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 658464240,
+    "CERT": 4297,
+    "ID": "4297_20251231",
+    "LNCRCD": 256015215,
+    "LNLSGR": 454382096,
+    "NACRCD": 12170,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 10964648,
+    "NTCRCDQ": 3156676,
+    "P3CRCD": 5670281,
+    "P9CRCD": 5893367,
+    "RBC1AAJ": 10.897668140107486,
+    "RBCRWAJ": 15.117400421761944,
+    "RBCT1CER": 13.44,
+    "REPDTE": "20251231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 47613000,
+    "CERT": 57203,
+    "ID": "57203_20251231",
+    "LNCRCD": 35768000,
+    "LNLSGR": 36568000,
+    "NACRCD": 41000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 1198000,
+    "NTCRCDQ": 295000,
+    "P3CRCD": 494000,
+    "P9CRCD": 567000,
+    "RBC1AAJ": 12.672726881997724,
+    "RBCRWAJ": 16.561335127046956,
+    "RBCT1CER": 13.63,
+    "REPDTE": "20251231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 3752662000,
+    "CERT": 628,
+    "ID": "628_20251231",
+    "LNCRCD": 215892000,
+    "LNLSGR": 1497490000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 6343000,
+    "NTCRCDQ": 1566000,
+    "P3CRCD": 2236000,
+    "P9CRCD": 2331000,
+    "RBC1AAJ": 7.826646550078596,
+    "RBCRWAJ": 16.232949027922334,
+    "RBCT1CER": 15.29,
+    "REPDTE": "20251231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 676125227,
+    "CERT": 6548,
+    "ID": "6548_20251231",
+    "LNCRCD": 32234128,
+    "LNLSGR": 393873055,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 1223356,
+    "NTCRCDQ": 297263,
+    "P3CRCD": 419461,
+    "P9CRCD": 404574,
+    "RBC1AAJ": 9.377924780546913,
+    "RBCRWAJ": 15.119730905307854,
+    "RBCT1CER": 13.02,
+    "REPDTE": "20251231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1836436000,
+    "CERT": 7213,
+    "ID": "7213_20251231",
+    "LNCRCD": 173188000,
+    "LNLSGR": 717923000,
+    "NACRCD": 1000,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 6979000,
+    "NTCRCDQ": 1663000,
+    "P3CRCD": 2320000,
+    "P9CRCD": 2516000,
+    "RBC1AAJ": 8.600056962544715,
+    "RBCRWAJ": 15.215190199631229,
+    "RBCT1CER": 14.33,
+    "REPDTE": "20251231"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 114855000,
+    "CERT": 27314,
+    "ID": "27314_20260331",
+    "LNCRCD": 89277000,
+    "LNLSGR": 96596000,
+    "NACRCD": 0,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 1205000,
+    "NTCRCDQ": 1205000,
+    "P3CRCD": 2023000,
+    "P9CRCD": 2151000,
+    "RBC1AAJ": 12.326294732162703,
+    "RBCRWAJ": 16.35188132784168,
+    "RBCT1CER": 14.22,
+    "REPDTE": "20260331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 217568586,
+    "CERT": 27471,
+    "ID": "27471_20260331",
+    "LNCRCD": 110479548,
+    "LNLSGR": 168872702,
+    "NACRCD": 480343,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 655722,
+    "NTCRCDQ": 655722,
+    "P3CRCD": 601228,
+    "P9CRCD": 355267,
+    "RBC1AAJ": 8.70711576627909,
+    "RBCRWAJ": 13.100884008981023,
+    "RBCT1CER": 10.96,
+    "REPDTE": "20260331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 751776000,
+    "CERT": 33124,
+    "ID": "33124_20260331",
+    "LNCRCD": 19051000,
+    "LNLSGR": 241932000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 0,
+    "NTCRCDQ": 0,
+    "P3CRCD": 364000,
+    "P9CRCD": 360000,
+    "RBC1AAJ": 8.776826018611143,
+    "RBCRWAJ": 14.544475666235652,
+    "RBCT1CER": 14.05,
+    "REPDTE": "20260331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2672192000,
+    "CERT": 3510,
+    "ID": "3510_20260331",
+    "LNCRCD": 102833000,
+    "LNLSGR": 1204693000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 925000,
+    "NTCRCDQ": 925000,
+    "P3CRCD": 1170000,
+    "P9CRCD": 1341000,
+    "RBC1AAJ": 7.136179709374528,
+    "RBCRWAJ": 13.193957379690394,
+    "RBCT1CER": 12.17,
+    "REPDTE": "20260331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1852239000,
+    "CERT": 3511,
+    "ID": "3511_20260331",
+    "LNCRCD": 57277000,
+    "LNLSGR": 985437000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 606000,
+    "NTCRCDQ": 606000,
+    "P3CRCD": 732000,
+    "P9CRCD": 813000,
+    "RBC1AAJ": 8.40035032428292,
+    "RBCRWAJ": 14.055044819622672,
+    "RBCT1CER": 12.58,
+    "REPDTE": "20260331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 672010000,
+    "CERT": 4297,
+    "ID": "4297_20260331",
+    "LNCRCD": 246638000,
+    "LNLSGR": 447940000,
+    "NACRCD": 11000,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 3228000,
+    "NTCRCDQ": 3228000,
+    "P3CRCD": 4970000,
+    "P9CRCD": 5512000,
+    "RBC1AAJ": 10.801965023587206,
+    "RBCRWAJ": 15.412238378033505,
+    "RBCT1CER": 13.73,
+    "REPDTE": "20260331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 46648000,
+    "CERT": 57203,
+    "ID": "57203_20260331",
+    "LNCRCD": 34351000,
+    "LNLSGR": 35214000,
+    "NACRCD": 48000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 320000,
+    "NTCRCDQ": 320000,
+    "P3CRCD": 452000,
+    "P9CRCD": 564000,
+    "RBC1AAJ": 12.601582663225477,
+    "RBCRWAJ": 17.272238822165946,
+    "RBCT1CER": 14.26,
+    "REPDTE": "20260331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 4016571000,
+    "CERT": 628,
+    "ID": "628_20260331",
+    "LNCRCD": 206178000,
+    "LNLSGR": 1519711000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 1689000,
+    "NTCRCDQ": 1689000,
+    "P3CRCD": 2044000,
+    "P9CRCD": 2328000,
+    "RBC1AAJ": 7.625673239135933,
+    "RBCRWAJ": 16.252939131154776,
+    "RBCT1CER": 15.08,
+    "REPDTE": "20260331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 683379960,
+    "CERT": 6548,
+    "ID": "6548_20260331",
+    "LNCRCD": 31668090,
+    "LNLSGR": 402723966,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 303173,
+    "NTCRCDQ": 303173,
+    "P3CRCD": 394071,
+    "P9CRCD": 400845,
+    "RBC1AAJ": 9.402230907772525,
+    "RBCRWAJ": 14.964636329536896,
+    "RBCT1CER": 12.88,
+    "REPDTE": "20260331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1933622000,
+    "CERT": 7213,
+    "ID": "7213_20260331",
+    "LNCRCD": 166410000,
+    "LNLSGR": 725939000,
+    "NACRCD": 0,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 1663000,
+    "NTCRCDQ": 1663000,
+    "P3CRCD": 2173000,
+    "P9CRCD": 2510000,
+    "RBC1AAJ": 8.163336026827835,
+    "RBCRWAJ": 14.677398064145933,
+    "RBCT1CER": 13.77,
+    "REPDTE": "20260331"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 115217000,
+    "CERT": 27314,
+    "ID": "27314_20260630",
+    "LNCRCD": 90783000,
+    "LNLSGR": 98756000,
+    "NACRCD": 0,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 2413000,
+    "NTCRCDQ": 1208000,
+    "P3CRCD": 1945000,
+    "P9CRCD": 1940000,
+    "RBC1AAJ": 12.556439098377185,
+    "RBCRWAJ": 16.46240642943752,
+    "RBCT1CER": 14.35,
+    "REPDTE": "20260630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 213946192,
+    "CERT": 27471,
+    "ID": "27471_20260630",
+    "LNCRCD": 113444029,
+    "LNLSGR": 172328803,
+    "NACRCD": 389846,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 1299519,
+    "NTCRCDQ": 643797,
+    "P3CRCD": 568812,
+    "P9CRCD": 331734,
+    "RBC1AAJ": 8.840575525508285,
+    "RBCRWAJ": 12.986659744284578,
+    "RBCT1CER": 10.86,
+    "REPDTE": "20260630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 758788000,
+    "CERT": 33124,
+    "ID": "33124_20260630",
+    "LNCRCD": 19502000,
+    "LNLSGR": 248990000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 0,
+    "NTCRCDQ": 0,
+    "P3CRCD": 376000,
+    "P9CRCD": 340000,
+    "RBC1AAJ": 7.668914896810895,
+    "RBCRWAJ": 14.732544916988857,
+    "RBCT1CER": 13.48,
+    "REPDTE": "20260630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2654645000,
+    "CERT": 3510,
+    "ID": "3510_20260630",
+    "LNCRCD": 105659000,
+    "LNLSGR": 1211486000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 1842000,
+    "NTCRCDQ": 917000,
+    "P3CRCD": 1111000,
+    "P9CRCD": 1241000,
+    "RBC1AAJ": 7.114434153916963,
+    "RBCRWAJ": 13.11285203705827,
+    "RBCT1CER": 12.1,
+    "REPDTE": "20260630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1907928000,
+    "CERT": 3511,
+    "ID": "3511_20260630",
+    "LNCRCD": 58394000,
+    "LNLSGR": 997790000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 1203000,
+    "NTCRCDQ": 597000,
+    "P3CRCD": 711000,
+    "P9CRCD": 758000,
+    "RBC1AAJ": 8.018065626351156,
+    "RBCRWAJ": 13.503216720204907,
+    "RBCT1CER": 12.06,
+    "REPDTE": "20260630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 662157000,
+    "CERT": 4297,
+    "ID": "4297_20260630",
+    "LNCRCD": 250519000,
+    "LNLSGR": 457432000,
+    "NACRCD": 13000,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 6229000,
+    "NTCRCDQ": 3001000,
+    "P3CRCD": 4904000,
+    "P9CRCD": 4854000,
+    "RBC1AAJ": 10.582213049451411,
+    "RBCRWAJ": 14.878179583336596,
+    "RBCT1CER": 13.21,
+    "REPDTE": "20260630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 43454000,
+    "CERT": 57203,
+    "ID": "57203_20260630",
+    "LNCRCD": 28220000,
+    "LNLSGR": 29574000,
+    "NACRCD": 36000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 675000,
+    "NTCRCDQ": 355000,
+    "P3CRCD": 357000,
+    "P9CRCD": 450000,
+    "RBC1AAJ": 10.756699483466514,
+    "RBCRWAJ": 17.043970412301544,
+    "RBCT1CER": 13.69,
+    "REPDTE": "20260630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 4091315000,
+    "CERT": 628,
+    "ID": "628_20260630",
+    "LNCRCD": 216172000,
+    "LNLSGR": 1561577000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 3353000,
+    "NTCRCDQ": 1664000,
+    "P3CRCD": 1920000,
+    "P9CRCD": 2083000,
+    "RBC1AAJ": 7.494687148596367,
+    "RBCRWAJ": 16.211188932535546,
+    "RBCT1CER": 15.03,
+    "REPDTE": "20260630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 705554946,
+    "CERT": 6548,
+    "ID": "6548_20260630",
+    "LNCRCD": 32946802,
+    "LNLSGR": 413337467,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 603488,
+    "NTCRCDQ": 300315,
+    "P3CRCD": 372425,
+    "P9CRCD": 366172,
+    "RBC1AAJ": 9.48583256539351,
+    "RBCRWAJ": 14.936053779505135,
+    "RBCT1CER": 12.91,
+    "REPDTE": "20260630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1976180000,
+    "CERT": 7213,
+    "ID": "7213_20260630",
+    "LNCRCD": 176013000,
+    "LNLSGR": 757160000,
+    "NACRCD": 0,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 3427000,
+    "NTCRCDQ": 1764000,
+    "P3CRCD": 2224000,
+    "P9CRCD": 2324000,
+    "RBC1AAJ": 7.872237613228799,
+    "RBCRWAJ": 14.705378554299417,
+    "RBCT1CER": 13.79,
+    "REPDTE": "20260630"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 115966000,
+    "CERT": 27314,
+    "ID": "27314_20260930",
+    "LNCRCD": 92215000,
+    "LNLSGR": 100035000,
+    "NACRCD": 0,
+    "NAME": "SYNCHRONY BANK",
+    "NTCRCD": 3523000,
+    "NTCRCDQ": 1110000,
+    "P3CRCD": 2130000,
+    "P9CRCD": 2024000,
+    "RBC1AAJ": 12.510004523784668,
+    "RBCRWAJ": 16.37820977371505,
+    "RBCT1CER": 14.28,
+    "REPDTE": "20260930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 212673505,
+    "CERT": 27471,
+    "ID": "27471_20260930",
+    "LNCRCD": 113861899,
+    "LNLSGR": 172401685,
+    "NACRCD": 275784,
+    "NAME": "AMERICAN EXPRESS NB",
+    "NTCRCD": 1877640,
+    "NTCRCDQ": 578121,
+    "P3CRCD": 662427,
+    "P9CRCD": 434230,
+    "RBC1AAJ": 8.946636808334027,
+    "RBCRWAJ": 13.01766533268172,
+    "RBCT1CER": 10.89,
+    "REPDTE": "20260930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 789723000,
+    "CERT": 33124,
+    "ID": "33124_20260930",
+    "LNCRCD": 19899000,
+    "LNLSGR": 263873000,
+    "NACRCD": 0,
+    "NAME": "GOLDMAN SACHS BANK USA",
+    "NTCRCD": 0,
+    "NTCRCDQ": 0,
+    "P3CRCD": 454000,
+    "P9CRCD": 361000,
+    "RBC1AAJ": 6.927488551993953,
+    "RBCRWAJ": 13.996102306757685,
+    "RBCT1CER": 11.98,
+    "REPDTE": "20260930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2657391000,
+    "CERT": 3510,
+    "ID": "3510_20260930",
+    "LNCRCD": 107342000,
+    "LNLSGR": 1246822000,
+    "NACRCD": 0,
+    "NAME": "BANK OF AMERICA NA",
+    "NTCRCD": 2700000,
+    "NTCRCDQ": 858000,
+    "P3CRCD": 1277000,
+    "P9CRCD": 1211000,
+    "RBC1AAJ": 7.075106856221315,
+    "RBCRWAJ": 12.728844209566152,
+    "RBCT1CER": 11.73,
+    "REPDTE": "20260930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 1914653000,
+    "CERT": 3511,
+    "ID": "3511_20260930",
+    "LNCRCD": 59489000,
+    "LNLSGR": 1015789000,
+    "NACRCD": 0,
+    "NAME": "WELLS FARGO BANK NA",
+    "NTCRCD": 1760000,
+    "NTCRCDQ": 557000,
+    "P3CRCD": 786000,
+    "P9CRCD": 781000,
+    "RBC1AAJ": 7.649718074534128,
+    "RBCRWAJ": 13.105070369393959,
+    "RBCT1CER": 11.66,
+    "REPDTE": "20260930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 661462000,
+    "CERT": 4297,
+    "ID": "4297_20260930",
+    "LNCRCD": 251766000,
+    "LNLSGR": 463166000,
+    "NACRCD": 15000,
+    "NAME": "CAPITAL ONE NATIONAL ASSN",
+    "NTCRCD": 8797000,
+    "NTCRCDQ": 2568000,
+    "P3CRCD": 5614000,
+    "P9CRCD": 5274000,
+    "RBC1AAJ": 10.344244790679454,
+    "RBCRWAJ": 14.363159417419553,
+    "RBCT1CER": 12.72,
+    "REPDTE": "20260930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 42489000,
+    "CERT": 57203,
+    "ID": "57203_20260930",
+    "LNCRCD": 28602000,
+    "LNLSGR": 30354000,
+    "NACRCD": 39000,
+    "NAME": "BARCLAYS BANK DELAWARE",
+    "NTCRCD": 959000,
+    "NTCRCDQ": 284000,
+    "P3CRCD": 404000,
+    "P9CRCD": 416000,
+    "RBC1AAJ": 10.848149364357086,
+    "RBCRWAJ": 15.905884522699882,
+    "RBCT1CER": 12.6,
+    "REPDTE": "20260930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 4174631000,
+    "CERT": 628,
+    "ID": "628_20260930",
+    "LNCRCD": 218443000,
+    "LNLSGR": 1608082000,
+    "NACRCD": 0,
+    "NAME": "JPMORGAN CHASE BANK NA",
+    "NTCRCD": 4821000,
+    "NTCRCDQ": 1468000,
+    "P3CRCD": 2184000,
+    "P9CRCD": 2046000,
+    "RBC1AAJ": 7.240808284226899,
+    "RBCRWAJ": 15.367640572951528,
+    "RBCT1CER": 14.19,
+    "REPDTE": "20260930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 685331511,
+    "CERT": 6548,
+    "ID": "6548_20260930",
+    "LNCRCD": 33703357,
+    "LNLSGR": 417672901,
+    "NACRCD": 0,
+    "NAME": "U S BANK NATIONAL ASSN",
+    "NTCRCD": 878158,
+    "NTCRCDQ": 274670,
+    "P3CRCD": 421127,
+    "P9CRCD": 376058,
+    "RBC1AAJ": 9.570976358993882,
+    "RBCRWAJ": 14.703360410783418,
+    "RBCT1CER": 12.79,
+    "REPDTE": "20260930"
+   },
+   "score": 0
+  },
+  {
+   "data": {
+    "ASSET": 2018870000,
+    "CERT": 7213,
+    "ID": "7213_20260930",
+    "LNCRCD": 176335000,
+    "LNLSGR": 782179000,
+    "NACRCD": 0,
+    "NAME": "CITIBANK NATIONAL ASSN",
+    "NTCRCD": 5020000,
+    "NTCRCDQ": 1593000,
+    "P3CRCD": 2235000,
+    "P9CRCD": 2323000,
+    "RBC1AAJ": 7.6463183453326895,
+    "RBCRWAJ": 14.293070067622955,
+    "RBCT1CER": 13.67,
+    "REPDTE": "20260930"
+   },
+   "score": 0
+  }
+ ],
+ "meta": {
+  "index": {
+   "createTimestamp": "2026-11-19T16:41:28Z",
+   "name": "risview_20261119164126"
+  },
+  "parameters": {
+   "fields": "CERT,NAME,REPDTE,ASSET,LNLSGR,LNCRCD,NTCRCD,NTCRCDQ,P3CRCD,P9CRCD,NACRCD,RBCT1CER,RBCRWAJ,RBC1AAJ",
+   "filters": "CERT:(27471 OR 4297 OR 628 OR 7213 OR 3510 OR 27314 OR 3511 OR 6548 OR 57203 OR 33124 OR 33954 OR 5649) AND REPDTE:[20190630 TO *]",
+   "limit": "5000"
+  },
+  "total": 338
+ },
+ "totals": {
+  "count": 338
+ }
+}
