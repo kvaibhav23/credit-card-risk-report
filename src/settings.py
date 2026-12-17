@@ -27,3 +27,17 @@ PREDECESSORS = {
 # Dollar fields are in thousands of US dollars; ratio fields are percentages.
 FIELDS = ["CERT", "NAME", "REPDTE", "ASSET", "LNLSGR", "LNCRCD", "NTCRCD",
           "NTCRCDQ", "P3CRCD", "P9CRCD", "NACRCD", "RBCT1CER", "RBCRWAJ", "RBC1AAJ"]
+
+# Limits were set on this window and then held fixed. See docs/limits.md.
+CALIBRATION = ("20190930", "20241231")
+
+CARD_METRICS = ["nco_rate", "early_delinquency", "serious_delinquency"]
+BANK_METRICS = ["cet1", "total_capital", "leverage"]
+LABELS = {
+    "nco_rate": "Net charge-off rate",
+    "early_delinquency": "30-89 days past due",
+    "serious_delinquency": "90+ days past due or nonaccrual",
+    "cet1": "CET1 ratio",
+    "total_capital": "Total capital ratio",
+    "leverage": "Leverage ratio",
+}

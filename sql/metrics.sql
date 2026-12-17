@@ -48,3 +48,25 @@ SELECT GROUP_CERT AS cert,
        ROUND(100.0 * card_loans / total_loans, 4) AS card_concentration
 FROM base
 WHERE prev_card_loans IS NOT NULL;
+
+-- Pooled line for comparison. Goldman Sachs is left out of every quarter, because its
+-- book was held for sale from December 2025 and the group must not change over time.
+DROP VIEW IF EXISTS nine_bank_total;
+CREATE VIEW nine_bank_total AS
+WITH pooled AS (
+    SELECT REPDTE,
+           SUM(LNCRCD) AS card_loans, SUM(NTCRCDQ) AS charge_offs_qtr,
+           SUM(P3CRCD) AS past_due_30_89, SUM(P9CRCD) + SUM(NACRCD) AS serious
+    FROM raw_financials
+    WHERE GROUP_CERT <> 33124
+    GROUP BY REPDTE
+),
+lagged AS (
+    SELECT *, LAG(card_loans) OVER (ORDER BY REPDTE) AS prev_card_loans FROM pooled
+)
+SELECT REPDTE AS quarter,
+       ROUND(100.0 * charge_offs_qtr * 4 / ((card_loans + prev_card_loans) / 2.0), 4) AS nco_rate,
+       ROUND(100.0 * past_due_30_89 / card_loans, 4) AS early_delinquency,
+       ROUND(100.0 * serious / card_loans, 4)        AS serious_delinquency
+FROM lagged
+WHERE prev_card_loans IS NOT NULL;

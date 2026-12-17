@@ -30,9 +30,11 @@ def main():
         con.execute("DROP VIEW IF EXISTS metrics")
         df.to_sql("raw_financials", con, if_exists="replace", index=False)
         con.executescript((s.ROOT / "sql" / "metrics.sql").read_text(encoding="utf-8"))
-        metrics = pd.read_sql("SELECT * FROM metrics ORDER BY BANK, REPDTE", con)
+        metrics = pd.read_sql("SELECT * FROM metrics ORDER BY bank, quarter", con)
+        total = pd.read_sql("SELECT * FROM nine_bank_total ORDER BY quarter", con)
     s.OUT.mkdir(exist_ok=True)
     metrics.to_csv(s.OUT / "metrics.csv", index=False)
+    total.to_csv(s.OUT / "nine_bank_total.csv", index=False)
     print(f"Loaded {len(df)} filings from {path.name}; wrote {len(metrics)} metric rows")
 
 
