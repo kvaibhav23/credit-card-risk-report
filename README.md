@@ -2,6 +2,8 @@
 
 A quarterly risk report built from public FDIC filings. It answers two questions: **which banks are outside their limits, and can the numbers be trusted?**
 
+**[Open the Tableau dashboard](https://public.tableau.com/app/profile/vaibhav.kumar3334/viz/USCreditCardRiskReport/Boardsummary)** (Q3 2026 figures; it does not refresh with this repository)
+
 ![Status of ten banks against limits, and the combined charge-off rate](output/summary.png)
 
 ## What it found, Q3 2026
