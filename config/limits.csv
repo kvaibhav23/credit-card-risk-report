@@ -1,0 +1,7 @@
+metric,scope,direction,amber,red,basis
+nco_rate,Card loans,max,4.01,5.17,"75th and 90th percentile of the ten banks, Q3 2019 to Q4 2024"
+early_delinquency,Card loans,max,1.37,2.08,"75th and 90th percentile of the ten banks, Q3 2019 to Q4 2024"
+serious_delinquency,Card loans,max,1.46,2.01,"75th and 90th percentile of the ten banks, Q3 2019 to Q4 2024"
+cet1,Whole bank,min,9.0,6.5,"Red: US well-capitalized minimum. Amber: 2.5 points above it"
+total_capital,Whole bank,min,12.5,10.0,"Red: US well-capitalized minimum. Amber: 2.5 points above it"
+leverage,Whole bank,min,6.0,5.0,"Red: US well-capitalized minimum. Amber: 1 point above it"
